@@ -675,3 +675,18 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Suggested improvement:** Merge claude/beautiful-noether-emmlj5 to main (needs Sapro's OK for a PR). Add to SKILL.md's top section: "Before any plan, run: git fetch --all; for each origin branch, compare max observation number in skill-observations/log.md against local; merge the newest voiceover branch." Add a pre-flight warning when a heading contains "pronunciation" but guide detection fails.
 
 **Principle:** When a fix is written down three times and the failure happens a fourth, the gap is that nobody has the authority or step to land it — escalate to the user for the merge instead of logging it again.
+
+### Observation 45: v4 calibration found on main first time — the #44 merge worked; guide pre-flight trips on parenthetical headwords
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth You've Never Heard Of", v4 voiceover, plan stage
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** session start; voiceover.py PRE-FLIGHT guide cross-check
+
+**Issue:** First v4 job since PR #15 merged. voice-calibration.v4.json and observations 26-44 were on the main line, so the plan used the approved v4 settings with no rebuild from docs, ending the #29/#37/#41/#44 recurrence. Separately, PRE-FLIGHT warned that guide entry 'desert ("built for desert")' is absent from the narration: the guide writes a disambiguating context in parentheses after the headword, and the cross-check compares the whole key. The word is present. The source doc also wraps the script in a "# Script" H1 followed by a ~1,300-line storyboard; it was cut by hand at the "# Storyboard" H1 before planning.
+
+**Suggested improvement:** In the guide parser, strip a trailing parenthetical from the headword and keep it as context, so the cross-check tests "desert". In intake, when the first H1 is literally "Script" and a later H1 is "Storyboard", take only the block between them.
+
+**Principle:** A structural fix that lands on the main line ends a recurrence that four written reminders did not; and a pre-flight warning that fires on a known-benign pattern trains the reader to skip the warnings.
