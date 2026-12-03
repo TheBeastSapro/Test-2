@@ -1,0 +1,11 @@
+[voiceover] “Terrifying Versions of Earth You've Never Heard Of” · 51 sections · 12888 chars
+[voiceover] pronunciation guide: 12 names, held out of the narration (Prototaxites, Arthropleura, synestia, Theia, Titanoboa…)
+[voiceover] PRE-FLIGHT ! guide entry “desert ("built for desert")” does not appear in the narration — export artifact, spelling drift, or a stale guide entry
+[voiceover] $ /usr/local/bin/python3 /home/user/Test-2/.claude/skills/explaintory-voiceover/scripts/generate.py --script out/terrifying-earth/.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/narration_source.txt --out out/terrifying-earth/.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/raw_stitched.wav --parts-dir out/terrifying-earth/.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/parts --sections-json out/terrifying-earth/.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/sections.json --max-chunk 450 --spend-log out/terrifying-earth/.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/spend.json --profile voice-calibration.v4.json --approve-spend 13000 --approval Go
+[voiceover] 51 sections · 12888 chars · ~12888 credits
+[voiceover] approved by Sapro: “Go”
+[voiceover] sending 12,888 chars (13,000 left of the 13,000 approved)
+[voiceover]   1/51 section, 403 chars
+[voiceover]   2/51 section, 340 chars
+[voiceover]   3/51 chapter, 29 chars
+[voiceover]   4/51 section, 127 chars
