@@ -4,3 +4,12 @@
 [voiceover] $ /usr/local/bin/python3 /home/user/Test-2/.claude/skills/explaintory-vo-master/scripts/humanize.py --audio ./.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/raw_stitched.wav --script ./.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/script_lines.txt --out ./Terrifying Versions of Earth Youve Never Heard Of (final).mp3 --report ./.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/pauses.csv --align-cache ./.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/align.json --curated curated.txt
 [humanize] decoding
 [humanize]   817.4s, peak -1.35 dBFS
+[humanize] QC (source): clean
+[humanize] declipped 0 over-full-scale region(s)
+[humanize] removed 2 splice fragment(s)
+[humanize]     2:10.450  150 ms  -12 dB
+[humanize]     2:52.090  10 ms  -42 dB
+[humanize] script: 74 lines, 2402 words
+[humanize] forced alignment (this is the slow part)
+[humanize]   aligning 40s / 817s
+[humanize]   aligning 80s / 817s
