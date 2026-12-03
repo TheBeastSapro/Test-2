@@ -1,0 +1,8 @@
+sec9 | script 'wrecked the place' -710.3 | alt 'wrecked a place' -729.1 | margin +18.8 -> SCRIPT
+sec14 | script 'growing in open' -701.7 | alt 'growing and open' -711.6 | margin +10.0 -> SCRIPT
+sec25 | script 'i am lying face' -857.5 | alt 'i am lined face' -827.2 | margin -30.3 -> ALT
+sec28 | script 'want a swim' -788.7 | alt 'want to swim' -798.4 | margin +9.7 -> SCRIPT
+sec28 | script 'backstroke in rotten' -788.7 | alt 'backstroke and rotten' -782.4 | margin -6.3 -> ALT
+sec38 | script 'weather so bad' -969.8 | alt 'weathers so bad' -970.7 | margin +0.9 -> SCRIPT
+sec39 | script 'the fern sea' -47.3 | alt 'the thern sea' -48.2 | margin +0.9 -> SCRIPT
+sec42 | script 'the empty sea' -53.8 | alt 'the m t c' -52.5 | margin -1.3 -> ALT

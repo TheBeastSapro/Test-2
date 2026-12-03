@@ -690,3 +690,18 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Suggested improvement:** In the guide parser, strip a trailing parenthetical from the headword and keep it as context, so the cross-check tests "desert". In intake, when the first H1 is literally "Script" and a later H1 is "Storyboard", take only the block between them.
 
 **Principle:** A structural fix that lands on the main line ends a recurrence that four written reminders did not; and a pre-flight warning that fires on a known-benign pattern trains the reader to skip the warnings.
+
+### Observation 46: regen_span refused a sentence-final span because the word's decay outran the 0.25 s silence window
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth", v4, fixing "lying" heard as "lined" (ASR 0.94, MMS_FA margin -30 for the script reading)
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** scripts/regen_span.py end-edge silence search
+
+**Issue:** The sentence was the last in its section. "leaves." decays to about 20.85 s while ASR puts its end at 20.60 s, so the end-edge search window (p1-0.10 to p1+0.25) held no silence and the tool REFUSED, recommending a 311-char section re-roll instead of an 80-char span. The file end is a valid cut, because the stitch adds exact silence after each section. Fixed this session: when the sentence ends the take, cut at the file end and drop the empty tail from the concat. Read-check triage this run: 8 flagged sections, about 2,696 chars if re-rolled. Homophones (see/sea, slushie/slushy, chili/chilly, waits/weights) and MMS_FA wins for the script reading (the/a, in/and, a/to, weather/weathers, fern sea) cleared 6. Two remained: "lying"/"lined" (real) and "in"/"and" before "rotten" (FA -6.3, conf 0.77, likely a reduced "in").
+
+**Suggested improvement:** Keep the sentence-final rule. readcheck should drop a single-word substitution when the heard and expected words are homophones (a CMUdict phone-sequence match), since four of eight flags were exactly that.
+
+**Principle:** A safety refusal must recognise edges that are safe by construction; refusing them pushes the user toward the more expensive, less precise fix that the refusal exists to prevent.
