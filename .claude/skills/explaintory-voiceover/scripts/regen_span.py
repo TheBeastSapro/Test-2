@@ -182,7 +182,9 @@ def main():
         # the +0.25 s window, so a sentence-final span was refused for no reason.
         sil_b = (dur, dur)
     else:
-        sil_b = find_silence(part, max(0, p1 - 0.10), min(dur, p1 + 0.25))
+        # +0.45, not +0.25: v4 word decays run ~0.25 s past the ASR end time, and
+        # the longest quiet run in the window is still the gap, not the next word.
+        sil_b = find_silence(part, max(0, p1 - 0.10), min(dur, p1 + 0.45))
     print(f"take duration     : {dur:.2f}s   sentence approx {p0:.2f}-{p1:.2f}s")
     if not sil_a or not sil_b:
         raise SystemExit(
