@@ -1,0 +1,6 @@
+[voiceover] “Terrifying Versions of Earth You've Never Heard Of” · 51 sections · 12888 chars
+[voiceover] pronunciation guide: 12 names, held out of the narration (Prototaxites, Arthropleura, synestia, Theia, Titanoboa…)
+[voiceover] PRE-FLIGHT ! guide entry “desert ("built for desert")” does not appear in the narration — export artifact, spelling drift, or a stale guide entry
+[voiceover] $ /usr/local/bin/python3 /home/user/Test-2/.claude/skills/explaintory-vo-master/scripts/humanize.py --audio ./.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/raw_stitched.wav --script ./.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/script_lines.txt --out ./Terrifying Versions of Earth Youve Never Heard Of (final).mp3 --report ./.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/pauses.csv --align-cache ./.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/align.json --curated curated.txt
+[humanize] decoding
+[humanize]   817.4s, peak -1.35 dBFS
