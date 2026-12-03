@@ -1,0 +1,24 @@
+[verify] Terrifying Versions of Earth Youve Never Heard Of (final).mp3 — 12:56.18
+[humanize] QC (delivered): clean
+[verify] QC clean (re-run here, not read from a log)
+[verify] measured -15.5 LUFS / -1.4 dBTP true peak (LRA 2.3)
+[verify] transcribing (this is the slow part)
+[readcheck] loading ASR (distil-large-v3, cpu float32) — first run downloads the model (distil-large-v3 is 1.5 GB on disk, measured)
+[verify] 2387 words heard vs 2402 in the script — WER 0.016
+[verify] 186 wpm overall, 221 articulation (reference 181/197); silence 16.1%
+[verify] 356 pauses traced to the script, 6 unexplained, 17 could not be placed
+[verify] date ranges: 0 carrying a beat that splits them
+[verify] chapters: 11 of 11 located in the audio
+
+  FAIL  unexplained 185 ms pause at 1:48.48 — “get ‖ basically”
+  FAIL  unexplained 232 ms pause at 4:16.34 — “just ‖ gone.”
+  FAIL  unexplained 146 ms pause at 5:25.45 — “it ‖ is”
+  FAIL  unexplained 194 ms pause at 5:49.34 — “is ‖ people.”
+  FAIL  unexplained 172 ms pause at 6:41.67 — “afterward ‖ you're”
+  FAIL  unexplained 164 ms pause at 8:49.66 — “labeled ‖ croc.”
+  warn  loudness -15.5 LUFS is 1.5 LU from the -14.0 target
+  warn  true peak -1.4 dBTP is above the -1.5 ceiling
+  warn  repeated or added: after “…in the air about” expected “” heard “2 .4”
+  warn  17 silence(s) could not be matched to the script and were NOT judged; 12 of them over 200 ms, longest 458 ms
+
+[verify] NOT DELIVERABLE — 6 failure(s), 4 warning(s)

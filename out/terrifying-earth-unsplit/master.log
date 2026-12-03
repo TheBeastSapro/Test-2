@@ -10,3 +10,48 @@
 [humanize]     5:24.025  10 ms  -47 dB
 [humanize] script: 74 lines, 2402 words
 [humanize] forced alignment (this is the slow part)
+[humanize]   aligning 40s / 794s
+[humanize]   aligning 80s / 794s
+[humanize]   aligning 120s / 794s
+[humanize]   aligning 160s / 794s
+[humanize]   aligning 200s / 794s
+[humanize]   aligning 240s / 794s
+[humanize]   aligning 280s / 794s
+[humanize]   aligning 320s / 794s
+[humanize]   aligning 360s / 794s
+[humanize]   aligning 400s / 794s
+[humanize]   aligning 440s / 794s
+[humanize]   aligning 480s / 794s
+[humanize]   aligning 520s / 794s
+[humanize]   aligning 560s / 794s
+[humanize]   aligning 600s / 794s
+[humanize]   aligning 640s / 794s
+[humanize]   aligning 680s / 794s
+[humanize]   aligning 720s / 794s
+[humanize]   aligning 760s / 794s
+[humanize]   aligning 794s / 794s
+[humanize]   cached -> ./.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/align.json
+[humanize]   2402 words aligned | 182 wpm | mean confidence 0.90 | 5% weak
+[humanize] curated clause breaks: 2
+[humanize] 45 sentence(s) held back from the speed-up (358 chunks stretched)
+[humanize]     0:26.2  280 wpm  x1.000 -> 280   That was one of the nicer ones.
+[humanize]     0:40.5  252 wpm  x1.000 -> 252   Four and a half billion years, to the first Earth, w
+[humanize]     1:17.5  273 wpm  x1.000 -> 273   Drop yourself in there and try to find the ground.
+[humanize]     1:33.0  284 wpm  x1.000 -> 284   You were born in a car crash.
+[humanize]     1:38.4  242 wpm  x1.032 -> 250   I use it pretty much every few seconds.
+[humanize]     1:56.7  256 wpm  x1.000 -> 256   Nobody can pin it down, and even the top of that ran
+[humanize]     2:28.9  243 wpm  x1.028 -> 250   That's going off one patch of rocks in Canada.
+[humanize]     2:59.2  268 wpm  x1.000 -> 268   How long does it stay frozen?
+[humanize]     3:29.7  262 wpm  x1.000 -> 262   You're still freezing to death in a slushie the size
+[humanize]     4:04.2  320 wpm  x1.000 -> 320   I don't know what it is, and I don't like it.
+[humanize]     4:29.1  455 wpm  x1.000 -> 455   Keep an eye on them.
+[humanize]     4:57.3  243 wpm  x1.030 -> 250   Deep roots break up rock, and that may have washed a
+[humanize]     5:19.3  261 wpm  x1.000 -> 261   Volcanoes are still in the lineup.
+[humanize]     5:21.0  394 wpm  x1.000 -> 394   Hug one if you want.
+[humanize]     ... and 31 more
+[humanize] inserted 3.6s at 52 boundaries {'comma': 48, 'sentence': 3, 'paragraph': 1}
+[humanize] studio master (classic, air 0.0)
+[humanize] loudnorm -14 LUFS / -1.5 dBTP
+[humanize] QC (delivered file): clean
+[humanize] done -> ./Terrifying Versions of Earth Youve Never Heard Of (final).mp3  (12:56.14)
+[voiceover] delivered ./Terrifying Versions of Earth Youve Never Heard Of (final).mp3 (24.8 MB, 12:56)
