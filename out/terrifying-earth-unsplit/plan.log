@@ -1,0 +1,39 @@
+[voiceover] “Terrifying Versions of Earth You've Never Heard Of” · 24 sections · 12941 chars
+[voiceover] pronunciation guide: 12 names, held out of the narration (Prototaxites, Arthropleura, synestia, Theia, Titanoboa…)
+
+  TITLE: “Terrifying Versions of Earth You've Never Heard Of”  (not narrated)
+  detected 11 chapters · 1 CTA — chapter names read aloud as intros
+    1. The Earth that wasn't a ball
+    2. The famine
+    3. The snowball
+    4. The suffocating sea
+    5. The giants
+    6. The rotten egg sea
+    7. The wet one
+    8. The snake and the spike
+    9. The fern sea
+    10. The empty sea
+    11. The one with people in it
+  CTA: “There's another one of ours right here. Click it, and if…”
+  pronunciation guide: 12 names held out of the narration
+
+  PRE-FLIGHT — 1 thing(s) to look at before spending:
+    ! guide entry “desert ("built for desert")” does not appear in the narration — export artifact, spelling drift, or a stale guide entry
+
+  24 sections (11 chapter announcements) · 12,941 chars · ~15:24 audio
+
+  CALIBRATION — every value that will be sent, and who chose it:
+  voice dUHbvtIZto0ZEBkhYiyk (profile) · model eleven_v4 (profile)
+  stability 0.48 (profile) · similarity_boost 0.8 (profile)
+  style 0.0 (profile) · speed 1.07 (profile)
+  use_speaker_boost False (profile)
+  chunkSize 450 (flag) · chapterPause natural (profile)
+  collapseBreaks False (profile) · readTitle False (profile)
+  skipHeadings False (profile)
+  ^ eleven_v4 cannot use style, use_speaker_boost — sent as off/0, not the profile value; speed is sent but the docs say v4 ignores it
+
+  COST: ~12,941 credits (first pass) of 308,892 remaining
+  redo rounds: off (--max-redos 0) — flagged sections are reported, not re-rendered
+  WORST CASE this run: ~12,941 credits
+  master: /home/user/Test-2/.claude/skills/explaintory-vo-master/scripts/humanize.py
+
