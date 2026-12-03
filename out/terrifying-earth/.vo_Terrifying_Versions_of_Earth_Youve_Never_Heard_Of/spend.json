@@ -1,5 +1,5 @@
 {
- "spent": 13071,
+ "spent": 13852,
  "calls": [
   {
    "pid": 944,
@@ -320,6 +320,12 @@
    "chars": 103,
    "when": "2026-12-03",
    "note": "span re-render, approved 'Go', added by hand (regen_span does not debit)"
+  },
+  {
+   "pid": 4457,
+   "section": 0,
+   "chars": 781,
+   "when": "2026-12-03T16:54:16"
   }
  ]
 }

@@ -705,3 +705,18 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Suggested improvement:** Keep the sentence-final rule. readcheck should drop a single-word substitution when the heard and expected words are homophones (a CMUdict phone-sequence match), since four of eight flags were exactly that.
 
 **Principle:** A safety refusal must recognise edges that are safe by construction; refusing them pushes the user toward the more expensive, less precise fix that the refusal exists to prevent.
+
+### Observation 47: generate.py --stitch-only overwrites --sections-json with a re-split of --script, so an ad-hoc A/B stitch silently drops sections
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth", Sapro asked for a chapter-1 A/B: split into 3 requests vs one 781-char request
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** generate.py --stitch-only; A/B procedure
+
+**Issue:** To stitch A (title + 3 body takes), a hand-built sections JSON was passed with --stitch-only. generate.py re-split --script with --max-chunk 2000, overwrote the JSON with 2 sections, and stitched only 2 of the 4 takes (0.2 min instead of 0.8). The only sign was the duration. Fixed by calling generate.stitch() directly with the section list. Loudness-matching the clips at -16 LUFS gave MP3 peaks of +0.1 and +1.2 dBFS, so both were matched at -18.5 LUFS instead (peaks -2.4 / -1.3). verify.py again reported the Observation 43 pattern: 9 unexplained 141-262 ms pauses at boundaries with no punctuation and no curated break. humanize.py only inserts at punctuation and curated pairs, so they come from the take by construction. "9 of 11 chapters" was the two names the read-check had already flagged as ASR spellings (Thernsey, MTC). Measured -15.4 LUFS, the Observation 35 shortfall.
+
+**Suggested improvement:** --stitch-only must read --sections-json when it exists and never rewrite it, or refuse when the re-split disagrees with it. Add an --ab mode that renders one chapter unsplit, stitches both variants with the same heading take and gap, and gain-matches them at a level whose peaks stay below -1 dBFS.
+
+**Principle:** A stitch-only mode that rebuilds its own input contradicts its name; a tool reused for a one-off comparison must fail loudly when its inputs are reinterpreted.

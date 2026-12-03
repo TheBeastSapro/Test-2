@@ -13,3 +13,47 @@
 [humanize] forced alignment (this is the slow part)
 [humanize]   aligning 40s / 817s
 [humanize]   aligning 80s / 817s
+[humanize]   aligning 120s / 817s
+[humanize]   aligning 160s / 817s
+[humanize]   aligning 200s / 817s
+[humanize]   aligning 240s / 817s
+[humanize]   aligning 280s / 817s
+[humanize]   aligning 320s / 817s
+[humanize]   aligning 360s / 817s
+[humanize]   aligning 400s / 817s
+[humanize]   aligning 440s / 817s
+[humanize]   aligning 480s / 817s
+[humanize]   aligning 520s / 817s
+[humanize]   aligning 560s / 817s
+[humanize]   aligning 600s / 817s
+[humanize]   aligning 640s / 817s
+[humanize]   aligning 680s / 817s
+[humanize]   aligning 720s / 817s
+[humanize]   aligning 760s / 817s
+[humanize]   aligning 800s / 817s
+[humanize]   aligning 817s / 817s
+[humanize]   cached -> ./.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/align.json
+[humanize]   2402 words aligned | 176 wpm | mean confidence 0.90 | 5% weak
+[humanize] curated clause breaks: 2
+[humanize] 32 sentence(s) held back from the speed-up (358 chunks stretched)
+[humanize]     0:26.7  262 wpm  x1.000 -> 262   That was one of the nicer ones.
+[humanize]     1:35.3  284 wpm  x1.000 -> 284   You were born in a car crash.
+[humanize]     1:40.4  264 wpm  x1.000 -> 264   I use it pretty much every few seconds.
+[humanize]     1:58.4  249 wpm  x1.005 -> 250   Nobody can pin it down, and even the top of that ran
+[humanize]     3:02.6  281 wpm  x1.000 -> 281   How long does it stay frozen?
+[humanize]     3:33.5  255 wpm  x1.000 -> 255   You're still freezing to death in a slushie the size
+[humanize]     4:09.2  314 wpm  x1.000 -> 314   I don't know what it is, and I don't like it.
+[humanize]     4:35.6  429 wpm  x1.000 -> 429   Keep an eye on them.
+[humanize]     5:31.4  348 wpm  x1.000 -> 348   Hug one if you want.
+[humanize]     5:32.6  246 wpm  x1.015 -> 250   Just know it's got a record.
+[humanize]     5:49.4  268 wpm  x1.000 -> 268   It took four people to carry it up the cliff.
+[humanize]     5:58.1  250 wpm  x1.000 -> 250   The whole animal was up to eight and a half feet lon
+[humanize]     6:33.9  300 wpm  x1.000 -> 300   I don't care what it hunted.
+[humanize]     7:56.2  242 wpm  x1.034 -> 250   That's your prize for surviving the end of the world
+[humanize]     ... and 18 more
+[humanize] inserted 4.1s at 65 boundaries {'comma': 45, 'paragraph': 16, 'sentence': 4}
+[humanize] studio master (classic, air 0.0)
+[humanize] loudnorm -14 LUFS / -1.5 dBTP
+[humanize] QC (delivered file): clean
+[humanize] done -> ./Terrifying Versions of Earth Youve Never Heard Of (final).mp3  (13:18.75)
+[voiceover] delivered ./Terrifying Versions of Earth Youve Never Heard Of (final).mp3 (25.6 MB, 13:18)

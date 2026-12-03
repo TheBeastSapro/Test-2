@@ -1,0 +1,43 @@
+{
+ "sections": [
+  {
+   "index": 0,
+   "text": "The Earth that wasn't a ball.\u0002",
+   "send_text": "The Earth that wasn't a ball.",
+   "is_heading": true,
+   "is_cta": false,
+   "after_silent_heading": false,
+   "chars": 29
+  },
+  {
+   "index": 1,
+   "text": "Something enormous slams into the baby Earth. People nickname it Theia, which I love, because nobody was there to ask its name.\n\nMaybe the hit is so violent that the Earth stops being a ball. It turns into a spinning, squashed, glowing blob of melted and vaporized rock, with part of it orbiting the rest. That shape even has a name, a synestia, which sounds like an allergy pill. Our actual Moon gets built inside that thing, in rock vapor at around six thousand degrees Fahrenheit.\n\nDrop yourself in there and try to find the ground. You can't. You're in a cloud of rock, and under your feet is more cloud. A few hundred years later the whole blob shrinks and rains back down into a planet made of lava, which, weirdly, is an upgrade.\n\nEarth, buddy. You were born in a car crash.",
+   "send_text": "Something enormous slams into the baby Earth. People nickname it Theia, which I love, because nobody was there to ask its name.\n\nMaybe the hit is so violent that the Earth stops being a ball. It turns into a spinning, squashed, glowing blob of melted and vaporized rock, with part of it orbiting the rest. That shape even has a name, a synestia, which sounds like an allergy pill. Our actual Moon gets built inside that thing, in rock vapor at around six thousand degrees Fahrenheit.\n\nDrop yourself in there and try to find the ground. You can't. You're in a cloud of rock, and under your feet is more cloud. A few hundred years later the whole blob shrinks and rains back down into a planet made of lava, which, weirdly, is an upgrade.\n\nEarth, buddy. You were born in a car crash.",
+   "is_heading": false,
+   "is_cta": false,
+   "after_silent_heading": false,
+   "chars": 781
+  }
+ ],
+ "marks": [
+  {
+   "index": 0,
+   "start": 0.0,
+   "end": 2.24,
+   "retimed": 1.0
+  },
+  {
+   "index": 1,
+   "start": 2.54,
+   "end": 11.1,
+   "retimed": 1.0
+  }
+ ],
+ "script_lines": [
+  "The Earth that wasn't a ball.",
+  "Something enormous slams into the baby Earth. People nickname it Theia, which I love, because nobody was there to ask its name.",
+  "Maybe the hit is so violent that the Earth stops being a ball. It turns into a spinning, squashed, glowing blob of melted and vaporized rock, with part of it orbiting the rest. That shape even has a name, a synestia, which sounds like an allergy pill. Our actual Moon gets built inside that thing, in rock vapor at around six thousand degrees Fahrenheit.",
+  "Drop yourself in there and try to find the ground. You can't. You're in a cloud of rock, and under your feet is more cloud. A few hundred years later the whole blob shrinks and rains back down into a planet made of lava, which, weirdly, is an upgrade.",
+  "Earth, buddy. You were born in a car crash."
+ ]
+}
