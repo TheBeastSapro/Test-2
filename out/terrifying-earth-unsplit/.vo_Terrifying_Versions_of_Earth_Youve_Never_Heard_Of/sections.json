@@ -263,103 +263,103 @@
   {
    "index": 7,
    "start": 242.82,
-   "end": 244.883,
-   "retimed": 0.85
+   "end": 244.58,
+   "retimed": 1.0
   },
   {
    "index": 8,
-   "start": 245.183,
-   "end": 340.543,
+   "start": 244.88,
+   "end": 340.24,
    "retimed": 1.0
   },
   {
    "index": 9,
-   "start": 340.763,
-   "end": 341.716,
-   "retimed": 1.18
+   "start": 340.46,
+   "end": 341.58,
+   "retimed": 1.0
   },
   {
    "index": 10,
-   "start": 342.016,
-   "end": 406.896,
+   "start": 341.88,
+   "end": 406.84,
    "retimed": 1.0
   },
   {
    "index": 11,
-   "start": 407.116,
-   "end": 408.796,
+   "start": 407.06,
+   "end": 408.74,
    "retimed": 1.0
   },
   {
    "index": 12,
-   "start": 409.096,
-   "end": 485.656,
+   "start": 409.04,
+   "end": 485.6,
    "retimed": 1.0
   },
   {
    "index": 13,
-   "start": 485.876,
-   "end": 486.916,
+   "start": 485.82,
+   "end": 486.86,
    "retimed": 1.0
   },
   {
    "index": 14,
-   "start": 487.216,
-   "end": 538.016,
+   "start": 487.16,
+   "end": 537.96,
    "retimed": 1.0
   },
   {
    "index": 15,
-   "start": 538.236,
-   "end": 540.076,
+   "start": 538.18,
+   "end": 540.02,
    "retimed": 1.0
   },
   {
    "index": 16,
-   "start": 540.376,
-   "end": 625.736,
+   "start": 540.32,
+   "end": 625.68,
    "retimed": 1.0
   },
   {
    "index": 17,
-   "start": 625.956,
-   "end": 627.044,
-   "retimed": 1.18
+   "start": 625.9,
+   "end": 627.18,
+   "retimed": 1.0
   },
   {
    "index": 18,
-   "start": 627.344,
-   "end": 683.664,
+   "start": 627.48,
+   "end": 683.8,
    "retimed": 1.0
   },
   {
    "index": 19,
-   "start": 683.884,
-   "end": 685.244,
+   "start": 684.02,
+   "end": 685.38,
    "retimed": 1.0
   },
   {
    "index": 20,
-   "start": 685.544,
-   "end": 746.904,
+   "start": 685.68,
+   "end": 747.04,
    "retimed": 1.0
   },
   {
    "index": 21,
-   "start": 747.124,
-   "end": 749.085,
-   "retimed": 0.85
+   "start": 747.26,
+   "end": 748.94,
+   "retimed": 1.0
   },
   {
    "index": 22,
-   "start": 749.385,
-   "end": 827.865,
+   "start": 749.24,
+   "end": 827.72,
    "retimed": 1.0
   },
   {
    "index": 23,
-   "start": 828.165,
-   "end": 833.365,
+   "start": 828.02,
+   "end": 833.22,
    "retimed": 1.0
   }
  ],

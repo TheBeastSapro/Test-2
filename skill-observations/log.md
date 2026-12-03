@@ -720,3 +720,18 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Suggested improvement:** --stitch-only must read --sections-json when it exists and never rewrite it, or refuse when the re-split disagrees with it. Add an --ab mode that renders one chapter unsplit, stitches both variants with the same heading take and gap, and gain-matches them at a level whose peaks stay below -1 dBFS.
 
 **Principle:** A stitch-only mode that rebuilds its own input contradicts its name; a tool reused for a one-off comparison must fail loudly when its inputs are reinterpreted.
+
+### Observation 48: On one-request-per-chapter takes, regen_span's whole-section transcript check falsely reverts good splices
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth", unsplit v4 render (--max-chunk 2000, 24 sections of up to ~95 s); fixing "My guess" read as "My desk"
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** scripts/regen_span.py inline verification; unsplit chunking
+
+**Issue:** The 19-char span ("My guess is people.", heard correctly) was spliced at 32.42-34.42 s in a 65 s section. The inline check transcribed the whole section and reported "a; i do not care" dropped, at 57-59 s, 23 s past the splice in audio copied from the original. regen_span reverted. A windowed transcription of 50 s to the end heard every word. This is Observation 14 (a whole-file transcript invents drops) moving into regen_span's own check, because sections are now ~3x longer. The splice was applied by hand from the tool's own spliced.wav. Two more findings: the end-edge window (+0.25 s) missed a silence that started 0.22 s after the ASR word end, so it was widened to +0.45 s. The level check said +3.87 dB, but the speech-only level of the new span (-15.2 dB) sits between its neighbours (-13.8 / -15.8), while the old take was the quiet outlier (-18.7). The whole-region RMS counts the silence. Unsplit vs split this script: 8 flags each, 1 real misread unsplit vs 2 split, and none recurred across the two renders.
+
+**Suggested improvement:** regen_span: verify only a window from cut_a-3 s to cut_b+3 s, transcribed on its own, plus a sample-identity assertion on everything outside the cut (it is copied, so it must match after decode). Report the level as active-speech RMS (frames above -40 dB), not the whole-region RMS.
+
+**Principle:** A verification has to scale with the unit it checks. When the unit grows, a whole-unit transcript starts inventing defects far from the edit, and a guard that reverts on them blocks correct work. Prove the untouched region identical by bytes, and transcribe only what changed.

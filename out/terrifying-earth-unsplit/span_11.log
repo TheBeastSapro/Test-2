@@ -1,0 +1,16 @@
+section 11: 1008 chars
+sentence          : 19 chars   (989 saved vs re-rolling the section)
+conditioning      : previous_text 501 chars, next_text 486 chars
+[readcheck] loading ASR (distil-large-v3, cpu float32) — first run downloads the model (distil-large-v3 is 1.5 GB on disk, measured)
+take duration     : 64.88s   sentence approx 32.58-34.08s
+cut points        : 32.420s and 34.420s (inside 180 ms and 220 ms of silence)
+approved by Sapro: “Ok”
+level             : replaced -20.28 dB, new -16.41 dB, difference +3.87 dB
+  (no gain is applied — if this is beyond about 1 dB, say so rather than correcting it silently)
+
+verifying the splice (destructive edit — must be proved harmless)
+  script 181 words, heard 177 words, ratio 0.9721
+
+REVERTED. The splice removed: a; i do not care
+.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/parts/sec_010.mp3 is restored byte-for-byte from .vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/parts/sec_010.mp3.pre-splice.
+Silencing something that turns out to be speech is worse than the defect it replaced, and it is invisible to every level and waveform check — only the transcript sees it.

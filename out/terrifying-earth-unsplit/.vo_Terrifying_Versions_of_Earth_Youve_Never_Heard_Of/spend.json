@@ -1,5 +1,5 @@
 {
- "spent": 12941,
+ "spent": 12960,
  "calls": [
   {
    "pid": 8391,
@@ -144,6 +144,13 @@
    "section": 23,
    "chars": 89,
    "when": "2026-12-03T17:15:05"
+  },
+  {
+   "pid": "regen_span",
+   "section": 10,
+   "chars": 19,
+   "when": "2026-12-03",
+   "note": "span 'My guess is people.', approved 'Ok'; splice verified by windowed ASR after the whole-section check false-reverted; debited by hand"
   }
  ]
 }
