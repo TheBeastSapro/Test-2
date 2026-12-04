@@ -675,3 +675,18 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Suggested improvement:** Merge claude/beautiful-noether-emmlj5 to main (needs Sapro's OK for a PR). Add to SKILL.md's top section: "Before any plan, run: git fetch --all; for each origin branch, compare max observation number in skill-observations/log.md against local; merge the newest voiceover branch." Add a pre-flight warning when a heading contains "pronunciation" but guide detection fails.
 
 **Principle:** When a fix is written down three times and the failure happens a fourth, the gap is that nobody has the authority or step to land it — escalate to the user for the merge instead of logging it again.
+
+### Observation 45: Repo agents registered mid-session are not callable as subagent types
+
+**Status:** OPEN
+**Date:** 2026-12-04
+**Session context:** /spacetory launcher, Stage 1 of the black hole script
+**Skill:** spacetory (launcher)
+**Type:** internal
+**Phase/Area:** Step 3, "follow the room's SKILL.md exactly"
+
+**Issue:** After add_repo, clone and register_repo_root, the room's agents (spacetory-researcher and the rest in .claude/agents/) were not in the Agent tool's type list; the call failed with "Agent type not found". The fallback was general-purpose with model sonnet, told to read and follow the agent's .md file. Also, the given title matched a parked slug, and ask.py's corpus missed the anchor channel, so its "closest premise: none" was misleading; a live same-title search found about 15 clones in 90 days.
+
+**Suggested improvement:** Launcher step 3: state the fallback (general-purpose, the agent file's model, the brief opens with "read .claude/agents/<name>.md and follow it"). Stage 0 for an owner title: always run a live same-title search beside ask.py, because the corpus can miss the anchor.
+
+**Principle:** When a launcher loads tools or agents at runtime, write down the fallback for when the registration does not take effect in the current session. A local corpus check needs a live check beside it whenever the corpus can miss the reference item.
