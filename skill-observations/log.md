@@ -690,3 +690,18 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Suggested improvement:** Launcher step 3: state the fallback (general-purpose, the agent file's model, the brief opens with "read .claude/agents/<name>.md and follow it"). Stage 0 for an owner title: always run a live same-title search beside ask.py, because the corpus can miss the anchor.
 
 **Principle:** When a launcher loads tools or agents at runtime, write down the fallback for when the registration does not take effect in the current session. A local corpus check needs a live check beside it whenever the corpus can miss the reference item.
+
+### Observation 46: A model's physics claim was relayed to the owner and locked before a simulation tested it
+
+**Status:** OPEN
+**Date:** 2026-12-04
+**Session context:** /spacetory, black hole script, Stage 2 and the fuel round
+**Skill:** spacetory (spacetory-script room)
+**Type:** internal
+**Phase/Area:** Stage 2 entry-list lock
+
+**Issue:** The list attacker inferred "nothing for 90 years, then everything in two days" from a toy model, and the advisor merge did not challenge it. The head writer showed it to the owner as the story's shape, and he locked it. A later Codex timing run disproved it: planets come loose over months to years, outside in, so the list needed a v2 and a re-lock. Two other relayed claims also flipped: Hook A was called false and then shown true, and Gaia BH21 was called invented and then found in Gaia DR4. Each flip happened because the head writer passed on one agent's verdict before the check that settles it had run.
+
+**Suggested improvement:** Stage 2: any entry that rests on a timing or outcome from a model needs the integrated run to report that quantity before the lock (the attacker even flagged "the N-body run blocks the order"). When telling the owner, label a claim "unverified until <check>" instead of stating it.
+
+**Principle:** Do not lock a decision on a claim whose settling check is still running. When a reviewer says a run "blocks" an item, gate the lock on it.
