@@ -1,3 +1,44 @@
 [voiceover] “Nothing About Neptune Is Normal... Here's Why” · 46 sections · 15094 chars
 [readcheck] loading ASR (distil-large-v3, cpu float32) — first run downloads the model (distil-large-v3 is 1.5 GB on disk, measured)
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[readcheck]   1/20 — wer 0.00, 173 wpm, 3.5s
+[readcheck]   2/20 — wer 0.00, 179 wpm, 65.2s
+[readcheck]   3/20 — wer 0.00, 175 wpm, 23.0s
+[readcheck]   4/20 — wer 0.00, 196 wpm, 30.0s
+[readcheck]   5/20 — wer 0.00, 189 wpm, 42.2s
+[readcheck]   6/20 — wer 0.00, 173 wpm, 28.4s
+[readcheck]   7/20 — wer 0.00, 179 wpm, 99.7s
+[readcheck]   8/20 — wer 0.00, 183 wpm, 123.9s
+[readcheck]   9/20 — wer 0.03, 172 wpm, 38.7s  REDO (2 problems)
+[readcheck]   10/20 — wer 0.00, 174 wpm, 14.4s
+[readcheck]   11/20 — wer 0.00, 170 wpm, 2.1s
+[readcheck]   12/20 — wer 0.02, 166 wpm, 45.5s  REDO (2 problems)
+[readcheck]   13/20 — wer 0.03, 186 wpm, 20.0s  REDO (1 problem)
+[readcheck]   14/20 — wer 0.01, 172 wpm, 92.4s  REDO (1 problem)
+[readcheck]   15/20 — wer 0.00, 168 wpm, 92.7s
+[readcheck]   16/20 — wer 0.00, 181 wpm, 112.0s  REDO (1 problem)
+[readcheck]   17/20 — wer 0.01, 175 wpm, 51.3s
+[readcheck]   18/20 — wer 0.02, 173 wpm, 30.5s  REDO (1 problem)
+[readcheck]   19/20 — wer 0.00, 167 wpm, 17.6s
+[readcheck]   20/20 — wer 0.00, 228 wpm, 3.2s
+REDO section 9 (172 wpm, 38.69s, wer 0.0275)
+     misread: after “…that heat inside and” expected “sunlight” heard “sunlights”
+     misread: after “…suns 11 year cycle” expected “its” heard “is”
+REDO section 12 (166 wpm, 45.48s, wer 0.0246)
+     misread: after “…their names are liberte” expected “egalite” heard “egality”
+     misread: after “…are liberte egalite and” expected “fraternite” heard “fraternity”
+REDO section 13 (186 wpm, 19.96s, wer 0.0323)
+     misread: after “…moon orbiting close by” expected “its” heard “is”
+REDO section 14 (172 wpm, 92.45s, wer 0.0114)
+     misread: after “…to about 6000000 a” expected “sevenfold” heard “fold”
+REDO section 16 (181 wpm, 111.96s, wer 0.003)
+     misread: after “…as a star it” expected “moves” heard “moved”
+REDO section 18 (173 wpm, 30.51s, wer 0.0215)
+     repeated or added: after “…keeps the same rhythm” expected “” heard “thank you”
+
+20 sections · 6 need a redo
+[voiceover] 6 section(s) flagged: 9, 12, 13, 14, 16, 18
+[voiceover] NOT re-rendering — that would send ~5,445 more characters and this run has spent 15,139 so far. The read-check evidence for each is above and in work/readcheck.json.
+[voiceover] To re-render them, approve the spend explicitly:
+    python3 /home/user/Test-2/.claude/skills/explaintory-voiceover/scripts/voiceover.py --script script_plain.txt --work work --from check --auto-redo --max-redos 1 --approve-spend 20584
+[voiceover] stopping before master; raw stitch at work/raw_stitched.wav
