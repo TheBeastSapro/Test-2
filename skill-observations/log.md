@@ -903,3 +903,15 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Suggested improvement:** Stage 2: any entry that rests on a timing or outcome from a model needs the integrated run to report that quantity before the lock (the attacker even flagged "the N-body run blocks the order"). When telling the owner, label a claim "unverified until <check>" instead of stating it.
 
 **Principle:** Do not lock a decision on a claim whose settling check is still running. When a reviewer says a run "blocks" an item, gate the lock on it.
+
+### Observation 61: Fifth recurrence — "unsplit" lived only on an unmerged branch; break-tag scripts have no pipeline path
+
+**Status:** OPEN
+**Date:** 2026-12-05
+**Session context:** "Nothing About Neptune Is Normal" v4 voiceover, "unsplit, follow the Voiceover tab and those breaks"
+**Skill:** explaintory-voiceover (also task-observer session start)
+**Type:** open-source
+**Phase/Area:** session start branch sync; script_prep / generate sectioning
+**Issue:** (1) The meaning of "unsplit" (one request per chapter body, --max-chunk 2000) was recorded only in voice-calibration.v4.json on claude/festive-cerf-w7e446, which was never merged; ccr-f96063a8 (log #54) was also ahead of the session branch. Found only because the session ran the branch-vs-log comparison #44/#51 prescribed; festive-cerf's #45-48 collided with ccr-f96063a8's #45-54 and were renumbered 55-58 on merge. (2) The Google Doc had three tabs; the Voiceover tab had no headings and 19 inline <break time="Xs" /> tags (0.4-2.5 s) instead. script_prep has no notion of break tags: they would have been sent to the model as text or split arbitrarily by --max-chunk. Handled with a driver (out/neptune/break_vo.py) that splits only at the tags and stitches the stated duration as total heard silence.
+**Suggested improvement:** (1) scripts/sync_branches.sh run at session start (as #51 proposed). (2) script_prep: treat a break tag as a section boundary carrying a gap value; generate.stitch honours it as total silence; verify.py measures those gaps in the delivered file. (3) Intake: when a doc has a tab titled "Voiceover", read that tab, not "Script".
+**Principle:** A user's shorthand ("unsplit") is a setting; store it where the next session reads by default, not on a side branch.
