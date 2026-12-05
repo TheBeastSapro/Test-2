@@ -2,3 +2,7 @@
 [humanize]   963.0s, peak -1.70 dBFS
 [humanize] QC (source): clean
 [humanize] declipped 0 over-full-scale region(s)
+[humanize] removed 1 splice fragment(s)
+[humanize]     5:00.875  175 ms  -9 dB
+[humanize] script: 33 lines, 2767 words
+[humanize] forced alignment (this is the slow part)
