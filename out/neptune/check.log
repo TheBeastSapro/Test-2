@@ -1,0 +1,3 @@
+[voiceover] “Nothing About Neptune Is Normal... Here's Why” · 46 sections · 15094 chars
+[readcheck] loading ASR (distil-large-v3, cpu float32) — first run downloads the model (distil-large-v3 is 1.5 GB on disk, measured)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
