@@ -927,3 +927,15 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Issue:** Stitch hit every target exactly; after atempo 1.05 + humanize (918.7 s -> 890.6 s) the gaps measured 0.81-0.98x of the stated break (2.5 s breaks at 2.03-2.45 s), compression varying across the file, so no single pre-scale could have fixed it (Obs 49/50/54 again). Fixed by Obs 54's procedure: locate each gap by expected position with drift (offset grew from -0.05 to -1.4 s; nearest-run matching picked a 0.23 s comma gap for #18 until changed to longest run within ±2 s), pad zeros at the midpoint, assert removed-inserts == original samples, encode once at 256k, re-measure on the decoded MP3. One gap read 2.80 s at -50 dB because a -54 dB blip split it, trimmed by 0.28 s of zeros. Read-check: 7 flags, 6 false (homophones its/it's, Whisper "Thank you" hallucination on a silent tail, compound "seven-fold", French names), 1 MMS_FA tie (moves/moved) sent as a 4.5 s excerpt. LUFS -15.3 (Obs 35 again).
 **Suggested improvement:** Ship out/neptune/gapfix.py as a stage: inputs = section marks with break_after; match by longest silent run within a drift window; pad/trim at midpoint; assert identity; measure on the decoded delivery. readcheck: drop trailing additions when the audio after the last aligned word is below -55 dB (Whisper end-of-file hallucination).
 **Principle:** A requested duration is a result only once measured on the delivered file; match landmarks by shape (longest run) not nearest position when the timeline drifts.
+
+### Observation 63: Observation 53 recurred — the master's fragment removal cut "Nep" off "Neptune" at a section start, QC said clean
+
+**Status:** OPEN
+**Date:** 2026-12-05
+**Session context:** Neptune VO, re-master without atempo at Sapro's request ("Can you remove the tempo?")
+**Skill:** explaintory-vo-master (humanize.py), explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** humanize.py splice-fragment removal
+**Issue:** "removed 1 splice fragment(s): 5:00.875 175 ms -9 dB" — 27 ms after a 2.5 s break, the first syllable of "Neptune" (take: ~180 ms at -12..-2 dB, then the p/t closure at -54 dB, then "tune"). The break silence on one side and v4's near-digital closure on the other made the syllable look fenced. QC said clean; windowed ASR still heard "Neptune" (it fills the word from context), so only the envelope comparison against the raw take caught it. The tempo-1.05 master of the same takes removed nothing, so whether it fires depends on the exact timing. Fixed by re-mastering with --keep-glitches (alignment cached).
+**Suggested improvement:** Obs 53's fix is still unapplied, so make it structural: humanize.py must refuse to remove any fragment louder than -20 dB or overlapping a forced-aligned word span. Until then, voiceover-pipeline runs on v4 pass --keep-glitches by default, since every confirmed real removal on v4 was speech.
+**Principle:** A cleanup step that has deleted speech twice is not a cleanup step to run by default; flip its default before the third time, rather than relying on someone reading its log.
