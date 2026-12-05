@@ -1,0 +1,3 @@
+[readcheck] loading ASR (distil-large-v3, cpu float32) — first run downloads the model (distil-large-v3 is 1.5 GB on disk, measured)
+A 152 0.9728 [('insert', [], ['the', 'earth', 'that', 'was']), ('replace', ['theia'], ['people']), ('replace', ['synestia'], ['a'])]
+B 152 0.9728 [('insert', [], ['the', 'earth', 'that', 'was']), ('replace', ['theia'], ['people']), ('replace', ['synestia'], ['a'])]

@@ -1,0 +1,73 @@
+{
+ "duration": 798.792,
+ "qc": [],
+ "lufs": -15.4,
+ "true_peak": -1.4,
+ "lra": 2.1,
+ "asr_words": 2386,
+ "script_words": 2402,
+ "wer": 0.0175,
+ "overall_wpm": 180.4,
+ "articulation_wpm": 212.8,
+ "pauses_explained": 364,
+ "pauses_unexplained": [
+  {
+   "at": 12.57,
+   "gap": 0.193,
+   "after": "dam",
+   "before": "just"
+  },
+  {
+   "at": 13.0,
+   "gap": 0.162,
+   "after": "just",
+   "before": "quit."
+  },
+  {
+   "at": 262.2,
+   "gap": 0.262,
+   "after": "just",
+   "before": "gone."
+  },
+  {
+   "at": 281.64,
+   "gap": 0.186,
+   "after": "layer",
+   "before": "dies"
+  },
+  {
+   "at": 335.3,
+   "gap": 0.161,
+   "after": "it",
+   "before": "is"
+  },
+  {
+   "at": 405.28,
+   "gap": 0.15,
+   "after": "it's",
+   "before": "always"
+  },
+  {
+   "at": 414.75,
+   "gap": 0.168,
+   "after": "afterward",
+   "before": "you're"
+  },
+  {
+   "at": 546.64,
+   "gap": 0.199,
+   "after": "labeled",
+   "before": "croc."
+  },
+  {
+   "at": 650.56,
+   "gap": 0.141,
+   "after": "there",
+   "before": "is"
+  }
+ ],
+ "chapters": {
+  "in_script": 11,
+  "found_in_audio": 9
+ }
+}

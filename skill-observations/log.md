@@ -813,3 +813,63 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Issue:** The stitch used 0.52:0.66 / 0.35:0.50, i.e. the range divided by 0.875 from Observations 49-50 (0.90, then 0.85). This master shortened the file only 0.97x (836.6 s to 811 s). It also added about 0.13 s after Holmberg 15A and J0100, both 0.56 s against stitch targets of 0.41 and 0.44. 5 of 9 after-heading gaps landed above 0.45 and one before-gap at 0.62. Fixed at zero credits: re-ran the master to WAV (cached alignment, about 1 min), cut 6 gaps at their midpoints (removed regions -84 dBFS or below, every sample outside the cuts asserted identical), encoded once at the master's own settings (libmp3lame 256k), and windowed-transcribed every cut. Final: before 0.49-0.56 s, after 0.35-0.44 s.
 **Suggested improvement:** Make the post-master gap fit the standard step instead of guessing compensation. Stitch at the requested range with no compensation, master to WAV, measure every heading gap, trim or pad at the midpoint into range with the identical-samples invariant, then encode once. Report the delivered-file gaps.
 **Principle:** When a downstream stage's effect on a duration varies run to run (0.85, 0.90, 0.97), stop predicting it. Measure after it and correct there.
+
+### Observation 55: v4 calibration found on main first time — the #44 merge worked; guide pre-flight trips on parenthetical headwords
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth You've Never Heard Of", v4 voiceover, plan stage
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** session start; voiceover.py PRE-FLIGHT guide cross-check
+
+**Issue:** First v4 job since PR #15 merged. voice-calibration.v4.json and observations 26-44 were on the main line, so the plan used the approved v4 settings with no rebuild from docs, ending the #29/#37/#41/#44 recurrence. Separately, PRE-FLIGHT warned that guide entry 'desert ("built for desert")' is absent from the narration: the guide writes a disambiguating context in parentheses after the headword, and the cross-check compares the whole key. The word is present. The source doc also wraps the script in a "# Script" H1 followed by a ~1,300-line storyboard; it was cut by hand at the "# Storyboard" H1 before planning.
+
+**Suggested improvement:** In the guide parser, strip a trailing parenthetical from the headword and keep it as context, so the cross-check tests "desert". In intake, when the first H1 is literally "Script" and a later H1 is "Storyboard", take only the block between them.
+
+**Principle:** A structural fix that lands on the main line ends a recurrence that four written reminders did not; and a pre-flight warning that fires on a known-benign pattern trains the reader to skip the warnings.
+
+### Observation 56: regen_span refused a sentence-final span because the word's decay outran the 0.25 s silence window
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth", v4, fixing "lying" heard as "lined" (ASR 0.94, MMS_FA margin -30 for the script reading)
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** scripts/regen_span.py end-edge silence search
+
+**Issue:** The sentence was the last in its section. "leaves." decays to about 20.85 s while ASR puts its end at 20.60 s, so the end-edge search window (p1-0.10 to p1+0.25) held no silence and the tool REFUSED, recommending a 311-char section re-roll instead of an 80-char span. The file end is a valid cut, because the stitch adds exact silence after each section. Fixed this session: when the sentence ends the take, cut at the file end and drop the empty tail from the concat. Read-check triage this run: 8 flagged sections, about 2,696 chars if re-rolled. Homophones (see/sea, slushie/slushy, chili/chilly, waits/weights) and MMS_FA wins for the script reading (the/a, in/and, a/to, weather/weathers, fern sea) cleared 6. Two remained: "lying"/"lined" (real) and "in"/"and" before "rotten" (FA -6.3, conf 0.77, likely a reduced "in").
+
+**Suggested improvement:** Keep the sentence-final rule. readcheck should drop a single-word substitution when the heard and expected words are homophones (a CMUdict phone-sequence match), since four of eight flags were exactly that.
+
+**Principle:** A safety refusal must recognise edges that are safe by construction; refusing them pushes the user toward the more expensive, less precise fix that the refusal exists to prevent.
+
+### Observation 57: generate.py --stitch-only overwrites --sections-json with a re-split of --script, so an ad-hoc A/B stitch silently drops sections
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth", Sapro asked for a chapter-1 A/B: split into 3 requests vs one 781-char request
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** generate.py --stitch-only; A/B procedure
+
+**Issue:** To stitch A (title + 3 body takes), a hand-built sections JSON was passed with --stitch-only. generate.py re-split --script with --max-chunk 2000, overwrote the JSON with 2 sections, and stitched only 2 of the 4 takes (0.2 min instead of 0.8). The only sign was the duration. Fixed by calling generate.stitch() directly with the section list. Loudness-matching the clips at -16 LUFS gave MP3 peaks of +0.1 and +1.2 dBFS, so both were matched at -18.5 LUFS instead (peaks -2.4 / -1.3). verify.py again reported the Observation 43 pattern: 9 unexplained 141-262 ms pauses at boundaries with no punctuation and no curated break. humanize.py only inserts at punctuation and curated pairs, so they come from the take by construction. "9 of 11 chapters" was the two names the read-check had already flagged as ASR spellings (Thernsey, MTC). Measured -15.4 LUFS, the Observation 35 shortfall.
+
+**Suggested improvement:** --stitch-only must read --sections-json when it exists and never rewrite it, or refuse when the re-split disagrees with it. Add an --ab mode that renders one chapter unsplit, stitches both variants with the same heading take and gap, and gain-matches them at a level whose peaks stay below -1 dBFS.
+
+**Principle:** A stitch-only mode that rebuilds its own input contradicts its name; a tool reused for a one-off comparison must fail loudly when its inputs are reinterpreted.
+
+### Observation 58: On one-request-per-chapter takes, regen_span's whole-section transcript check falsely reverts good splices
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth", unsplit v4 render (--max-chunk 2000, 24 sections of up to ~95 s); fixing "My guess" read as "My desk"
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** scripts/regen_span.py inline verification; unsplit chunking
+
+**Issue:** The 19-char span ("My guess is people.", heard correctly) was spliced at 32.42-34.42 s in a 65 s section. The inline check transcribed the whole section and reported "a; i do not care" dropped, at 57-59 s, 23 s past the splice in audio copied from the original. regen_span reverted. A windowed transcription of 50 s to the end heard every word. This is Observation 14 (a whole-file transcript invents drops) moving into regen_span's own check, because sections are now ~3x longer. The splice was applied by hand from the tool's own spliced.wav. Two more findings: the end-edge window (+0.25 s) missed a silence that started 0.22 s after the ASR word end, so it was widened to +0.45 s. The level check said +3.87 dB, but the speech-only level of the new span (-15.2 dB) sits between its neighbours (-13.8 / -15.8), while the old take was the quiet outlier (-18.7). The whole-region RMS counts the silence. Unsplit vs split this script: 8 flags each, 1 real misread unsplit vs 2 split, and none recurred across the two renders.
+
+**Suggested improvement:** regen_span: verify only a window from cut_a-3 s to cut_b+3 s, transcribed on its own, plus a sample-identity assertion on everything outside the cut (it is copied, so it must match after decode). Report the level as active-speech RMS (frames above -40 dB), not the whole-region RMS.
+
+**Principle:** A verification has to scale with the unit it checks. When the unit grows, a whole-unit transcript starts inventing defects far from the edit, and a guard that reverts on them blocks correct work. Prove the untouched region identical by bytes, and transcribe only what changed.

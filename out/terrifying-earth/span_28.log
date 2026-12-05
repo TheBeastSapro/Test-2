@@ -1,0 +1,16 @@
+section 28: 335 chars
+sentence          : 103 chars   (232 saved vs re-rolling the section)
+conditioning      : previous_text 231 chars, next_text 0 chars
+[readcheck] loading ASR (distil-large-v3, cpu float32) — first run downloads the model (distil-large-v3 is 1.5 GB on disk, measured)
+take duration     : 20.24s   sentence approx 14.78-20.04s
+cut points        : 14.640s and 20.240s (inside 220 ms and 0 ms of silence)
+approved by Sapro: “Go”
+level             : replaced -15.97 dB, new -14.86 dB, difference +1.11 dB
+  (no gain is applied — if this is beyond about 1 dB, say so rather than correcting it silently)
+
+verifying the splice (destructive edit — must be proved harmless)
+  script 64 words, heard 64 words, ratio 0.9688
+  dropped runs: NONE — every script word still present
+
+spliced into .vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/parts/sec_027.mp3   (backup at .vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/parts/sec_027.mp3.pre-splice)
+NEXT: re-stitch and re-master; the section file is updated in place.

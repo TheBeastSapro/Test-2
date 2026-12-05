@@ -1,0 +1,3 @@
+file '/home/user/Test-2/out/terrifying-earth-unsplit/.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/parts/_span/head.wav'
+file '/home/user/Test-2/out/terrifying-earth-unsplit/.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/parts/_span/mid.wav'
+file '/home/user/Test-2/out/terrifying-earth-unsplit/.vo_Terrifying_Versions_of_Earth_Youve_Never_Heard_Of/parts/_span/tail.wav'

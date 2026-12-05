@@ -1,0 +1,156 @@
+{
+ "spent": 12960,
+ "calls": [
+  {
+   "pid": 8391,
+   "section": 0,
+   "chars": 745,
+   "when": "2026-12-03T17:11:55"
+  },
+  {
+   "pid": 8391,
+   "section": 1,
+   "chars": 29,
+   "when": "2026-12-03T17:11:56"
+  },
+  {
+   "pid": 8391,
+   "section": 2,
+   "chars": 781,
+   "when": "2026-12-03T17:12:08"
+  },
+  {
+   "pid": 8391,
+   "section": 3,
+   "chars": 11,
+   "when": "2026-12-03T17:12:09"
+  },
+  {
+   "pid": 8391,
+   "section": 4,
+   "chars": 1150,
+   "when": "2026-12-03T17:12:26"
+  },
+  {
+   "pid": 8391,
+   "section": 5,
+   "chars": 13,
+   "when": "2026-12-03T17:12:27"
+  },
+  {
+   "pid": 8391,
+   "section": 6,
+   "chars": 1015,
+   "when": "2026-12-03T17:12:42"
+  },
+  {
+   "pid": 8391,
+   "section": 7,
+   "chars": 20,
+   "when": "2026-12-03T17:12:42"
+  },
+  {
+   "pid": 8391,
+   "section": 8,
+   "chars": 1520,
+   "when": "2026-12-03T17:13:03"
+  },
+  {
+   "pid": 8391,
+   "section": 9,
+   "chars": 11,
+   "when": "2026-12-03T17:13:04"
+  },
+  {
+   "pid": 8391,
+   "section": 10,
+   "chars": 1008,
+   "when": "2026-12-03T17:13:18"
+  },
+  {
+   "pid": 8391,
+   "section": 11,
+   "chars": 19,
+   "when": "2026-12-03T17:13:19"
+  },
+  {
+   "pid": 8391,
+   "section": 12,
+   "chars": 1276,
+   "when": "2026-12-03T17:13:38"
+  },
+  {
+   "pid": 8391,
+   "section": 13,
+   "chars": 12,
+   "when": "2026-12-03T17:13:38"
+  },
+  {
+   "pid": 8391,
+   "section": 14,
+   "chars": 769,
+   "when": "2026-12-03T17:13:50"
+  },
+  {
+   "pid": 8391,
+   "section": 15,
+   "chars": 24,
+   "when": "2026-12-03T17:13:50"
+  },
+  {
+   "pid": 8391,
+   "section": 16,
+   "chars": 1354,
+   "when": "2026-12-03T17:14:11"
+  },
+  {
+   "pid": 8391,
+   "section": 17,
+   "chars": 13,
+   "when": "2026-12-03T17:14:12"
+  },
+  {
+   "pid": 8391,
+   "section": 18,
+   "chars": 838,
+   "when": "2026-12-03T17:14:27"
+  },
+  {
+   "pid": 8391,
+   "section": 19,
+   "chars": 14,
+   "when": "2026-12-03T17:14:28"
+  },
+  {
+   "pid": 8391,
+   "section": 20,
+   "chars": 942,
+   "when": "2026-12-03T17:14:42"
+  },
+  {
+   "pid": 8391,
+   "section": 21,
+   "chars": 26,
+   "when": "2026-12-03T17:14:43"
+  },
+  {
+   "pid": 8391,
+   "section": 22,
+   "chars": 1262,
+   "when": "2026-12-03T17:15:04"
+  },
+  {
+   "pid": 8391,
+   "section": 23,
+   "chars": 89,
+   "when": "2026-12-03T17:15:05"
+  },
+  {
+   "pid": "regen_span",
+   "section": 10,
+   "chars": 19,
+   "when": "2026-12-03",
+   "note": "span 'My guess is people.', approved 'Ok'; splice verified by windowed ASR after the whole-section check false-reverted; debited by hand"
+  }
+ ]
+}
