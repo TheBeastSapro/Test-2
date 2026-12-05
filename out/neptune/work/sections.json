@@ -8,7 +8,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 58,
-   "break_after": 0.6
+   "break_after": 0.6,
+   "start": 0.0,
+   "end": 3.44
   },
   {
    "index": 1,
@@ -18,7 +20,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 1056,
-   "break_after": 0.9
+   "break_after": 0.9,
+   "start": 3.849,
+   "end": 69.049
   },
   {
    "index": 2,
@@ -28,7 +32,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 371,
-   "break_after": 2.5
+   "break_after": 2.5,
+   "start": 69.705,
+   "end": 92.665
   },
   {
    "index": 3,
@@ -38,7 +44,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 523,
-   "break_after": 0.5
+   "break_after": 0.5,
+   "start": 95.056,
+   "end": 125.056
   },
   {
    "index": 4,
@@ -48,7 +56,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 700,
-   "break_after": 1.0
+   "break_after": 1.0,
+   "start": 125.413,
+   "end": 167.573
   },
   {
    "index": 5,
@@ -58,7 +68,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 461,
-   "break_after": 2.5
+   "break_after": 2.5,
+   "start": 168.38,
+   "end": 196.7
   },
   {
    "index": 6,
@@ -68,7 +80,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 1640,
-   "break_after": 2.5
+   "break_after": 2.5,
+   "start": 199.323,
+   "end": 299.003
   },
   {
    "index": 7,
@@ -78,7 +92,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 2027,
-   "break_after": 2.5
+   "break_after": 2.5,
+   "start": 301.373,
+   "end": 425.213
   },
   {
    "index": 8,
@@ -88,7 +104,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 637,
-   "break_after": 1.6
+   "break_after": 1.6,
+   "start": 427.428,
+   "end": 466.068
   },
   {
    "index": 9,
@@ -98,7 +116,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 231,
-   "break_after": 0.4
+   "break_after": 0.4,
+   "start": 467.365,
+   "end": 481.765
   },
   {
    "index": 10,
@@ -108,7 +128,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 28,
-   "break_after": 2.5
+   "break_after": 2.5,
+   "start": 481.876,
+   "end": 483.956
   },
   {
    "index": 11,
@@ -118,7 +140,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 707,
-   "break_after": 0.7
+   "break_after": 0.7,
+   "start": 486.425,
+   "end": 531.865
   },
   {
    "index": 12,
@@ -128,7 +152,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 325,
-   "break_after": 2.5
+   "break_after": 2.5,
+   "start": 532.29,
+   "end": 552.21
   },
   {
    "index": 13,
@@ -138,7 +164,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 1473,
-   "break_after": 2.5
+   "break_after": 2.5,
+   "start": 554.675,
+   "end": 647.075
   },
   {
    "index": 14,
@@ -148,7 +176,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 1438,
-   "break_after": 2.5
+   "break_after": 2.5,
+   "start": 649.662,
+   "end": 742.302
   },
   {
    "index": 15,
@@ -158,7 +188,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 1823,
-   "break_after": 2.5
+   "break_after": 2.5,
+   "start": 744.743,
+   "end": 856.663
   },
   {
    "index": 16,
@@ -168,7 +200,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 826,
-   "break_after": 0.9
+   "break_after": 0.9,
+   "start": 858.954,
+   "end": 910.234
   },
   {
    "index": 17,
@@ -178,7 +212,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 480,
-   "break_after": 1.5
+   "break_after": 1.5,
+   "start": 910.762,
+   "end": 941.242
   },
   {
    "index": 18,
@@ -188,7 +224,9 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 280,
-   "break_after": 1.8
+   "break_after": 1.8,
+   "start": 942.403,
+   "end": 959.923
   },
   {
    "index": 19,
@@ -198,7 +236,144 @@
    "is_cta": false,
    "after_silent_heading": false,
    "chars": 55,
-   "break_after": null
+   "break_after": null,
+   "start": 961.48,
+   "end": 964.6
+  }
+ ],
+ "gaps": [
+  {
+   "after": 0,
+   "break": 0.6,
+   "target": 0.63,
+   "total": 0.63,
+   "inserted": 0.409
+  },
+  {
+   "after": 1,
+   "break": 0.9,
+   "target": 0.945,
+   "total": 0.945,
+   "inserted": 0.656
+  },
+  {
+   "after": 2,
+   "break": 2.5,
+   "target": 2.625,
+   "total": 2.625,
+   "inserted": 2.391
+  },
+  {
+   "after": 3,
+   "break": 0.5,
+   "target": 0.525,
+   "total": 0.525,
+   "inserted": 0.357
+  },
+  {
+   "after": 4,
+   "break": 1.0,
+   "target": 1.05,
+   "total": 1.05,
+   "inserted": 0.807
+  },
+  {
+   "after": 5,
+   "break": 2.5,
+   "target": 2.625,
+   "total": 2.625,
+   "inserted": 2.623
+  },
+  {
+   "after": 6,
+   "break": 2.5,
+   "target": 2.625,
+   "total": 2.625,
+   "inserted": 2.369
+  },
+  {
+   "after": 7,
+   "break": 2.5,
+   "target": 2.625,
+   "total": 2.625,
+   "inserted": 2.215
+  },
+  {
+   "after": 8,
+   "break": 1.6,
+   "target": 1.68,
+   "total": 1.68,
+   "inserted": 1.297
+  },
+  {
+   "after": 9,
+   "break": 0.4,
+   "target": 0.42,
+   "total": 0.42,
+   "inserted": 0.111
+  },
+  {
+   "after": 10,
+   "break": 2.5,
+   "target": 2.625,
+   "total": 2.625,
+   "inserted": 2.469
+  },
+  {
+   "after": 11,
+   "break": 0.7,
+   "target": 0.735,
+   "total": 0.735,
+   "inserted": 0.426
+  },
+  {
+   "after": 12,
+   "break": 2.5,
+   "target": 2.625,
+   "total": 2.625,
+   "inserted": 2.464
+  },
+  {
+   "after": 13,
+   "break": 2.5,
+   "target": 2.625,
+   "total": 2.625,
+   "inserted": 2.588
+  },
+  {
+   "after": 14,
+   "break": 2.5,
+   "target": 2.625,
+   "total": 2.625,
+   "inserted": 2.441
+  },
+  {
+   "after": 15,
+   "break": 2.5,
+   "target": 2.625,
+   "total": 2.625,
+   "inserted": 2.291
+  },
+  {
+   "after": 16,
+   "break": 0.9,
+   "target": 0.945,
+   "total": 0.945,
+   "inserted": 0.527
+  },
+  {
+   "after": 17,
+   "break": 1.5,
+   "target": 1.575,
+   "total": 1.575,
+   "inserted": 1.162
+  },
+  {
+   "after": 18,
+   "break": 1.8,
+   "target": 1.89,
+   "total": 1.89,
+   "inserted": 1.557
   }
  ]
 }
