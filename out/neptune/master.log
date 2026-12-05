@@ -1,2 +1,7 @@
 [humanize] decoding
 [humanize]   918.7s, peak -1.71 dBFS
+[humanize] QC (source): clean
+[humanize] declipped 0 over-full-scale region(s)
+[humanize] removed 0 splice fragment(s)
+[humanize] script: 49 lines, 2767 words
+[humanize] forced alignment (this is the slow part)
