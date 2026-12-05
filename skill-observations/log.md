@@ -873,3 +873,33 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Suggested improvement:** regen_span: verify only a window from cut_a-3 s to cut_b+3 s, transcribed on its own, plus a sample-identity assertion on everything outside the cut (it is copied, so it must match after decode). Report the level as active-speech RMS (frames above -40 dB), not the whole-region RMS.
 
 **Principle:** A verification has to scale with the unit it checks. When the unit grows, a whole-unit transcript starts inventing defects far from the edit, and a guard that reverts on them blocks correct work. Prove the untouched region identical by bytes, and transcribe only what changed.
+
+### Observation 59: Repo agents registered mid-session are not callable as subagent types
+
+**Status:** OPEN
+**Date:** 2026-12-04
+**Session context:** /spacetory launcher, Stage 1 of the black hole script
+**Skill:** spacetory (launcher)
+**Type:** internal
+**Phase/Area:** Step 3, "follow the room's SKILL.md exactly"
+
+**Issue:** After add_repo, clone and register_repo_root, the room's agents (spacetory-researcher and the rest in .claude/agents/) were not in the Agent tool's type list; the call failed with "Agent type not found". The fallback was general-purpose with model sonnet, told to read and follow the agent's .md file. Also, the given title matched a parked slug, and ask.py's corpus missed the anchor channel, so its "closest premise: none" was misleading; a live same-title search found about 15 clones in 90 days.
+
+**Suggested improvement:** Launcher step 3: state the fallback (general-purpose, the agent file's model, the brief opens with "read .claude/agents/<name>.md and follow it"). Stage 0 for an owner title: always run a live same-title search beside ask.py, because the corpus can miss the anchor.
+
+**Principle:** When a launcher loads tools or agents at runtime, write down the fallback for when the registration does not take effect in the current session. A local corpus check needs a live check beside it whenever the corpus can miss the reference item.
+
+### Observation 60: A model's physics claim was relayed to the owner and locked before a simulation tested it
+
+**Status:** OPEN
+**Date:** 2026-12-04
+**Session context:** /spacetory, black hole script, Stage 2 and the fuel round
+**Skill:** spacetory (spacetory-script room)
+**Type:** internal
+**Phase/Area:** Stage 2 entry-list lock
+
+**Issue:** The list attacker inferred "nothing for 90 years, then everything in two days" from a toy model, and the advisor merge did not challenge it. The head writer showed it to the owner as the story's shape, and he locked it. A later Codex timing run disproved it: planets come loose over months to years, outside in, so the list needed a v2 and a re-lock. Two other relayed claims also flipped: Hook A was called false and then shown true, and Gaia BH21 was called invented and then found in Gaia DR4. Each flip happened because the head writer passed on one agent's verdict before the check that settles it had run.
+
+**Suggested improvement:** Stage 2: any entry that rests on a timing or outcome from a model needs the integrated run to report that quantity before the lock (the attacker even flagged "the N-body run blocks the order"). When telling the owner, label a claim "unverified until <check>" instead of stating it.
+
+**Principle:** Do not lock a decision on a claim whose settling check is still running. When a reviewer says a run "blocks" an item, gate the lock on it.
