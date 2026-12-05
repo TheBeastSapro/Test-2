@@ -5,3 +5,46 @@
 [humanize] removed 0 splice fragment(s)
 [humanize] script: 49 lines, 2767 words
 [humanize] forced alignment (this is the slow part)
+[humanize]   aligning 40s / 919s
+[humanize]   aligning 80s / 919s
+[humanize]   aligning 120s / 919s
+[humanize]   aligning 160s / 919s
+[humanize]   aligning 200s / 919s
+[humanize]   aligning 240s / 919s
+[humanize]   aligning 280s / 919s
+[humanize]   aligning 320s / 919s
+[humanize]   aligning 360s / 919s
+[humanize]   aligning 400s / 919s
+[humanize]   aligning 440s / 919s
+[humanize]   aligning 480s / 919s
+[humanize]   aligning 520s / 919s
+[humanize]   aligning 560s / 919s
+[humanize]   aligning 600s / 919s
+[humanize]   aligning 640s / 919s
+[humanize]   aligning 680s / 919s
+[humanize]   aligning 720s / 919s
+[humanize]   aligning 760s / 919s
+[humanize]   aligning 800s / 919s
+[humanize]   aligning 840s / 919s
+[humanize]   aligning 880s / 919s
+[humanize]   aligning 919s / 919s
+[humanize]   cached -> work/align.json
+[humanize]   2767 words aligned | 181 wpm | mean confidence 0.90 | 5% weak
+[humanize] curated clause breaks: 5
+[humanize] 11 sentence(s) held back from the speed-up (351 chunks stretched)
+[humanize]     1:30.7  261 wpm  x1.000 -> 261   Start with the weather, since the whole point of cra
+[humanize]     1:55.9  271 wpm  x1.000 -> 271   You'd at least want that storm to stay put, so you'd
+[humanize]     2:33.8  344 wpm  x1.000 -> 344   I'd have written it off right there.
+[humanize]     4:02.2  265 wpm  x1.000 -> 265   I can't think of a worse thing to navigate with.
+[humanize]     6:55.3  262 wpm  x1.000 -> 262   The clouds keep time with it anyway.
+[humanize]     7:46.3  242 wpm  x1.034 -> 250   Rings are supposed to be the part that holds still.
+[humanize]     9:16.7  250 wpm  x1.001 -> 250   So it most likely wasn't born in that cloud at all.
+[humanize]     9:21.2  247 wpm  x1.013 -> 250   How do you catch something that big?
+[humanize]     12:10.4  248 wpm  x1.008 -> 250   Where would a planet have to sit to tug Uranus like 
+[humanize]     15:09.3  248 wpm  x1.009 -> 250   The more of it we work out, the less Neptune looks l
+[humanize]     15:15.9  288 wpm  x1.000 -> 288   I think it's the reason the edge looks the way it do
+[humanize] inserted 3.1s at 47 boundaries {'comma': 46, 'sentence': 1}
+[humanize] studio master (classic, air 0.0)
+[humanize] loudnorm -14 LUFS / -1.5 dBTP
+[humanize] QC (delivered file): clean
+[humanize] done -> work/master.wav  (14:50.56)
