@@ -1,0 +1,710 @@
+{
+ "results": [
+  {
+   "index": 0,
+   "duration": 2.19,
+   "wpm": 109,
+   "peak_dbfs": -1.168078,
+   "wer": 0.25,
+   "problems": [
+    "speaking rate 109 wpm is outside 120–240, and the transcript disagrees — text was dropped or repeated"
+   ],
+   "regen": true,
+   "hard": [],
+   "text": "Milky Way and Andromeda.",
+   "heard": "Nookie Way and Andromeda."
+  },
+  {
+   "index": 1,
+   "duration": 28.45,
+   "wpm": 177,
+   "peak_dbfs": -0.897108,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "On a dark night, you can see the big galaxy next door, Andromeda, as a faint smudge. It's falling toward us, and two teams can't agree on whether it hits. Its speed is about a quarter of a million miles an hour.\nThat would get you from Earth to the Moon in about one lunch break. This is the mildest of 13 disturbing space theories, climbing to whether you're real. The old story was a sure crash, four or five billion years from now.",
+   "heard": "On a dark night, you can see the big galaxy next door, Andromeda, as a faint smudge. It's falling toward us, and two teams can't agree on whether it hits. Its speed is about a quarter of a million miles an hour. That would get you from Earth to the moon in about one lunch break. This is the mildest of 13 disturbing space theories, climbing to whether you're real. The old story was a sure crash, four or five billion years from now."
+  },
+  {
+   "index": 2,
+   "duration": 27.09,
+   "wpm": 168,
+   "peak_dbfs": -0.844686,
+   "wer": 0.0133,
+   "problems": [
+    "misread: after “…to how fast andromeda” expected “drifts” heard “drift”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "drifts",
+     "drift",
+     "to how fast andromeda"
+    ]
+   ],
+   "text": "In 2025, one team gave it about a coin flip over the next 10 billion years. A second team looked at the same stretch of time and got nine in ten. That's two weather apps arguing over the same crash.\nIt comes down to how fast Andromeda drifts sideways across our sky. Small galaxies tugging on both of us make it even harder to call. Up close, both galaxies are mostly empty space between their stars.",
+   "heard": "In 2025, one team gave it about a coin flip over the next 10 billion years. A second team looked at the same stretch of time and got 9 in 10. That's two weather apps arguing over the same crash. It comes down to how fast Andromeda drift sideways across our sky. Small galaxies tugging on both of us make it even harder to call. Up close, both galaxies are mostly empty space between their stars."
+  },
+  {
+   "index": 3,
+   "duration": 13.71,
+   "wpm": 157,
+   "peak_dbfs": -0.661656,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "So the stars would almost never collide, like two swarms of fireflies drifting through each other. It's the galaxies that could merge, slowly turning two into one. Something much bigger is pulling on both of us.",
+   "heard": "So the stars would almost never collide, like two swarms of fireflies drifting through each other. It's the galaxies that could merge, slowly turning two into one. Something much bigger is pulling on both of us."
+  },
+  {
+   "index": 4,
+   "duration": 1.72,
+   "wpm": 104,
+   "peak_dbfs": -0.700996,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The Great Attractor.",
+   "heard": "The Great Attractor"
+  },
+  {
+   "index": 5,
+   "duration": 28.84,
+   "wpm": 154,
+   "peak_dbfs": -0.817319,
+   "wer": 0.0135,
+   "problems": [
+    "misread: after “…idea that a hidden” expected “pull” heard “pole”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "pull",
+     "pole",
+     "idea that a hidden"
+    ]
+   ],
+   "text": "This is the idea that a hidden pull is dragging our whole neighborhood across space. That neighborhood is our galaxy, Andromeda and their small neighbors, called the Local Group. Together, we're moving at about 392 miles every second.\nAt that speed, you'd cross the United States before you could count to ten. That includes you, right now, [short pause] sitting very still. The speed is measured against the faint afterglow of the Big Bang.",
+   "heard": "This is the idea that a hidden pole is dragging our whole neighborhood across space. That neighborhood is our galaxy, Andromeda, and their small neighbors, called the local group. Together, we're moving at about 392 miles every second. At that speed, you'd cross the United States before you could count to 10. That includes you, right now, sitting very still. The speed is measured against the faint afterglow of the Big Bang."
+  },
+  {
+   "index": 6,
+   "duration": 28.03,
+   "wpm": 176,
+   "peak_dbfs": -0.903929,
+   "wer": 0.012,
+   "problems": [
+    "misread: after “…ground part of the” expected “pull” heard “pole”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "pull",
+     "pole",
+     "ground part of the"
+    ]
+   ],
+   "text": "It's old light filling the whole sky, the closest thing space has to still ground. Part of the pull is a huge pile of galaxies far ahead of us. Our galaxy's dust hides it, so it was found by how things move.\nIn 2017, a team mapping those motions found the other half. Behind us is a huge, emptier patch of space. With less pulling from that side, it works like a push, about as strong as the biggest pull out there.",
+   "heard": "It's old light filling the whole sky. The closest thing space has to still ground. Part of the pole is a huge pile of galaxies far ahead of us. Our galaxy's dust hides it, so it was found by how things move. In 2017, a team mapping those motions found the other half. Behind us is a huge, emptier patch of space. With less pulling from that side, it works like a push, about as strong as the biggest pull out there."
+  },
+  {
+   "index": 7,
+   "duration": 12.51,
+   "wpm": 173,
+   "peak_dbfs": -0.769072,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Maps still disagree on which pile is really doing the pulling. We're like a boat with someone pulling the rope ahead, and someone shoving from behind. Some of what's moving you is [short pause] empty space.",
+   "heard": "Maps still disagree on which pile is really doing the pulling. We're like a boat with someone pulling the rope ahead and someone shoving from behind. Some of what's moving you is empty space."
+  },
+  {
+   "index": 8,
+   "duration": 1.96,
+   "wpm": 92,
+   "peak_dbfs": -1.015109,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The Nearby Supernova.",
+   "heard": "The Nearby Supernova"
+  },
+  {
+   "index": 9,
+   "duration": 28.03,
+   "wpm": 154,
+   "peak_dbfs": -0.898497,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Deep-sea rock from every major ocean holds iron-60, a rare kind of iron made in exploding stars. The worry is that a star exploding close to us could strip away Earth's ozone. Ozone is a thin gas shield that blocks the harshest sunlight.\nA supernova is a star blowing itself apart. It sounds harmless from far away, like fireworks across a field. Except [short pause] one has already left its mark here.",
+   "heard": "Deep Sea rock from every major ocean holds iron 60, a rare kind of iron made in exploding stars. The worry is that a star exploding close to us could strip away Earth's ozone. Ozone is a thin gas shield that blocks the harshest sunlight. A supernova is a star blowing itself apart. It sounds harmless from far away, like fireworks across a field. Except, one has already left its mark here."
+  },
+  {
+   "index": 10,
+   "duration": 27.48,
+   "wpm": 166,
+   "peak_dbfs": -0.776291,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Iron-60 is radioactive, so it can't be left over from when Earth was born. Some of it settled here a couple of million years ago. That's a star's dust, on our seafloor, like ash on a table the morning after a party.\nHow close is too close? About 26 light-years, in one 2003 estimate. A light-year is how far light travels in one year.\nIt's about six times farther than the nearest star beyond the Sun.",
+   "heard": "Iron 60 is radioactive, so it can't be left over from when Earth was born. Some of it settled here a couple of million years ago. That's a star's dust, on our seafloor, like ash on a table the morning after a party. How close is too close? About 26 light years in one 2003 estimate. A light year is how far light travels in one year. It's about six times farther than the nearest star beyond the sun."
+  },
+  {
+   "index": 11,
+   "duration": 20.11,
+   "wpm": 164,
+   "peak_dbfs": -0.695642,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "At that distance, the harmful sunlight reaching the ground would roughly double. Picture a beach day that burns you twice as fast.\nOne newer model finds our air shields us better than the older estimates did. A blast that close happens about once every 670 million years. [deadpan] So you can keep your beach plans.",
+   "heard": "At that distance, the harmful sunlight reaching the ground would roughly double. Picture a beach day that burns you twice as fast. One newer model finds our air shields us better than the older estimates did. A blast that close happens about once every 670 million years, so you can keep your beach plans."
+  },
+  {
+   "index": 12,
+   "duration": 1.88,
+   "wpm": 96,
+   "peak_dbfs": -1.03933,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The Cosmic Horizon.",
+   "heard": "The Cosmic Horizon"
+  },
+  {
+   "index": 13,
+   "duration": 27.25,
+   "wpm": 165,
+   "peak_dbfs": -0.769495,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "This is the idea that the universe will one day hide the evidence of its own beginning. Space is stretching, and the stretching is speeding up. We call whatever is doing it dark energy.\nFar-off galaxies get carried away faster and faster, their light stretched redder and fainter. In around a hundred billion years, give or take a lot, they'll slip out of sight. The universe today is only about a seventh of that age.",
+   "heard": "This is the idea that the universe will one day hide the evidence of its own beginning. Space is stretching, and the stretching is speeding up. We call whatever is doing it dark energy. Far-off galaxies get carried away faster and faster. Their light stretched redder and fainter. In around a hundred billion years, give or take a lot, they'll slip out of sight. The universe today is only about a seventh of that age."
+  },
+  {
+   "index": 14,
+   "duration": 26.51,
+   "wpm": 170,
+   "peak_dbfs": -0.661679,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The faint afterglow of the Big Bang fades too, about a trillion times dimmer. Galaxies rushing away from us and that afterglow are how we know about the Big Bang today. Now picture astronomers on a planet in that far future.\nThey'd see our own group of galaxies, then nothing at all. Unless they found our old records, they'd have almost nothing to go on. Their history book would start with the first chapters missing.",
+   "heard": "The faint afterglow of the Big Bang fades too, about a trillion times dimmer. Galaxies rushing away from us and that afterglow are how we know about the Big Bang today. Now picture astronomers on a planet in that far future. They'd see our own group of galaxies. Then, nothing at all. Unless they found our old records, they'd have almost nothing to go on. Their history book would start with the first chapters missing."
+  },
+  {
+   "index": 15,
+   "duration": 25.08,
+   "wpm": 184,
+   "peak_dbfs": -0.501916,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "[deadpan] Astronomy class would be a lot shorter. Nothing gets hurt in this one, except our ability to find out. All of this assumes dark energy stays steady, and newer maps have made that less certain.\nThe first four were about what space can do to us. The next three ask who else is out there, and why it's so quiet. If the universe can hide things from the future, could someone be hiding from us now?",
+   "heard": "Astronomy class would be a lot shorter. Nothing gets hurt in this one, except our ability to find out. All of this assumes dark energy stays steady, and newer maps have made that less certain. The first four were about what space can do to us. The next three ask who else is out there, and why it's so quiet. If the universe can hide things from the future, could someone be hiding from us now?"
+  },
+  {
+   "index": 16,
+   "duration": 1.72,
+   "wpm": 104,
+   "peak_dbfs": -0.963515,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The Zoo Hypothesis.",
+   "heard": "The Zoo Hypothesis"
+  },
+  {
+   "index": 17,
+   "duration": 30.59,
+   "wpm": 159,
+   "peak_dbfs": -0.836914,
+   "wer": 0.0,
+   "problems": [
+    "0.71s of dead air at 16.1s inside the section"
+   ],
+   "regen": true,
+   "hard": [],
+   "text": "This is the idea that aliens know we're here, and leave us alone on purpose. In this one, the quiet is a choice. We'd be like animals in a wildlife reserve that never see their keepers.\nIf it's true, someone is watching right now, [short pause] and choosing to stay quiet. The catch is the size of the place. Light takes about 100,000 years to cross our galaxy.\nA message across it and a reply back would take about 200,000 years.",
+   "heard": "This is the idea that aliens know we're here and leave us alone on purpose. In this one, the quiet is a choice. We'd be like animals in a wildlife reserve that never see their keepers. If it's true, someone is watching right now and choosing to stay quiet. The catch is the size of the place. Light takes about 100,000 years to cross our galaxy. A message across it and a reply back would take about 200,000 years."
+  },
+  {
+   "index": 18,
+   "duration": 11.55,
+   "wpm": 156,
+   "peak_dbfs": -1.025352,
+   "wer": 0.0333,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Keeping a whole galaxy agreeing on silence, with replies that slow, is the weak spot in most versions. Or the sky is quiet because almost nobody makes it that far.",
+   "heard": "Keeping a whole galaxy agreeing on silence with replies that's slow is the weak spot in most versions. Or, the sky is quiet because almost nobody makes it that far."
+  },
+  {
+   "index": 19,
+   "duration": 1.49,
+   "wpm": 121,
+   "peak_dbfs": -0.791502,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The Great Filter.",
+   "heard": "The Great Filter"
+  },
+  {
+   "index": 20,
+   "duration": 29.96,
+   "wpm": 180,
+   "peak_dbfs": -0.885827,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The road from a lifeless rock to a starship is like a hallway of nine doors. Each door is one big step for life. When we look out, nobody is standing at the far end.\nThat means one door, or a few, must stop almost every living world. We call that the Great Filter. [deadpan] It came from an economist, [short pause] so you know it's going to be cheerful.\nWhich door is it? If it's behind us, we got lucky. If it's ahead, [short pause] it's waiting for us.",
+   "heard": "The road from a lifeless rock to a starship is like a hallway of nine doors. Each door is one big step for life. When we look out, nobody is standing at the far end. That means one door, or a few, must stop almost every living world. We call that the Great Filter. It came from an economist, so you know it's going to be cheerful. Which door is it? If it's behind us, we got lucky. If it's ahead, it's waiting for us."
+  },
+  {
+   "index": 21,
+   "duration": 27.32,
+   "wpm": 182,
+   "peak_dbfs": -0.909201,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "On Earth, life spent billions of years stuck at some of the first doors. The comforting answer was that the early doors were the hard ones. Then, in 2025, a paper suggested those early steps may not have been hard at all.\nIt says each door just stayed shut until Earth itself was ready for that step. That sounds like good news for life out there. If the early doors swing open that easily, lots of worlds should be far down the hallway.",
+   "heard": "On Earth, life spent billions of years stuck at some of the first doors. The comforting answer was that the early doors were the hard ones. Then, in 2025, a paper suggested those early steps may not have been hard at all. It says each door just stayed shut until Earth itself was ready for that step. That sounds like good news for life out there. If the early doors swing open that easily, lots of worlds should be far down the hallway."
+  },
+  {
+   "index": 22,
+   "duration": 15.57,
+   "wpm": 181,
+   "peak_dbfs": -0.950241,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "But the far end of the hallway is still empty. By the economist's own logic, that puts the filter more likely ahead of us. The door to worry about would be one we haven't reached yet.\nUnless someone did get through, and they're hiding because they're scared.",
+   "heard": "But the far end of the hallway is still empty. By the economist's own logic, that puts the filter more likely ahead of us. The door to worry about would be one we haven't reached yet, unless someone did get through, and they're hiding because they're scared."
+  },
+  {
+   "index": 23,
+   "duration": 1.57,
+   "wpm": 115,
+   "peak_dbfs": -1.023944,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The Dark Forest.",
+   "heard": "The Dark Forest"
+  },
+  {
+   "index": 24,
+   "duration": 29.73,
+   "wpm": 168,
+   "peak_dbfs": -0.936798,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Picture the galaxy as a forest at night. A campfire keeps you warm, and shows everyone exactly where you are. The smart thing is to stay dark.\nThat's the Dark Forest idea, where anyone who calls out gets found, [short pause] and silenced. It takes its name from a science fiction novel. We've been leaking radio and TV signals into space for decades.\nIn this picture, our campfire is already lit. Even a call to the nearest star beyond the Sun is slow.",
+   "heard": "Picture the galaxy as a forest at night. A campfire keeps you warm and shows everyone exactly where you are. The smart thing is to stay dark. That's the dark forest idea, where anyone who calls out gets found and silenced. It takes its name from a science fiction novel. We've been leaking radio and TV signals into space for decades. In this picture, our campfire is already lit. Even a call to the nearest star beyond the sun is slow."
+  },
+  {
+   "index": 25,
+   "duration": 25.0,
+   "wpm": 182,
+   "peak_dbfs": -0.507783,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "It's about 4.25 light-years away.\nIf they answered at once, a hello and a reply would still take about eight and a half years. Call on a kid's first birthday, and the answer arrives when they're nine and a half. [deadpan] Hope it wasn't urgent.\nWith calls that slow, you can't talk long enough to tell a friend from an enemy. The only moves left are staying dark, or striking first at any fire you spot.",
+   "heard": "It's about 4.25 light years away. If they answered at once, a hello and a reply would still take about eight and a half years. Call on a kid's first birthday, and the answer arrives when they're nine and a half. Hope it wasn't urgent. With calls that slow, you can't talk long enough to tell a friend from an enemy. The only moves left are staying dark or striking first at any fire you spot."
+  },
+  {
+   "index": 26,
+   "duration": 20.19,
+   "wpm": 157,
+   "peak_dbfs": -0.949173,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "That's why, in this idea, a quiet sky is [short pause] the scariest sound there is.\nA 2026 paper pushes back. It finds that when you can't know who's out there, striking first isn't clearly the safe move. If the Dark Forest is right, the safest thing anyone can do is stay quiet.",
+   "heard": "That's why, in this idea, a quiet sky is the scariest sound there is. A 2026 paper pushes back. It finds that when you can't know who's out there, striking first isn't clearly the safe move. If the dark forest is right, the safest thing anyone can do is stay quiet."
+  },
+  {
+   "index": 27,
+   "duration": 4.21,
+   "wpm": 157,
+   "peak_dbfs": -0.892917,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "So if you hit subscribe, [chuckles] that's very brave of you.",
+   "heard": "So if you hit subscribe, that's very brave of you."
+  },
+  {
+   "index": 28,
+   "duration": 1.41,
+   "wpm": 128,
+   "peak_dbfs": -0.924094,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The Big Rip.",
+   "heard": "The big rip."
+  },
+  {
+   "index": 29,
+   "duration": 26.67,
+   "wpm": 160,
+   "peak_dbfs": -0.867401,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Some headlines say scientists found the universe will rip apart. This is the idea that the universe could one day tear itself apart, right down to its atoms. It's the first of three endings for the whole universe on this list.\nRemember dark energy, the thing speeding up the stretching of space? In this idea, it keeps getting stronger. If it does, the stretching eventually beats every force holding things together.",
+   "heard": "Some headlines say scientists found the universe will rip apart. This is the idea that the universe could one day tear itself apart right down to its atoms. It's the first of three endings for the whole universe on this list. Remember dark energy, the thing speeding up the stretching of space? In this idea, it keeps getting stronger. If it does, the stretching eventually beats every force holding things together."
+  },
+  {
+   "index": 30,
+   "duration": 27.25,
+   "wpm": 154,
+   "peak_dbfs": -0.724306,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Clusters of galaxies go first, then galaxies, then solar systems, planets and atoms. In one famous paper's example, the end comes about 22 billion years from now. Our galaxy comes apart about 60 million years before the end.\nEarth gets pulled away from the Sun a few months before. Earth itself breaks apart about 30 minutes before the end. Thirty minutes is not even enough time to finish a movie.",
+   "heard": "Clusters of galaxies go first, then galaxies, then solar systems, planets, and atoms. In one famous paper's example, the end comes about 22 billion years from now. Our galaxy comes apart about 60 million years before the end. Earth gets pulled away from the sun a few months before. Earth itself breaks apart about 30 minutes before the end. 30 minutes is not even enough time to finish a movie."
+  },
+  {
+   "index": 31,
+   "duration": 22.44,
+   "wpm": 155,
+   "peak_dbfs": -0.473007,
+   "wer": 0.0172,
+   "problems": [
+    "0.91s of dead air at 5.6s inside the section"
+   ],
+   "regen": true,
+   "hard": [],
+   "text": "Atoms hold on until a tiny sliver of a second before the end. Is that where we're headed? [short pause] The newest maps don't point that way.\nA giant map, plus other data, hinted dark energy is weakening, like a rubber band relaxing, not snapping. One 2026 measurement, on its own, fits it holding steady. Nothing is settled.",
+   "heard": "Adams hold on until a tiny sliver of a second before the end. Is that where we're headed? The newest maps don't point that way. A giant map, plus other data, hinted dark energy is weakening, like a rubber band relaxing, not snapping. One 2026 measurement, on its own, fits it holding steady. Nothing is settled."
+  },
+  {
+   "index": 32,
+   "duration": 1.72,
+   "wpm": 104,
+   "peak_dbfs": -0.88257,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "False Vacuum Decay.",
+   "heard": "False Vacuum Decay"
+  },
+  {
+   "index": 33,
+   "duration": 26.67,
+   "wpm": 173,
+   "peak_dbfs": -0.823678,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "This is the idea that empty space could one day drop into a lower, different state. Picture a ball resting in a shallow dip on a hillside. Next to it is a much deeper valley.\nThe ball looks settled, but it isn't at the lowest point. In this idea, empty space is that ball. Space is filled with something invisible, called the Higgs field.\nIt's what gives tiny particles their mass, which is what makes them heavy.",
+   "heard": "This is the idea that empty space could one day drop into a lower, different state. Picture a ball resting in a shallow dip on a hillside. Next to it is a much deeper valley. The ball looks settled, but it isn't at the lowest point. In this idea, empty space is that ball. Space is filled with something invisible called the Higgs field. It's what gives tiny particles their mass, which is what makes them heavy."
+  },
+  {
+   "index": 34,
+   "duration": 25.31,
+   "wpm": 183,
+   "peak_dbfs": -0.457569,
+   "wer": 0.0247,
+   "problems": [
+    "misread: after “…now and the atoms” expected “we” heard “were”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "we",
+     "were",
+     "now and the atoms"
+    ]
+   ],
+   "text": "If that field sits in the shallow dip, one tiny spot could drop into the deeper valley. That spot becomes a bubble that spreads outward.\nIt's like a bottle of water chilled below freezing that turns to ice when you tap it. Inside the bubble, particles wouldn't weigh what they do now, and the atoms we're made of couldn't exist. Its edge would race out at nearly the speed of light, so nothing could warn us first.",
+   "heard": "If that field sits in the shallow dip, one tiny spot could drop into the deeper valley. That spot becomes a bubble that spreads outward. It's like a bottle of water chilled below freezing that turns to ice when you tap it. Inside the bubble, particles wouldn't weigh what they do now, and the atoms were made of, couldn't exist. Its edge would race out at nearly the speed of light, so nothing could warn us first."
+  },
+  {
+   "index": 35,
+   "duration": 31.4,
+   "wpm": 161,
+   "peak_dbfs": -0.959817,
+   "wer": 0.0119,
+   "problems": [
+    "0.88s of dead air at 2.5s inside the section"
+   ],
+   "regen": true,
+   "hard": [],
+   "text": "One tiny spot, anywhere, [short pause] would be enough. Whether our space can do this depends on the top quark, the heaviest basic particle we know. It also depends on physics nobody has found yet.\nSo far, the only bubbles like this anyone has made are in labs. Since 2024, teams have made small stand-ins, in an ultra-cold gas and on a quantum computer chip. None of them were the real vacuum.\n[deadpan] That's the kind of fine print you want on that experiment.",
+   "heard": "One tiny spot anywhere would be enough. Whether our space can do this depends on the top quark, the heaviest basic particle we know. It also depends on physics nobody has found yet. So far, the only bubbles like this anyone has made are in labs. Since 2024, teams have made small stand-ins in an ultra-cold gas and on a quantum computer chip. None of them were the real vacuum. That's the kind of fine print you want on the, that experiment."
+  },
+  {
+   "index": 36,
+   "duration": 0.99,
+   "wpm": 121,
+   "peak_dbfs": -0.864997,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Heat Death.",
+   "heard": "Heat death."
+  },
+  {
+   "index": 37,
+   "duration": 25.23,
+   "wpm": 166,
+   "peak_dbfs": -0.909771,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "This is the idea that everything slowly runs down, until nothing can happen anymore. It's the ending you get if space keeps expanding and nothing dramatic happens first. Think of a cup of coffee left on a table.\nIt cools until it matches the room, then nothing flows anymore. Things happen when there's a difference to run down, like hot flowing to cold. The universe is [short pause] that coffee.",
+   "heard": "This is the idea that everything slowly runs down until nothing can happen anymore. It's the ending you get if space keeps expanding and nothing dramatic happens first. Think of a cup of coffee left on a table. It cools until it matches the room. Then nothing flows anymore. Things happen when there's a difference to run down, like hot flowing to cold. The universe is that coffee."
+  },
+  {
+   "index": 38,
+   "duration": 30.93,
+   "wpm": 149,
+   "peak_dbfs": -0.70175,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Stars are made from gas, and in trillions of years the gas runs out. New stars slowly stop being born. The old ones burn out and go dark.\nBlack holes are among the last things left, slowly leaking away energy. Three physicists calculated in 2025 that even dead stars could slowly fade away like that. For one kind of dead star, a white dwarf, the number of years is 79 digits long.\nOther physicists doubt that calculation.",
+   "heard": "Stars are made from gas, and in trillions of years, the gas runs out. New stars slowly stop being born. The old ones burn out and go dark. Black holes are among the last things left, slowly leaking away energy. Three physicists calculated in 2025 that even dead stars could slowly fade away like that. For one kind of dead star, a white dwarf, the number of years is 79 digits long. Other physicists doubt that calculation."
+  },
+  {
+   "index": 39,
+   "duration": 13.64,
+   "wpm": 158,
+   "peak_dbfs": -0.905099,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The universe is still there, but almost nothing in it can ever happen again. In some models, though, given forever, even the most unlikely accidents start to happen.\nThe last three theories are all about you.",
+   "heard": "The universe is still there, but almost nothing in it can ever happen again. In some models, though, given forever, even the most unlikely accidents start to happen. The last three theories are all about you."
+  },
+  {
+   "index": 40,
+   "duration": 1.41,
+   "wpm": 85,
+   "peak_dbfs": -0.986242,
+   "wer": 0.5,
+   "problems": [
+    "chapter name “Boltzmann Brains.” transcribed as “Boltzman Brains.” — too short to judge by measurement; listen once, and seed the lexicon if it is really wrong"
+   ],
+   "regen": false,
+   "hard": [],
+   "text": "Boltzmann Brains.",
+   "heard": "Boltzman Brains."
+  },
+  {
+   "index": 41,
+   "duration": 28.6,
+   "wpm": 164,
+   "peak_dbfs": -0.941234,
+   "wer": 0.0127,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Shuffle a deck of cards, and it almost never comes out in perfect order. The number of ways to order a deck of 52 cards is 68 digits long. Shuffle it forever, though, and perfect order turns up eventually.\nIn a universe that lasts forever, bits of matter keep shuffling too. Sooner or later, a shuffle could build a brain, just for a moment. That's called a Boltzmann brain: a mind full of memories, made by random noise.",
+   "heard": "Shuffle a deck of cards, and it almost never comes out in perfect order. The number of ways to order a deck of 52 cards is 68 digits long. Shuffle it forever, though, and perfect order turns up eventually. In a universe that lasts forever, bits of matter keep shuffling too. Sooner or later, a shuffle could build a brain, just for a moment. That's called a Boltzman brain, a mind full of memories made by random noise."
+  },
+  {
+   "index": 42,
+   "duration": 25.97,
+   "wpm": 171,
+   "peak_dbfs": -0.786741,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "It would remember your childhood, your breakfast, and this video. [short pause] None of it would have happened. In some models, lonely brains like that should vastly outnumber real people.\nHow would you know you're not one? [short pause] From the inside, you couldn't. Physicists flip the question around.\nIf a model says you're probably a random brain, your memories would be random too. That includes every measurement that made the model look right.",
+   "heard": "It would remember your childhood, your breakfast, and this video. None of it would have happened. In some models, lonely brains like that should vastly outnumber real people. How would you know you're not one? From the inside, you couldn't. Physicists flip the question around. If a model says you're probably a random brain, your memories would be random too. That includes every measurement that made the model look right."
+  },
+  {
+   "index": 43,
+   "duration": 17.4,
+   "wpm": 166,
+   "peak_dbfs": -0.774691,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "It's like a calculator whose answer is that it's probably broken.\nA model that says you're probably one has usually gone wrong somewhere. These brains are a test for models, not a belief. A brain like that would last a moment, but could the real you last forever?",
+   "heard": "It's like a calculator whose answer is that it's probably broken. A model that says you're probably one has usually gone wrong somewhere. These brains are a test for models, not a belief. A brain like that would last a moment, but could the real you last forever?"
+  },
+  {
+   "index": 44,
+   "duration": 1.8,
+   "wpm": 67,
+   "peak_dbfs": -0.978818,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Quantum Immortality.",
+   "heard": "Quantum Immortality"
+  },
+  {
+   "index": 45,
+   "duration": 27.72,
+   "wpm": 152,
+   "peak_dbfs": -0.993528,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "A quantum coin is a tiny random event with only two possible outcomes, like a coin toss. Physicist Max Tegmark imagined tying one to a machine that's deadly on heads, and harmless on tails. It leads to an idea called quantum immortality.\nIn one reading of physics, you'd never experience your own death. That reading is called many-worlds. In many-worlds, every possible outcome really happens, each in its own branch.",
+   "heard": "A quantum coin is a tiny random event with only two possible outcomes, like a coin toss. Physicist Max Tegmark imagined tying one to a machine that's deadly on heads and harmless on tails. It leads to an idea called quantum immortality. In one reading of physics, you'd never experience your own death. That reading is called many worlds. In many worlds, every possible outcome really happens, each in its own branch."
+  },
+  {
+   "index": 46,
+   "duration": 28.76,
+   "wpm": 169,
+   "peak_dbfs": -0.593604,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Each time the machine goes off, the world splits. In some branches the person at the machine is gone, and in some they hear a click. The chance of ten clicks in a row is 1 in 1,024.\nThe only version of them still thinking heard every click. They'd only ever see themselves survive, like a scoreboard that only shows the rounds you won. They'd be convinced, [short pause] and nobody watching would agree.\nEven Tegmark himself doubts the forever part.",
+   "heard": "Each time the machine goes off, the world splits. In some branches, the person at the machine is gone, and in some, they hear a click. The chance of 10 clicks in a row is one in 1024. The only version of them still thinking heard every click. They'd only ever see themselves survive, like a scoreboard that only shows the rounds you won. They'd be convinced, and nobody watching would agree. Even Tegmark himself doubts the forever part."
+  },
+  {
+   "index": 47,
+   "duration": 11.31,
+   "wpm": 149,
+   "peak_dbfs": -0.916626,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "He points out that dying is usually slow and gradual. Instead of living forever, you'd more likely just fade.\nOr [short pause] somebody outside built the whole game.",
+   "heard": "He points out that dying is usually slow and gradual. Instead of living forever, you'd more likely just fade. Or somebody outside built the whole game."
+  },
+  {
+   "index": 48,
+   "duration": 1.31,
+   "wpm": 92,
+   "peak_dbfs": -1.00244,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The Simulation.",
+   "heard": "The Simulation"
+  },
+  {
+   "index": 49,
+   "duration": 25.31,
+   "wpm": 171,
+   "peak_dbfs": -0.953916,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "You've probably heard that science says we're in one. [short pause] It doesn't. The idea is that our whole world could be a program on someone else's computer.\nThe famous version is a counting argument from a philosopher. It says at least one of three things has to be true. Almost no civilizations like ours ever get the technology.\nOr almost none of those that do ever run simulations of their past.",
+   "heard": "You've probably heard that science says we're in one. It doesn't. The idea is that our whole world could be a program on someone else's computer. The famous version is a counting argument from a philosopher. It says at least one of three things has to be true. Almost no civilizations like ours ever get the technology. Or, almost none of those that do ever run simulations of their past."
+  },
+  {
+   "index": 50,
+   "duration": 27.64,
+   "wpm": 161,
+   "peak_dbfs": -0.712007,
+   "wer": 0.0137,
+   "problems": [
+    "misread: after “…one real photo and” expected “999” heard “99”",
+    "0.73s of dead air at 4.5s inside the section"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "999",
+     "99",
+     "one real photo and"
+    ]
+   ],
+   "text": "Or almost everyone with a life like yours is living in a simulation. [short pause] He didn't pick one.\nThink of an album with one real photo and 999 paintings of it. Pick a page at random, and 99.9% of the time you get a painting. That only works if copies really outnumber the real ones.\nA physicist worked out a simulation's power bill in 2025. He priced a rough copy of just Earth.",
+   "heard": "Or almost everyone with a life like yours is living in a simulation. He didn't pick one. Think of an album with one real photo and 99 paintings of it. Pick a page at random, and 99.9% of the time you get a painting. That only works if copies really outnumber the real ones. A physicist worked out a simulation's power bill in 2025. He priced a rough copy of Just Earth."
+  },
+  {
+   "index": 51,
+   "duration": 22.44,
+   "wpm": 163,
+   "peak_dbfs": -0.904816,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "It only had to be sharp enough to follow high-energy neutrinos, tiny particles that fly straight through the planet.\nJust storing that copy would take as much energy as the whole Sun gives off in two minutes. Every bit of sunlight, in every direction, just to save the file. For a whole universe with physics like ours, he called it impossible.",
+   "heard": "It only had to be sharp enough to follow high-energy neutrinos, tiny particles that fly straight through the planet. Just storing that copy would take as much energy as the whole sun gives off in two minutes. Every bit of sunlight, in every direction, just to save the file. For a whole universe with physics like ours, he called it impossible."
+  },
+  {
+   "index": 52,
+   "duration": 22.28,
+   "wpm": 170,
+   "peak_dbfs": -0.676392,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Two other researchers answer that a simulator wouldn't need that much detail, only experiences that feel real. The calculation is real, but there's nobody we know of to send the bill to.\nSo which one should actually worry you? The scariest ones are the ones nobody can check. Whichever one is true, we're the only ones we know of who get to ask.",
+   "heard": "Two other researchers answer that a simulator wouldn't need that much detail, only experiences that feel real. The calculation is real, but there's nobody we know of to send the bill to. So which one should actually worry you? The scariest ones are the ones nobody can check. Whichever one is true, we're the only ones we know of who get to ask."
+  },
+  {
+   "index": 53,
+   "duration": 9.56,
+   "wpm": 169,
+   "peak_dbfs": -0.774389,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Tonight, find a dark sky and look for Andromeda, a faint smudge falling toward us. If the sky feels quieter now, a like and a subscribe help.",
+   "heard": "Tonight, find a dark sky and look for Andromeda, a faint smudge falling toward us. If the sky feels quieter now, a like and a subscribe help."
+  }
+ ],
+ "asr_model": "distil-large-v3",
+ "round": 0
+}
