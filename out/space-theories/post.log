@@ -29,3 +29,8 @@
 [voiceover] wrote .vo_The_Most_Disturbing_Space_Theories_Explained_Like_Youre_5/raw_stitched.wav  (16.5 min)
 post.wav peak -1.37 dBFS
 [humanize] decoding
+[humanize]   989.2s, peak -1.37 dBFS
+[humanize] QC (source): clean
+[humanize] declipped 0 over-full-scale region(s)
+[humanize] script: 28 lines, 2664 words
+[humanize] forced alignment (this is the slow part)
