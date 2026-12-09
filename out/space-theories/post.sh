@@ -7,7 +7,7 @@ python3 $S/explaintory-voiceover/scripts/generate.py --script $W/narration_sourc
   --parts-dir $W/parts --sections-json $W/sections.json --max-chunk 450 --spend-log $W/spend.json \
   --profile ../../voice-calibration.v4.json --lexicon tags.json --stitch-only --no-level-headings \
   --before-heading-pause 0.45:0.60 --after-heading-pause 0.30:0.45
-ffmpeg -v error -y -i $W/raw_stitched.wav -af "volume=-3dB,highpass=f=70:poles=2,treble=g=-5:f=9500:t=s:w=0.7,atempo=1.03" -c:a pcm_f32le $W/post.wav
+ffmpeg -v error -y -i $W/raw_stitched.wav -af "volume=-3dB,highpass=f=70:poles=2,treble=g=-5:f=9500:t=s:w=0.7,atempo=1.05" -c:a pcm_f32le $W/post.wav
 python3 - <<PY
 import soundfile as sf, numpy as np
 y,_=sf.read("$W/post.wav"); p=20*np.log10(np.abs(y).max()); print(f"post.wav peak {p:.2f} dBFS"); assert p < -0.5, "peak too high"
