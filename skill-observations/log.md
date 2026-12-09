@@ -939,3 +939,14 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Issue:** "removed 1 splice fragment(s): 5:00.875 175 ms -9 dB" — 27 ms after a 2.5 s break, the first syllable of "Neptune" (take: ~180 ms at -12..-2 dB, then the p/t closure at -54 dB, then "tune"). The break silence on one side and v4's near-digital closure on the other made the syllable look fenced. QC said clean; windowed ASR still heard "Neptune" (it fills the word from context), so only the envelope comparison against the raw take caught it. The tempo-1.05 master of the same takes removed nothing, so whether it fires depends on the exact timing. Fixed by re-mastering with --keep-glitches (alignment cached).
 **Suggested improvement:** Obs 53's fix is still unapplied, so make it structural: humanize.py must refuse to remove any fragment louder than -20 dB or overlapping a forced-aligned word span. Until then, voiceover-pipeline runs on v4 pass --keep-glitches by default, since every confirmed real removal on v4 was speech.
 **Principle:** A cleanup step that has deleted speech twice is not a cleanup step to run by default; flip its default before the third time, rather than relying on someone reading its log.
+
+### Observation 64: Sixth start on a stale log — session branch was at #44 while an unmerged branch held #45-63
+**Status:** OPEN
+**Date:** 2026-12-09
+**Session context:** "The Most Disturbing Space Theories Explained Like You're 5", v4 voiceover, session start
+**Skill:** explaintory-voiceover (also task-observer session start)
+**Type:** open-source
+**Phase/Area:** session start / branch sync
+**Issue:** The session branch was cut from the PR #15 merge (log max #44). Five later sessions' work (#45-63: unsplit meaning, heading-pause ranges, --keep-glitches for v4, gap-fix procedure, break tags) sat on origin/ccr-c0275ff5-atoaz0, which contains every other newer branch. Caught this time only because the session ran the per-branch max-observation comparison by hand (#44/#51) before planning, then fast-forwarded. scripts/sync_branches.sh (#51, #61) still does not exist, and nothing has gone to the default branch since PR #15.
+**Suggested improvement:** Build scripts/sync_branches.sh (fetch, per-branch max observation, print/ff the newest ancestor-compatible branch) and call it from the skill's first step. Ask Sapro for a PR merging ccr-c0275ff5-atoaz0 into the default branch, since session branches are cut from there.
+**Principle:** A fix that depends on each session remembering to look sideways will keep missing; the durable fix is to land the work where new sessions start from.
