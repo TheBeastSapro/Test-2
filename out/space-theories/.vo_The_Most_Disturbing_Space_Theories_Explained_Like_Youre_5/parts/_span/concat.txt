@@ -1,0 +1,3 @@
+file '/home/user/Test-2/out/space-theories/.vo_The_Most_Disturbing_Space_Theories_Explained_Like_Youre_5/parts/_span/head.wav'
+file '/home/user/Test-2/out/space-theories/.vo_The_Most_Disturbing_Space_Theories_Explained_Like_Youre_5/parts/_span/mid.wav'
+file '/home/user/Test-2/out/space-theories/.vo_The_Most_Disturbing_Space_Theories_Explained_Like_Youre_5/parts/_span/tail.wav'

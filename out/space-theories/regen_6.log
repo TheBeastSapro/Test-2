@@ -1,0 +1,16 @@
+section 6: 441 chars
+sentence          : 84 chars   (357 saved vs re-rolling the section)
+conditioning      : previous_text 0 chars, next_text 356 chars
+[readcheck] loading ASR (distil-large-v3, cpu float32) — first run downloads the model (distil-large-v3 is 1.5 GB on disk, measured)
+take duration     : 28.80s   sentence approx 0.00-5.06s
+cut points        : 0.000s and 5.350s (inside 0 ms and 320 ms of silence)
+approved by Sapro: “go”
+level             : replaced -14.29 dB, new -15.10 dB, difference -0.81 dB
+  (no gain is applied — if this is beyond about 1 dB, say so rather than correcting it silently)
+
+verifying the splice (destructive edit — must be proved harmless)
+  script 74 words, heard 74 words, ratio 0.9865
+  dropped runs: NONE — every script word still present
+
+spliced into .vo_The_Most_Disturbing_Space_Theories_Explained_Like_Youre_5/parts/sec_005.mp3   (backup at .vo_The_Most_Disturbing_Space_Theories_Explained_Like_Youre_5/parts/sec_005.mp3.pre-splice)
+NEXT: re-stitch and re-master; the section file is updated in place.
