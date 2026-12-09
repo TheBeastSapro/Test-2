@@ -1,11 +1,12 @@
-{"_comment": "v4 delivery tags, applied to send_text only (pronounce.apply). Script text stays clean for read-check and alignment.",
+{
+ "_comment": "v4 delivery tags, applied to send_text only (pronounce.apply). Script text stays clean for read-check and alignment.",
  "words": {
   "right now, sitting very still": "right now, [short pause] sitting very still",
   "Some of what's moving you is empty space.": "Some of what's moving you is [short pause] empty space.",
   "Except one has already left its mark here.": "Except [short pause] one has already left its mark here.",
   "So you can keep your beach plans.": "[deadpan] So you can keep your beach plans.",
   "Astronomy class would be a lot shorter.": "[deadpan] Astronomy class would be a lot shorter.",
-  "If it's true, someone is watching right now, and choosing to stay quiet.": "[whispers] If it's true, someone is watching right now, [short pause] and choosing to stay quiet.",
+  "If it's true, someone is watching right now, and choosing to stay quiet.": "If it's true, someone is watching right now, [short pause] and choosing to stay quiet.",
   "It came from an economist, so you know": "[deadpan] It came from an economist, [short pause] so you know",
   "If it's ahead, it's waiting for us.": "If it's ahead, [short pause] it's waiting for us.",
   "gets found, and silenced": "gets found, [short pause] and silenced",
@@ -22,4 +23,5 @@
   "Or somebody outside built the whole game.": "Or [short pause] somebody outside built the whole game.",
   "we're in one. It doesn't.": "we're in one. [short pause] It doesn't.",
   "He didn't pick one.": "[short pause] He didn't pick one."
- }}
+ }
+}
