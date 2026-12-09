@@ -1,0 +1,43 @@
+[voiceover] “The Most Disturbing Space Theories Explained Like You're 5” · 54 sections · 14576 chars
+[voiceover] pronunciation guide: 11 names, held out of the narration (Andromeda, iron-60, Higgs, quark, Boltzmann…)
+
+  TITLE: “The Most Disturbing Space Theories Explained Like You're 5”  (not narrated)
+  detected 13 chapters · 2 CTAs — chapter names read aloud as intros
+    1. Milky Way and Andromeda
+    2. The Great Attractor
+    3. The Nearby Supernova
+    4. The Cosmic Horizon
+    5. The Zoo Hypothesis
+    6. The Great Filter
+    7. The Dark Forest
+    8. The Big Rip
+    9. False Vacuum Decay
+    10. Heat Death
+    11. Boltzmann Brains
+    12. Quantum Immortality
+    13. The Simulation
+  CTA: “So if you hit subscribe, that's very brave of you.”
+  CTA: “Tonight, find a dark sky and look for Andromeda, a faint…”
+  pronunciation guide: 11 names held out of the narration
+
+  PRE-FLIGHT — 2 thing(s) to look at before spending:
+    ! guide entry “tear ("tear itself apart")” does not appear in the narration — export artifact, spelling drift, or a stale guide entry
+    ! guide entry “records ("our old records")” does not appear in the narration — export artifact, spelling drift, or a stale guide entry
+
+  54 sections (13 chapter announcements) · 14,576 chars · ~17:21 audio
+
+  CALIBRATION — every value that will be sent, and who chose it:
+  voice dUHbvtIZto0ZEBkhYiyk (profile) · model eleven_v4 (profile)
+  stability 0.48 (profile) · similarity_boost 0.8 (profile)
+  style 0.0 (profile) · speed 1.07 (profile)
+  use_speaker_boost False (profile)
+  chunkSize 450 (profile) · chapterPause natural (profile)
+  collapseBreaks False (profile) · readTitle False (profile)
+  skipHeadings False (profile)
+  ^ eleven_v4 cannot use style, use_speaker_boost — sent as off/0, not the profile value; speed is sent but the docs say v4 ignores it
+
+  COST: ~14,576 credits (first pass) of 276,238 remaining
+  redo rounds: off (--max-redos 0) — flagged sections are reported, not re-rendered
+  WORST CASE this run: ~14,576 credits
+  master: /home/user/Test-2/.claude/skills/explaintory-vo-master/scripts/humanize.py
+

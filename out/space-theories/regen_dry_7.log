@@ -1,0 +1,8 @@
+section 7: 415 chars
+sentence          : 60 chars   (355 saved vs re-rolling the section)
+conditioning      : previous_text 82 chars, next_text 271 chars
+[readcheck] loading ASR (distil-large-v3, cpu float32) — first run downloads the model (distil-large-v3 is 1.5 GB on disk, measured)
+take duration     : 28.00s   sentence approx 5.88-9.56s
+cut points        : 5.740s and 9.820s (inside 220 ms and 320 ms of silence)
+
+dry run — nothing sent.

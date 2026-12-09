@@ -175,10 +175,25 @@ def main():
             "\nREFUSED: could not locate the sentence in the take's own transcript, "
             "so the cut points would be a guess. Re-roll the whole section instead.")
     p0, p1 = heard[hit[0]][1], heard[hit[1]][2]
-    sil_a = find_silence(part, max(0, p0 - 0.25), p0 + 0.10)
-    sil_b = find_silence(part, max(0, p1 - 0.10), min(dur, p1 + 0.25))
+    if hit[0] == 0:
+        # Mirror of the sentence-final rule: the sentence OPENS the take, and the
+        # stitch puts exact silence before every section, so the file start is a
+        # clean edge. A section-opening span was refused for want of a gap that
+        # cannot exist before the first word.
+        sil_a = (0.0, 0.0)
+    else:
+        sil_a = find_silence(part, max(0, p0 - 0.25), p0 + 0.10)
+    if hit[1] == len(heard) - 1:
+        # The sentence ends the take: the file end is itself a clean edge (the
+        # stitch puts exact silence after it), and a word's decay can run past
+        # the +0.25 s window, so a sentence-final span was refused for no reason.
+        sil_b = (dur, dur)
+    else:
+        # +0.45, not +0.25: v4 word decays run ~0.25 s past the ASR end time, and
+        # the longest quiet run in the window is still the gap, not the next word.
+        sil_b = find_silence(part, max(0, p1 - 0.10), min(dur, p1 + 0.45))
     print(f"take duration     : {dur:.2f}s   sentence approx {p0:.2f}-{p1:.2f}s")
-    if not sil_a or not sil_b:
+    if sil_a is None or sil_b is None:
         raise SystemExit(
             "\nREFUSED: no silence found at "
             + ("the start edge" if not sil_a else "the end edge")
@@ -229,7 +244,10 @@ def main():
 
     out = os.path.join(tmp, "spliced.wav")
     lst = os.path.join(tmp, "concat.txt")
-    for tag, args in (("head", ["-t", f"{cut_a:.3f}"]), ("tail", ["-ss", f"{cut_b:.3f}"])):
+    has_tail = cut_b < dur - 0.001   # sentence-final span: nothing after it
+    has_head = cut_a > 0.001         # section-opening span: nothing before it
+    parts_out = ([("head", ["-t", f"{cut_a:.3f}"])] if has_head else []) + ([("tail", ["-ss", f"{cut_b:.3f}"])] if has_tail else [])
+    for tag, args in parts_out:
         subprocess.run(["ffmpeg", "-v", "error", "-i", part, *args,
                         "-ar", "44100", "-ac", "1", os.path.join(tmp, f"{tag}.wav"), "-y"],
                        check=True)
@@ -239,7 +257,7 @@ def main():
     # a relative path here silently becomes <dir>/<dir>/head.wav and the demuxer
     # fails after the API call has already been paid for. Absolute, always.
     with open(lst, "w") as f:
-        for t in ("head", "mid", "tail"):
+        for t in (("head",) if has_head else ()) + ("mid",) + (("tail",) if has_tail else ()):
             f.write(f"file '{os.path.abspath(os.path.join(tmp, t + '.wav'))}'\n")
     subprocess.run(["ffmpeg", "-v", "error", "-f", "concat", "-safe", "0",
                     "-i", lst, "-c", "copy", out, "-y"], check=True)

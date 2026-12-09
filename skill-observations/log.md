@@ -675,3 +675,322 @@ Then assert peak < -0.5 dBFS (without the -3 dB and float output it clipped 2,04
 **Suggested improvement:** Merge claude/beautiful-noether-emmlj5 to main (needs Sapro's OK for a PR). Add to SKILL.md's top section: "Before any plan, run: git fetch --all; for each origin branch, compare max observation number in skill-observations/log.md against local; merge the newest voiceover branch." Add a pre-flight warning when a heading contains "pronunciation" but guide detection fails.
 
 **Principle:** When a fix is written down three times and the failure happens a fourth, the gap is that nobody has the authority or step to land it — escalate to the user for the merge instead of logging it again.
+
+### Observation 45: Norse v4 delivery — setup.sh misses librosa, and the aligner-scoring triage is still hand-rolled every time
+
+**Status:** OPEN
+**Date:** 2026-11-21
+**Session context:** "The Full Story of Norse Mythology in 15 Minutes", v4, 15,250 chars, delivered 15:01, -15.4 LUFS (Obs 35 again), declip 0, fragments 0, 196 wpm aligned on the x1.05 stitch.
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** setup.sh; read-check triage
+
+**Issue:** (1) regen_span.py imports librosa; setup.sh does not install it. (2) Read-check flagged 12 items in 8 sections and offered a ~2,917-char redo. 10 were homophones (nights/knights x3, sews/sows, eight/ate, Tyr's/tears) or name spellings (Baldur's x3, Heimdahl's); 1 was a real misread ("skull" read as "stall", MMS_FA -80.4 stall vs -93.4 skull); 1 tied ("and nine", -68.3/-67.4/-67.2). The FA candidate scorer was written ad hoc again (third time, after Obs 25 and 34). Sapro declined the 74-char fix: "Leave it".
+
+**Suggested improvement:** Add librosa to setup.sh. Ship fa_score as scripts/fa_score.py (clip window + candidate strings -> total CTC log-prob) and have readcheck downgrade a single-word sub to "homophone" when both words normalise to the same CMUdict phones, and to "name spelling" when the expected word is a guide headword.
+
+**Principle:** A triage step done by hand three times is a missing tool; until it exists every flag list costs a full session of measurement.
+
+### Observation 46: Read-note heading regex had the same 60-char cap as the guide heading — the note would have been narrated
+
+**Status:** OPEN
+**Date:** 2026-11-25
+**Session context:** "Every Genius Roman Army Defense Explained", v4, --plan stage
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** script_prep._NOTE_HEAD; --plan pre-flight
+
+**Issue:** The script's handoff block opened "Read note (VO handoff for script v1.1 LOCKED, 2026-11-25; remove before sending):" — 76 chars after "Read note". _NOTE_HEAD allowed .{0,60}, so detection failed silently and the plan counted the 7-line note as narration (14,938 chars, not 14,105). The plan printed no warning. Observation 44 fixed the identical cap on _GUIDE_HEAD (40 -> 120) but not its sibling. Widened to 120. Also: note_wants_runon() returned falsy for "Each title runs straight into its section as one continuous narration, with no long pause after it", so the run-on/announce NOTE never printed. The Docs export also put a "# Script" H1 above the title and a "# Storyboard" document after the guide; both were cut by hand before --plan.
+
+**Suggested improvement:** When fixing a regex cap, grep for every sibling pattern with the same shape and fix them together. Pre-flight should warn when the first 40 lines before the first chapter heading contain prose that isn't a heading (likely an undetected note). note_wants_runon should match "runs straight into" / "continuous" / "no (long )?pause after". script_prep should drop a bare "# Script" H1 and stop at a "# Storyboard" H1.
+
+**Principle:** A fix to one instance of a length or shape limit is only half a fix if its siblings share the same limit; sweep the class, in code as well as in audio.
+
+### Observation 47: Sapro wants the post-heading beat varied 0.30–0.45 s, measured as heard silence
+
+**Status:** OPEN
+**Date:** 2026-11-25
+**Session context:** "Every Genius Roman Army Defense Explained", v4. Approval: "keep 0.30s pause but rotate around 0.30 to 0.45s so it will feel human pause"
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** generate.stitch / chapter_gaps; voiceover.py CLI
+
+**Issue:** chapter_gaps inserts a fixed preset value (natural: 0.30 s after a heading) ON TOP of the take's own edge padding, so the heard pause is 0.30 + padding, and identical every time. Sapro asked for a varied beat. Added generate.py --after-heading-pause LO:HI: per heading a seeded uniform draw, measured as TOTAL silence (tail of previous + lead of next + inserted), trimming the next take's lead silence if padding alone exceeds the target. voiceover.py does not expose it yet (applied via generate.py --stitch-only), and --no-level-headings likewise exists only on generate.py, so a voiceover.py run with it fails at argparse. The v4 post_stitch atempo 1.05 shrinks every gap, so the range was pre-scaled by 1.05.
+
+**Suggested improvement:** Expose --after-heading-pause and --no-level-headings on voiceover.py; store the range as calibration.afterHeadingPause in voice-calibration*.json; have the stitch divide by post_stitch.atempo automatically; report measured post-master heading pauses in verify.py.
+
+**Principle:** A pause spec from a listener means heard silence — measure it end to end, including the voice's own padding and every later tempo change, not as the number of zeros inserted.
+
+### Observation 48: Read-check: 16 flags, 0 confirmed misreads; summed CTC log-prob is biased toward deletions
+
+**Status:** OPEN
+**Date:** 2026-11-25
+**Session context:** "Every Genius Roman Army Defense Explained", v4 full read-check
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** readcheck.py triage; fa_score.py
+
+**Issue:** 16 sections flagged, ~5,088-char redo offered. Triage: homophones/ASR spellings (plain/plane x2, scythes/sithes, weighed/wade, Antony's/Anthony's, Ventidious, Labinus, "Shapur II", "In a D350", "earthbanks"); possessives where ASR dropped the 's (Labienus's, Ventidius's x2, Caecina's all aligned both s at full confidence; ASR itself wrote "Pyrrhus'"); one substitution (a/the) scored for the script. Two left for an ear: "wicker" (w aligned at 0.01) and "Europos" (eu at 0.05/0.00). fa_score.py's summed log-prob favoured the HEARD (shorter) candidate on every deletion test, by 0.4-7.6, because fewer tokens give a less negative sum; it is only valid for equal-length substitutions. Per-character merge_tokens confidence on the script text was the useful signal. readcheck.json stores no word timestamps, so excerpt cutting needed a second alignment pass.
+
+**Suggested improvement:** fa_score.py: report per-character confidence for the target span (merge_tokens) and refuse sum comparisons between candidates of different length. readcheck: treat a possessive whose only difference is a trailing 's as a non-flag; store word timestamps in readcheck.json.
+
+**Principle:** A likelihood comparison between hypotheses of different length is a length test, not an evidence test — normalise or compare only like with like.
+
+### Observation 49: The master's own tempo pass shrinks post-heading pauses ~10% more than the ×1.05 pre-compensation assumed
+
+**Status:** OPEN
+**Date:** 2026-11-25
+**Session context:** "Every Genius Roman Army Defense Explained", v4, delivered 13:53 from a 14:17 input (after ×1.05)
+**Skill:** explaintory-voiceover (also explaintory-vo-master)
+**Type:** open-source
+**Phase/Area:** stitch --after-heading-pause / humanize.py tempo
+
+**Issue:** Stitch targets 0.356-0.448 s (pre-scaled ×1.05 for the post_stitch atempo) measured 0.31-0.39 s in the delivered file (−45 dB), first heading 0.41 s at −55 dB. The master's own speed-up pass ("17 sentences held back from the speed-up, 353 chunks stretched") shortened the file a further 24 s, and its effect on silences was not in the compensation. Result was in Sapro's 0.30-0.45 range but compressed toward the bottom. verify.py again: 8 "unexplained" 140-175 ms micro-pauses (v4 take, Obs 43), −15.3 LUFS (Obs 35), QC import error (Obs 43). The run also needed a hand chain again: generate.py --stitch-only for the pause, ffmpeg post_stitch, swap into raw_stitched.wav, --from master.
+
+**Suggested improvement:** Measure the post-heading gaps on the DELIVERED file inside verify.py and print them against the requested range; derive the pre-compensation from the measured in/out duration ratio of a previous master (≈0.90 total here) rather than atempo alone.
+
+**Principle:** Compensate for every stage that rescales time, and verify the spec on the delivered artifact — the stage you know about is rarely the only one.
+
+### Observation 50: Before-heading pause added; verify.py's "unexplained pause" placements drift between runs on identical audio
+
+**Status:** OPEN
+**Date:** 2026-11-25
+**Session context:** "Every Genius Roman Army Defense Explained" v2 master. Sapro: "Use 0.45 to 0.60 before, go"
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** generate.stitch --before-heading-pause; verify.py pause tracing
+
+**Issue:** Pre-heading silence was fixed 0.22 s + model padding, giving 0.29-0.62 s in the delivered v1. Added --before-heading-pause (trims the previous take's tail if padding alone is too long, and corrects that section's end mark). Compensation 1/0.90 from v1's measured ratio. Delivered v2: before 0.456-0.541 s (asked 0.45-0.60), after 0.297-0.429 s (asked 0.30-0.45) — the master compressed by ~0.85 this time, not 0.90, so both landed in the lower half again. verify.py on v2 listed 11 unexplained pauses vs 8 on v1 from the SAME takes; silencedetect showed every one present at the same length in v1. Its 491 ms "back ‖ out." was the paragraph break after "out." (word timestamps on the raw part: out. ends 9.02, silence 8.90-9.43, Defending 9.34). A first, linear-time-ratio heading measurement matched the wrong silence for one title.
+
+**Suggested improvement:** Measure heading gaps in verify.py by matching speech islands whose length equals the aligned title duration (what worked here). verify.py should report a pause by the alignment of BOTH neighbours and snap to the nearest script boundary within ±1 word before calling it unexplained. For pause ranges, aim at the midpoint of the requested range after compensation rather than mapping the endpoints, since the master's compression varies 0.85-0.90.
+
+**Principle:** A diff between two runs of a nondeterministic checker is not a diff between the two artifacts — measure the artifacts directly before calling anything new.
+
+### Observation 51: Third length-cap miss on the read-note heading; run-on detector also missed "runs straight into ... no long pause"
+
+**Status:** OPEN
+**Date:** 2026-11-27
+**Session context:** "Every Ultramassive Black Hole Explained in 13 Minutes", v4, --plan stage. Session start found two branches with newer logs (peaceful-carson to #50, jolly-meitner to #45) and merged peaceful-carson before planning, which is the structural fix #37/#44 asked for, done by hand this time.
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** script_prep._NOTE_HEAD, note_wants_runon; session start
+**Issue:** The note heading "Read note (VO handoff for script v0.12, which becomes v1.0 LOCKED unchanged on the owner's go, 2026-11-27; remove before sending):" has 121 chars after "Read note". #46 had widened the cap from 60 to 120. Detection failed silently again: the plan counted 54 sections / 14,423 chars and listed a note bullet as a "CTA", so 1,243 chars of handoff note would have been narrated and billed. The only signal was a CTA starting "- Three lines that look like asides". note_wants_runon also missed "Each title runs straight into its section as one continuous narration, with no long pause after it" ("runs" ≠ "run", "no long pause" ≠ "no pause"). Fixed: a heading-shaped line (ending ':' or ')') may run to 300 chars, and the run-on regex accepts runs?/no (long )?pause/one continuous narration.
+**Suggested improvement:** Stop tuning the cap. Pre-flight should FAIL (not warn) when any CTA or narration section starts with "- " or "* " list markup before the first chapter heading. Bullets above chapter 1 are a note, not narration. Also, the session-start branch check should be a script (scripts/sync_branches.sh: fetch, compare max observation per branch, print merge candidates) so it is not left to memory.
+**Principle:** When the same threshold fails three times, the threshold is the wrong instrument. Add a structural check that cannot be outgrown, such as list markup before the body, instead of a bigger number.
+
+### Observation 52: The read note said the script was not locked, and the plan asked for spend approval anyway
+
+**Status:** OPEN
+**Date:** 2026-11-27
+**Session context:** "Every Ultramassive Black Hole Explained in 13 Minutes", v4. The plan was presented with a ~13,180-credit spend question. Sapro: "Wait it's not locked script yet"
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** intake / --plan pre-flight
+**Issue:** The read note's own heading said "VO handoff for script v0.12, which becomes v1.0 LOCKED unchanged on the owner's go". The agent parsed the note for pause and number instructions, but not for its status, and asked for a spend approval on a draft. Nothing was spent because the approval gate held, but the plan read as ready to send.
+**Suggested improvement:** In --plan, scan the read note and the title line for version/lock markers (v0.x, draft, "not locked", "becomes ... LOCKED on ... go"). Print "SCRIPT STATUS: draft (v0.12)" at the top, and leave out the spend question until the script is locked or the user says to voice the draft. Plain "LOCKED" or "v1.0" counts as ready.
+**Principle:** Read an input's own statement of its status before acting on its contents. A document that says it is a draft is telling you not to spend on it yet.
+
+### Observation 53: The master's splice-fragment removal cut the first word of a chapter title, and its QC said clean
+
+**Status:** OPEN
+**Date:** 2026-11-27
+**Session context:** "Every Ultramassive Black Hole Explained in 13 Minutes", v4 master
+**Skill:** explaintory-vo-master (also explaintory-voiceover)
+**Type:** open-source
+**Phase/Area:** humanize.py splice-fragment removal; voiceover.py delivery
+**Issue:** humanize.py logged "removed 1 splice fragment(s): 7:41.805 180 ms -10 dB" and "QC (delivered file): clean". The "fragment" was the word "The" of the chapter title "The Eight New Giants". It came 0.7 s after "…same shortcut." with the before-heading pause on one side and v4's near-digital closure on the other, so it looked fenced. The pre-master stitch read "The Eight New Giants" and the master read "Eight New Giants". It was caught only because the agent windowed-transcribed the location the master's own log named. verify.py's "5 of 9 chapters" FAIL could not tell this apart from ASR spelling misses. Fixed by re-mastering with --keep-glitches; that was the only fragment found, so nothing else changed.
+**Suggested improvement:** humanize.py must not remove a "fragment" that overlaps a forced-aligned word span, or one louder than about -20 dB, since a real splice glitch was never above -16 dB. Every reported removal should be re-transcribed in a ±2 s window before and after, and the removal reverted if a word is lost. voiceover.py should do that check automatically whenever the master's log reports a nonzero fragment count.
+**Principle:** A repair stage's own log is the work list for verifying it. Every edit it reports is a place to look, and a "clean" QC from the stage that made the edit is not evidence about the edit.
+
+### Observation 54: Heading-pause pre-compensation assumed the master compresses ~0.875x; this master compressed 0.97x and topped up two gaps
+
+**Status:** OPEN
+**Date:** 2026-11-27
+**Session context:** Same delivery. Approved ranges: before 0.45-0.60 s, after 0.30-0.45 s
+**Skill:** explaintory-voiceover (also explaintory-vo-master)
+**Type:** open-source
+**Phase/Area:** generate.py --before/--after-heading-pause compensation; post-master gap trim
+**Issue:** The stitch used 0.52:0.66 / 0.35:0.50, i.e. the range divided by 0.875 from Observations 49-50 (0.90, then 0.85). This master shortened the file only 0.97x (836.6 s to 811 s). It also added about 0.13 s after Holmberg 15A and J0100, both 0.56 s against stitch targets of 0.41 and 0.44. 5 of 9 after-heading gaps landed above 0.45 and one before-gap at 0.62. Fixed at zero credits: re-ran the master to WAV (cached alignment, about 1 min), cut 6 gaps at their midpoints (removed regions -84 dBFS or below, every sample outside the cuts asserted identical), encoded once at the master's own settings (libmp3lame 256k), and windowed-transcribed every cut. Final: before 0.49-0.56 s, after 0.35-0.44 s.
+**Suggested improvement:** Make the post-master gap fit the standard step instead of guessing compensation. Stitch at the requested range with no compensation, master to WAV, measure every heading gap, trim or pad at the midpoint into range with the identical-samples invariant, then encode once. Report the delivered-file gaps.
+**Principle:** When a downstream stage's effect on a duration varies run to run (0.85, 0.90, 0.97), stop predicting it. Measure after it and correct there.
+
+### Observation 55: v4 calibration found on main first time — the #44 merge worked; guide pre-flight trips on parenthetical headwords
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth You've Never Heard Of", v4 voiceover, plan stage
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** session start; voiceover.py PRE-FLIGHT guide cross-check
+
+**Issue:** First v4 job since PR #15 merged. voice-calibration.v4.json and observations 26-44 were on the main line, so the plan used the approved v4 settings with no rebuild from docs, ending the #29/#37/#41/#44 recurrence. Separately, PRE-FLIGHT warned that guide entry 'desert ("built for desert")' is absent from the narration: the guide writes a disambiguating context in parentheses after the headword, and the cross-check compares the whole key. The word is present. The source doc also wraps the script in a "# Script" H1 followed by a ~1,300-line storyboard; it was cut by hand at the "# Storyboard" H1 before planning.
+
+**Suggested improvement:** In the guide parser, strip a trailing parenthetical from the headword and keep it as context, so the cross-check tests "desert". In intake, when the first H1 is literally "Script" and a later H1 is "Storyboard", take only the block between them.
+
+**Principle:** A structural fix that lands on the main line ends a recurrence that four written reminders did not; and a pre-flight warning that fires on a known-benign pattern trains the reader to skip the warnings.
+
+### Observation 56: regen_span refused a sentence-final span because the word's decay outran the 0.25 s silence window
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth", v4, fixing "lying" heard as "lined" (ASR 0.94, MMS_FA margin -30 for the script reading)
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** scripts/regen_span.py end-edge silence search
+
+**Issue:** The sentence was the last in its section. "leaves." decays to about 20.85 s while ASR puts its end at 20.60 s, so the end-edge search window (p1-0.10 to p1+0.25) held no silence and the tool REFUSED, recommending a 311-char section re-roll instead of an 80-char span. The file end is a valid cut, because the stitch adds exact silence after each section. Fixed this session: when the sentence ends the take, cut at the file end and drop the empty tail from the concat. Read-check triage this run: 8 flagged sections, about 2,696 chars if re-rolled. Homophones (see/sea, slushie/slushy, chili/chilly, waits/weights) and MMS_FA wins for the script reading (the/a, in/and, a/to, weather/weathers, fern sea) cleared 6. Two remained: "lying"/"lined" (real) and "in"/"and" before "rotten" (FA -6.3, conf 0.77, likely a reduced "in").
+
+**Suggested improvement:** Keep the sentence-final rule. readcheck should drop a single-word substitution when the heard and expected words are homophones (a CMUdict phone-sequence match), since four of eight flags were exactly that.
+
+**Principle:** A safety refusal must recognise edges that are safe by construction; refusing them pushes the user toward the more expensive, less precise fix that the refusal exists to prevent.
+
+### Observation 57: generate.py --stitch-only overwrites --sections-json with a re-split of --script, so an ad-hoc A/B stitch silently drops sections
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth", Sapro asked for a chapter-1 A/B: split into 3 requests vs one 781-char request
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** generate.py --stitch-only; A/B procedure
+
+**Issue:** To stitch A (title + 3 body takes), a hand-built sections JSON was passed with --stitch-only. generate.py re-split --script with --max-chunk 2000, overwrote the JSON with 2 sections, and stitched only 2 of the 4 takes (0.2 min instead of 0.8). The only sign was the duration. Fixed by calling generate.stitch() directly with the section list. Loudness-matching the clips at -16 LUFS gave MP3 peaks of +0.1 and +1.2 dBFS, so both were matched at -18.5 LUFS instead (peaks -2.4 / -1.3). verify.py again reported the Observation 43 pattern: 9 unexplained 141-262 ms pauses at boundaries with no punctuation and no curated break. humanize.py only inserts at punctuation and curated pairs, so they come from the take by construction. "9 of 11 chapters" was the two names the read-check had already flagged as ASR spellings (Thernsey, MTC). Measured -15.4 LUFS, the Observation 35 shortfall.
+
+**Suggested improvement:** --stitch-only must read --sections-json when it exists and never rewrite it, or refuse when the re-split disagrees with it. Add an --ab mode that renders one chapter unsplit, stitches both variants with the same heading take and gap, and gain-matches them at a level whose peaks stay below -1 dBFS.
+
+**Principle:** A stitch-only mode that rebuilds its own input contradicts its name; a tool reused for a one-off comparison must fail loudly when its inputs are reinterpreted.
+
+### Observation 58: On one-request-per-chapter takes, regen_span's whole-section transcript check falsely reverts good splices
+
+**Status:** OPEN
+**Date:** 2026-12-03
+**Session context:** "Terrifying Versions of Earth", unsplit v4 render (--max-chunk 2000, 24 sections of up to ~95 s); fixing "My guess" read as "My desk"
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** scripts/regen_span.py inline verification; unsplit chunking
+
+**Issue:** The 19-char span ("My guess is people.", heard correctly) was spliced at 32.42-34.42 s in a 65 s section. The inline check transcribed the whole section and reported "a; i do not care" dropped, at 57-59 s, 23 s past the splice in audio copied from the original. regen_span reverted. A windowed transcription of 50 s to the end heard every word. This is Observation 14 (a whole-file transcript invents drops) moving into regen_span's own check, because sections are now ~3x longer. The splice was applied by hand from the tool's own spliced.wav. Two more findings: the end-edge window (+0.25 s) missed a silence that started 0.22 s after the ASR word end, so it was widened to +0.45 s. The level check said +3.87 dB, but the speech-only level of the new span (-15.2 dB) sits between its neighbours (-13.8 / -15.8), while the old take was the quiet outlier (-18.7). The whole-region RMS counts the silence. Unsplit vs split this script: 8 flags each, 1 real misread unsplit vs 2 split, and none recurred across the two renders.
+
+**Suggested improvement:** regen_span: verify only a window from cut_a-3 s to cut_b+3 s, transcribed on its own, plus a sample-identity assertion on everything outside the cut (it is copied, so it must match after decode). Report the level as active-speech RMS (frames above -40 dB), not the whole-region RMS.
+
+**Principle:** A verification has to scale with the unit it checks. When the unit grows, a whole-unit transcript starts inventing defects far from the edit, and a guard that reverts on them blocks correct work. Prove the untouched region identical by bytes, and transcribe only what changed.
+
+### Observation 59: Repo agents registered mid-session are not callable as subagent types
+
+**Status:** OPEN
+**Date:** 2026-12-04
+**Session context:** /spacetory launcher, Stage 1 of the black hole script
+**Skill:** spacetory (launcher)
+**Type:** internal
+**Phase/Area:** Step 3, "follow the room's SKILL.md exactly"
+
+**Issue:** After add_repo, clone and register_repo_root, the room's agents (spacetory-researcher and the rest in .claude/agents/) were not in the Agent tool's type list; the call failed with "Agent type not found". The fallback was general-purpose with model sonnet, told to read and follow the agent's .md file. Also, the given title matched a parked slug, and ask.py's corpus missed the anchor channel, so its "closest premise: none" was misleading; a live same-title search found about 15 clones in 90 days.
+
+**Suggested improvement:** Launcher step 3: state the fallback (general-purpose, the agent file's model, the brief opens with "read .claude/agents/<name>.md and follow it"). Stage 0 for an owner title: always run a live same-title search beside ask.py, because the corpus can miss the anchor.
+
+**Principle:** When a launcher loads tools or agents at runtime, write down the fallback for when the registration does not take effect in the current session. A local corpus check needs a live check beside it whenever the corpus can miss the reference item.
+
+### Observation 60: A model's physics claim was relayed to the owner and locked before a simulation tested it
+
+**Status:** OPEN
+**Date:** 2026-12-04
+**Session context:** /spacetory, black hole script, Stage 2 and the fuel round
+**Skill:** spacetory (spacetory-script room)
+**Type:** internal
+**Phase/Area:** Stage 2 entry-list lock
+
+**Issue:** The list attacker inferred "nothing for 90 years, then everything in two days" from a toy model, and the advisor merge did not challenge it. The head writer showed it to the owner as the story's shape, and he locked it. A later Codex timing run disproved it: planets come loose over months to years, outside in, so the list needed a v2 and a re-lock. Two other relayed claims also flipped: Hook A was called false and then shown true, and Gaia BH21 was called invented and then found in Gaia DR4. Each flip happened because the head writer passed on one agent's verdict before the check that settles it had run.
+
+**Suggested improvement:** Stage 2: any entry that rests on a timing or outcome from a model needs the integrated run to report that quantity before the lock (the attacker even flagged "the N-body run blocks the order"). When telling the owner, label a claim "unverified until <check>" instead of stating it.
+
+**Principle:** Do not lock a decision on a claim whose settling check is still running. When a reviewer says a run "blocks" an item, gate the lock on it.
+
+### Observation 61: Fifth recurrence — "unsplit" lived only on an unmerged branch; break-tag scripts have no pipeline path
+
+**Status:** OPEN
+**Date:** 2026-12-05
+**Session context:** "Nothing About Neptune Is Normal" v4 voiceover, "unsplit, follow the Voiceover tab and those breaks"
+**Skill:** explaintory-voiceover (also task-observer session start)
+**Type:** open-source
+**Phase/Area:** session start branch sync; script_prep / generate sectioning
+**Issue:** (1) The meaning of "unsplit" (one request per chapter body, --max-chunk 2000) was recorded only in voice-calibration.v4.json on claude/festive-cerf-w7e446, which was never merged; ccr-f96063a8 (log #54) was also ahead of the session branch. Found only because the session ran the branch-vs-log comparison #44/#51 prescribed; festive-cerf's #45-48 collided with ccr-f96063a8's #45-54 and were renumbered 55-58 on merge. (2) The Google Doc had three tabs; the Voiceover tab had no headings and 19 inline <break time="Xs" /> tags (0.4-2.5 s) instead. script_prep has no notion of break tags: they would have been sent to the model as text or split arbitrarily by --max-chunk. Handled with a driver (out/neptune/break_vo.py) that splits only at the tags and stitches the stated duration as total heard silence.
+**Suggested improvement:** (1) scripts/sync_branches.sh run at session start (as #51 proposed). (2) script_prep: treat a break tag as a section boundary carrying a gap value; generate.stitch honours it as total silence; verify.py measures those gaps in the delivered file. (3) Intake: when a doc has a tab titled "Voiceover", read that tab, not "Script".
+**Principle:** A user's shorthand ("unsplit") is a setting; store it where the next session reads by default, not on a side branch.
+
+### Observation 62: Break-tag gaps came out 7-19% short after tempo + master; midpoint pad fixed them at zero credits
+
+**Status:** OPEN
+**Date:** 2026-12-05
+**Session context:** Neptune v4 unsplit voiceover, 19 <break> gaps stitched as total silence ×1.05 (for post_stitch atempo)
+**Skill:** explaintory-voiceover (also explaintory-vo-master)
+**Type:** open-source
+**Phase/Area:** post-master gap restore; read-check triage
+**Issue:** Stitch hit every target exactly; after atempo 1.05 + humanize (918.7 s -> 890.6 s) the gaps measured 0.81-0.98x of the stated break (2.5 s breaks at 2.03-2.45 s), compression varying across the file, so no single pre-scale could have fixed it (Obs 49/50/54 again). Fixed by Obs 54's procedure: locate each gap by expected position with drift (offset grew from -0.05 to -1.4 s; nearest-run matching picked a 0.23 s comma gap for #18 until changed to longest run within ±2 s), pad zeros at the midpoint, assert removed-inserts == original samples, encode once at 256k, re-measure on the decoded MP3. One gap read 2.80 s at -50 dB because a -54 dB blip split it, trimmed by 0.28 s of zeros. Read-check: 7 flags, 6 false (homophones its/it's, Whisper "Thank you" hallucination on a silent tail, compound "seven-fold", French names), 1 MMS_FA tie (moves/moved) sent as a 4.5 s excerpt. LUFS -15.3 (Obs 35 again).
+**Suggested improvement:** Ship out/neptune/gapfix.py as a stage: inputs = section marks with break_after; match by longest silent run within a drift window; pad/trim at midpoint; assert identity; measure on the decoded delivery. readcheck: drop trailing additions when the audio after the last aligned word is below -55 dB (Whisper end-of-file hallucination).
+**Principle:** A requested duration is a result only once measured on the delivered file; match landmarks by shape (longest run) not nearest position when the timeline drifts.
+
+### Observation 63: Observation 53 recurred — the master's fragment removal cut "Nep" off "Neptune" at a section start, QC said clean
+
+**Status:** OPEN
+**Date:** 2026-12-05
+**Session context:** Neptune VO, re-master without atempo at Sapro's request ("Can you remove the tempo?")
+**Skill:** explaintory-vo-master (humanize.py), explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** humanize.py splice-fragment removal
+**Issue:** "removed 1 splice fragment(s): 5:00.875 175 ms -9 dB" — 27 ms after a 2.5 s break, the first syllable of "Neptune" (take: ~180 ms at -12..-2 dB, then the p/t closure at -54 dB, then "tune"). The break silence on one side and v4's near-digital closure on the other made the syllable look fenced. QC said clean; windowed ASR still heard "Neptune" (it fills the word from context), so only the envelope comparison against the raw take caught it. The tempo-1.05 master of the same takes removed nothing, so whether it fires depends on the exact timing. Fixed by re-mastering with --keep-glitches (alignment cached).
+**Suggested improvement:** Obs 53's fix is still unapplied, so make it structural: humanize.py must refuse to remove any fragment louder than -20 dB or overlapping a forced-aligned word span. Until then, voiceover-pipeline runs on v4 pass --keep-glitches by default, since every confirmed real removal on v4 was speech.
+**Principle:** A cleanup step that has deleted speech twice is not a cleanup step to run by default; flip its default before the third time, rather than relying on someone reading its log.
+
+### Observation 64: Sixth start on a stale log — session branch was at #44 while an unmerged branch held #45-63
+**Status:** OPEN
+**Date:** 2026-12-09
+**Session context:** "The Most Disturbing Space Theories Explained Like You're 5", v4 voiceover, session start
+**Skill:** explaintory-voiceover (also task-observer session start)
+**Type:** open-source
+**Phase/Area:** session start / branch sync
+**Issue:** The session branch was cut from the PR #15 merge (log max #44). Five later sessions' work (#45-63: unsplit meaning, heading-pause ranges, --keep-glitches for v4, gap-fix procedure, break tags) sat on origin/ccr-c0275ff5-atoaz0, which contains every other newer branch. Caught this time only because the session ran the per-branch max-observation comparison by hand (#44/#51) before planning, then fast-forwarded. scripts/sync_branches.sh (#51, #61) still does not exist, and nothing has gone to the default branch since PR #15.
+**Suggested improvement:** Build scripts/sync_branches.sh (fetch, per-branch max observation, print/ff the newest ancestor-compatible branch) and call it from the skill's first step. Ask Sapro for a PR merging ccr-c0275ff5-atoaz0 into the default branch, since session branches are cut from there.
+**Principle:** A fix that depends on each session remembering to look sideways will keep missing; the durable fix is to land the work where new sessions start from.
+
+### Observation 65: v4 delivery tags measured on a 957-char test — injected via the lexicon path; [short pause] is inconsistent, [chuckles] silent, [whispers] strong
+**Status:** OPEN
+**Date:** 2026-12-09
+**Session context:** "The Most Disturbing Space Theories Explained Like You're 5", v4. Sapro asked for delivery tags; approved a 3-section test ("go test + whisper").
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** generation (tags), test renders, generate.to_render
+**Issue:** (1) Tags were injected through the lexicon mechanism (pronounce.apply on send_text only, phrase keys), so the read-check and alignment still see the clean script; no tag word was spoken in any take. (2) [short pause] after "economist," gave 0.23 s, the same as untagged commas (0.19-0.24); after "ahead," it gave 0.39 s. So roughly +0.15 s at best and nothing at worst. (3) [chuckles] produced no separate sound: a 0.13 s silence and then "that's" (-53 dB at the gap). (4) [whispers] worked strongly: the sentence was fully unvoiced (pyin 0.00) at about -30 dB against -15 to -20 dB for normal speech, and the next sentence ("The catch is...") measured mostly unvoiced at -19 to -24 dB, so it may bleed. ASR also appended a "Thank you." hallucination on the tail (Obs 62) and heard "replied" for "reply". (5) generate.to_render still sends every missing section when --regen names a few, so a partial test into a fresh parts dir would have sent about 14.8k chars. A driver (out/space-theories/tagtest.py) called gen.tts per index instead.
+**Suggested improvement:** Add a --tags JSON to voiceover.py and generate.py that reuses pronounce.apply on send_text (phrase keys) and prints the tagged lines in --plan. Add a --only flag to generate.py that renders exactly the listed indices, so a paid test never depends on to_render's missing-file rule. For a tag test, report the measured effect per tag (gap seconds against untagged commas, level and voicing for whispers), not just "it rendered".
+**Principle:** A prompt-level control is a request to the model, so its effect must be measured per placement. One tag type in one take can do something, nothing, or spill into the next sentence.
+
+### Observation 66: Read-check on a tagged v4 run: 4 of 9 flags were the tags working, 3 cleared by measurement, 2 cases need an ear
+**Status:** OPEN
+**Date:** 2026-12-09
+**Session context:** "The Most Disturbing Space Theories Explained Like You're 5", v4, full run with 21 delivery tags
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** readcheck dead-air rule; triage
+**Issue:** 9 sections flagged, with a printed redo of about 3,296 chars. Four "dead air" flags (0.71-0.91 s) sat exactly where a [short pause] tag was placed, so the readcheck counted the requested pause as a defect. Cleared by measurement: "999" heard as "99" (a windowed re-transcription heard 999, and the number spans 1.45 s, which a two-word "ninety-nine" cannot fill: Obs 14 again); "drifts sideways" heard as "drift" (205 ms boundary fricative against about 50 ms for a single s: a geminate, Obs 34); "we're" heard as "were" (identical FA tokens). Undecidable by formants: "pull" heard as "pole" twice (F2 727-744 against 803-898 for correctly heard "pull/pulling" and 805 for "whole"; LPC cannot separate /ʊ/ from /oʊ/ here), and the opening chapter "Milky Way" heard as "Nooky/Noki" in 3 ASR passes (F2 1565, between /ɪ/ 2036 and back vowels). Both were sent to the user as excerpts with a reference clip.
+**Suggested improvement:** readcheck should take the tag list and not flag dead air within about 1 s of a pause tag (report the measured tag gap instead). Store word timestamps in readcheck.json (Obs 48) so a triage pass does not re-transcribe. For vowel-identity disputes, compare against an in-file reference of the expected word and report "undecidable" when the distance is inside the reference spread.
+**Principle:** When the input deliberately asks for an effect that a check treats as a defect, the check needs to be told about the request, or it will spend its flags on the feature.
+
+### Observation 67: ASR verdicts on "pull"/"pole" are driven by context, so a re-roll was judged by an instrument that could not see the fix
+**Status:** OPEN
+**Date:** 2026-12-09
+**Session context:** "The Most Disturbing Space Theories Explained Like You're 5", v4. Sapro heard "pull" as wrong in two lines and approved a 144-char sentence re-roll ("go").
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** verifying a repair; regen_span; spend ledger
+**Issue:** Both re-rolled sentences were transcribed "pole" again, so the repair looked like a failed spend. A free test then spliced the "pull" that Sapro had confirmed correct (clip 4, "the biggest pull out there") into both lines. The windowed ASR still heard "a hidden POLE" and "part of the POLE". The transcriber's verdict on this word is set by context ("hidden pole", and "pole" near "pile"), not by the vowel, so it cannot verify the fix either way. Formants had already failed to separate the vowels (Obs 66). The answer was to send Sapro A/B excerpts (re-roll against transplant) instead of a third paid re-roll. Separately, regen_span refused a span that opens its section (fixed this session: cut at the file start, the mirror of Obs 56), and it still does not debit spend.json (Obs 33), so the 144 chars were recorded by hand.
+**Suggested improvement:** Before re-rolling for a mispronounced word, run a context-swap test for free: splice a known-good instance of the word into the flagged line and transcribe it. If ASR still hears the wrong word, ASR cannot verify the fix, so go straight to an ear A/B and do not judge the re-roll by ASR. regen_span should call record_spend.
+**Principle:** Test the verifier on a known-good input before trusting its verdict on a repair. A detector that rejects the reference cannot tell a fixed line from a broken one.
+
+### Observation 68: Post-master gap measurement: ASR-anchored gaps read 0 where 0.76 s existed; island matching works only at a ≥150 ms run threshold
+**Status:** OPEN
+**Date:** 2026-12-09
+**Session context:** "The Most Disturbing Space Theories Explained Like You're 5", v4, x1.05, final gap fit (Obs 54 procedure)
+**Skill:** explaintory-voiceover
+**Type:** open-source
+**Phase/Area:** post-master heading/tag gap measurement and fix
+**Issue:** A first measurer anchored each gap on ASR word end/start and took the longest quiet run between them. It reported 0.000 s for a [short pause] that the envelope showed at 0.76 s, 0.135 s for a heading gap that was 0.36 s, and matched "None of" to the wrong sentence, because ASR word spans are contiguous and drift. The island method (Obs 50: a speech island of title length between two silent runs) matched the hand checks, but only with runs of 150 ms or more. At 100 ms, "The Nearby ‖ Supernova" split, and the fixer planned a 195 ms insert INSIDE the title. Caught by comparing the plan against the earlier 150 ms measurement. Final: 9 inserts of exact zeros (+0.655 s), samples outside asserted identical. Delivered before 0.455-0.540 s, after 0.315-0.375 s (Boltzmann after 0.29). Weak tag "economist, ‖ so" went from 0.115 to 0.35 s. -15.3 LUFS (Obs 35 again). Orphan sweep: 0 candidates.
+**Suggested improvement:** Ship gapfix as a stage that uses the island method with a 150 ms floor, cross-checks each heading island's length against the aligned title duration, and refuses an insert whose run lies inside an island shorter than the title. Never use ASR word edges to measure a gap.
+**Principle:** When a fixer and a measurer use different thresholds, the fixer can act on a gap the measurer never saw. Have the fixer re-derive its targets with the measurer's own parameters, and diff the plan against the measurement before writing.

@@ -1,0 +1,331 @@
+{
+ "spent": 13852,
+ "calls": [
+  {
+   "pid": 944,
+   "section": 0,
+   "chars": 403,
+   "when": "2026-12-03T16:28:59"
+  },
+  {
+   "pid": 944,
+   "section": 1,
+   "chars": 340,
+   "when": "2026-12-03T16:29:05"
+  },
+  {
+   "pid": 944,
+   "section": 2,
+   "chars": 29,
+   "when": "2026-12-03T16:29:05"
+  },
+  {
+   "pid": 944,
+   "section": 3,
+   "chars": 127,
+   "when": "2026-12-03T16:29:08"
+  },
+  {
+   "pid": 944,
+   "section": 4,
+   "chars": 354,
+   "when": "2026-12-03T16:29:14"
+  },
+  {
+   "pid": 944,
+   "section": 5,
+   "chars": 296,
+   "when": "2026-12-03T16:29:20"
+  },
+  {
+   "pid": 944,
+   "section": 6,
+   "chars": 11,
+   "when": "2026-12-03T16:29:21"
+  },
+  {
+   "pid": 944,
+   "section": 7,
+   "chars": 405,
+   "when": "2026-12-03T16:29:28"
+  },
+  {
+   "pid": 944,
+   "section": 8,
+   "chars": 272,
+   "when": "2026-12-03T16:29:34"
+  },
+  {
+   "pid": 944,
+   "section": 9,
+   "chars": 251,
+   "when": "2026-12-03T16:29:38"
+  },
+  {
+   "pid": 944,
+   "section": 10,
+   "chars": 216,
+   "when": "2026-12-03T16:29:43"
+  },
+  {
+   "pid": 944,
+   "section": 11,
+   "chars": 13,
+   "when": "2026-12-03T16:29:44"
+  },
+  {
+   "pid": 944,
+   "section": 12,
+   "chars": 420,
+   "when": "2026-12-03T16:29:53"
+  },
+  {
+   "pid": 944,
+   "section": 13,
+   "chars": 299,
+   "when": "2026-12-03T16:29:58"
+  },
+  {
+   "pid": 944,
+   "section": 14,
+   "chars": 292,
+   "when": "2026-12-03T16:30:04"
+  },
+  {
+   "pid": 944,
+   "section": 15,
+   "chars": 20,
+   "when": "2026-12-03T16:30:05"
+  },
+  {
+   "pid": 944,
+   "section": 16,
+   "chars": 234,
+   "when": "2026-12-03T16:30:09"
+  },
+  {
+   "pid": 944,
+   "section": 17,
+   "chars": 380,
+   "when": "2026-12-03T16:30:16"
+  },
+  {
+   "pid": 944,
+   "section": 18,
+   "chars": 415,
+   "when": "2026-12-03T16:30:24"
+  },
+  {
+   "pid": 944,
+   "section": 19,
+   "chars": 369,
+   "when": "2026-12-03T16:30:31"
+  },
+  {
+   "pid": 944,
+   "section": 20,
+   "chars": 114,
+   "when": "2026-12-03T16:30:33"
+  },
+  {
+   "pid": 944,
+   "section": 21,
+   "chars": 11,
+   "when": "2026-12-03T16:30:34"
+  },
+  {
+   "pid": 944,
+   "section": 22,
+   "chars": 254,
+   "when": "2026-12-03T16:30:39"
+  },
+  {
+   "pid": 944,
+   "section": 23,
+   "chars": 439,
+   "when": "2026-12-03T16:30:46"
+  },
+  {
+   "pid": 944,
+   "section": 24,
+   "chars": 311,
+   "when": "2026-12-03T16:30:53"
+  },
+  {
+   "pid": 944,
+   "section": 25,
+   "chars": 19,
+   "when": "2026-12-03T16:30:54"
+  },
+  {
+   "pid": 944,
+   "section": 26,
+   "chars": 444,
+   "when": "2026-12-03T16:31:03"
+  },
+  {
+   "pid": 944,
+   "section": 27,
+   "chars": 335,
+   "when": "2026-12-03T16:31:09"
+  },
+  {
+   "pid": 944,
+   "section": 28,
+   "chars": 192,
+   "when": "2026-12-03T16:31:13"
+  },
+  {
+   "pid": 944,
+   "section": 29,
+   "chars": 299,
+   "when": "2026-12-03T16:31:18"
+  },
+  {
+   "pid": 944,
+   "section": 30,
+   "chars": 12,
+   "when": "2026-12-03T16:31:19"
+  },
+  {
+   "pid": 944,
+   "section": 31,
+   "chars": 345,
+   "when": "2026-12-03T16:31:26"
+  },
+  {
+   "pid": 944,
+   "section": 32,
+   "chars": 422,
+   "when": "2026-12-03T16:31:32"
+  },
+  {
+   "pid": 944,
+   "section": 33,
+   "chars": 24,
+   "when": "2026-12-03T16:31:33"
+  },
+  {
+   "pid": 944,
+   "section": 34,
+   "chars": 321,
+   "when": "2026-12-03T16:31:40"
+  },
+  {
+   "pid": 944,
+   "section": 35,
+   "chars": 259,
+   "when": "2026-12-03T16:31:44"
+  },
+  {
+   "pid": 944,
+   "section": 36,
+   "chars": 380,
+   "when": "2026-12-03T16:31:52"
+  },
+  {
+   "pid": 944,
+   "section": 37,
+   "chars": 389,
+   "when": "2026-12-03T16:31:59"
+  },
+  {
+   "pid": 944,
+   "section": 38,
+   "chars": 13,
+   "when": "2026-12-03T16:32:00"
+  },
+  {
+   "pid": 944,
+   "section": 39,
+   "chars": 397,
+   "when": "2026-12-03T16:32:06"
+  },
+  {
+   "pid": 944,
+   "section": 40,
+   "chars": 439,
+   "when": "2026-12-03T16:32:14"
+  },
+  {
+   "pid": 944,
+   "section": 41,
+   "chars": 14,
+   "when": "2026-12-03T16:32:15"
+  },
+  {
+   "pid": 944,
+   "section": 42,
+   "chars": 183,
+   "when": "2026-12-03T16:32:19"
+  },
+  {
+   "pid": 944,
+   "section": 43,
+   "chars": 339,
+   "when": "2026-12-03T16:32:24"
+  },
+  {
+   "pid": 944,
+   "section": 44,
+   "chars": 416,
+   "when": "2026-12-03T16:32:32"
+  },
+  {
+   "pid": 944,
+   "section": 45,
+   "chars": 26,
+   "when": "2026-12-03T16:32:33"
+  },
+  {
+   "pid": 944,
+   "section": 46,
+   "chars": 416,
+   "when": "2026-12-03T16:32:40"
+  },
+  {
+   "pid": 944,
+   "section": 47,
+   "chars": 345,
+   "when": "2026-12-03T16:32:46"
+  },
+  {
+   "pid": 944,
+   "section": 48,
+   "chars": 420,
+   "when": "2026-12-03T16:32:53"
+  },
+  {
+   "pid": 944,
+   "section": 49,
+   "chars": 75,
+   "when": "2026-12-03T16:32:55"
+  },
+  {
+   "pid": 944,
+   "section": 50,
+   "chars": 89,
+   "when": "2026-12-03T16:32:57"
+  },
+  {
+   "pid": "regen_span",
+   "section": 24,
+   "chars": 80,
+   "when": "2026-12-03",
+   "note": "span re-render, approved 'Go', added by hand (regen_span does not debit)"
+  },
+  {
+   "pid": "regen_span",
+   "section": 27,
+   "chars": 103,
+   "when": "2026-12-03",
+   "note": "span re-render, approved 'Go', added by hand (regen_span does not debit)"
+  },
+  {
+   "pid": 4457,
+   "section": 0,
+   "chars": 781,
+   "when": "2026-12-03T16:54:16"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+
+=== sec 21  dur 29.92s  peak -0.9 dBFS
+The road from a lifeless rock to a starship is like a hallway of nine doors. Each door is one big step for life. When we look out, nobody is standing at the far end. That means one door, or a few, must stop almost every living world. We call that the Great Filter. It came from an economist, so you know it's going to be cheerful. Which door is it? If it's behind us, we got lucky. If it's ahead, it's waiting for us.
+  gap 0.13s @2.70  starship ‖ like
+  gap 0.45s @4.90  doors. ‖ Each
+  gap 0.12s @6.63  one ‖ step
+  gap 0.52s @7.89  life. ‖ When
+  gap 0.22s @9.25  out, ‖ nobody
+  gap 0.45s @11.45  end. ‖ That
+  gap 0.14s @13.27  door, ‖ or
+  gap 0.24s @14.13  few, ‖ must
+  gap 0.14s @15.37  almost ‖ living
+  gap 0.44s @16.69  world. ‖ We
+  gap 0.21s @17.87  that ‖ Great
+  gap 0.53s @19.18  Filter. ‖ came
+  gap 0.23s @21.29  economist, ‖ so
+  gap 0.62s @23.25  cheerful. ‖ Which
+  gap 0.47s @24.67  it? ‖ If
+  gap 0.19s @26.15  us, ‖ we
+  gap 0.49s @27.03  lucky. ‖ it's
+  gap 0.39s @28.38  ahead, ‖ it's
+
+=== sec 28  dur 4.16s  peak -0.9 dBFS
+So if you hit subscribe, that's very brave of you.
+  gap 0.13s @1.68  subscribe, ‖ that's
+
+=== sec 18  dur 30.08s  peak -1.0 dBFS
+This is the idea that aliens know we're here and leave us alone on purpose. In this one, the quiet is a choice. We'd be like animals in a wildlife reserve that never see their keepers. If it's true, someone is watching right now and choosing to stay quiet. The catch is the size of the place. Light takes about 100 ,000 years to cross our galaxy. A message across it and a replied back would take about 200 ,000 years. Thank you.
+  gap 0.14s @1.16  that ‖ aliens
+  gap 0.22s @2.80  here ‖ leave
+  gap 0.46s @4.84  purpose. ‖ In
+  gap 0.24s @6.01  one, ‖ the
+  gap 0.17s @6.91  quiet ‖ a
+  gap 0.45s @7.95  choice. ‖ We'd
+  gap 0.41s @12.22  keepers. ‖ If
+  gap 0.47s @13.42  true, ‖ someone
+  gap 0.12s @14.95  watching ‖ now
+  gap 0.50s @15.72  now ‖ choosing
+  gap 0.63s @17.80  quiet. ‖ The
+  gap 0.40s @20.44  place. ‖ Light
+  gap 0.16s @22.39  100 ‖ years
+  gap 0.37s @24.64  galaxy. ‖ A
+  gap 0.14s @27.84  about ‖ 200
+  gap 0.18s @28.66  200 ‖ years.
+   This            0.00 lvl  -17.0 dB  voiced 0.00
+   is              0.26 lvl  -24.5 dB  voiced 0.00
+   the             0.40 lvl  -17.2 dB  voiced 0.79
+   idea            0.54 lvl  -15.2 dB  voiced 0.97
+   that            0.90 lvl  -17.4 dB  voiced 0.89
+   aliens          1.18 lvl  -12.9 dB  voiced 0.79
+   know            1.66 lvl  -17.0 dB  voiced 0.98
+   we're           2.08 lvl  -16.6 dB  voiced 1.00
+   here            2.34 lvl  -23.1 dB  voiced 0.63
+   and             2.72 lvl  -23.0 dB  voiced 0.30
+   leave           3.12 lvl  -16.8 dB  voiced 1.00
+   us              3.36 lvl  -22.0 dB  voiced 0.78
+   alone           3.54 lvl  -17.6 dB  voiced 1.00
+   on              3.84 lvl  -21.7 dB  voiced 0.89
+   purpose.        4.12 lvl  -27.3 dB  voiced 0.40
+   In              5.32 lvl  -13.0 dB  voiced 1.00
+   this            5.44 lvl  -17.0 dB  voiced 0.10
+   one,            5.64 lvl  -17.9 dB  voiced 0.07
+   the             6.34 lvl  -99.0 dB  voiced nan
+   quiet           6.34 lvl  -20.6 dB  voiced 0.45
+   is              6.76 lvl  -25.7 dB  voiced 0.00
+   a               7.18 lvl  -25.7 dB  voiced 0.00
+   choice.         7.34 lvl  -24.0 dB  voiced 0.00
+   We'd            8.38 lvl  -14.6 dB  voiced 0.67
+   be              8.56 lvl  -10.1 dB  voiced 0.80
+   like            8.66 lvl  -15.8 dB  voiced 0.77
+   animals         8.88 lvl  -16.9 dB  voiced 0.82
+   in              9.38 lvl  -22.5 dB  voiced 1.00
+   a               9.54 lvl  -19.3 dB  voiced 1.00
+   wildlife        9.72 lvl  -17.4 dB  voiced 0.97
+   reserve        10.10 lvl  -22.7 dB  voiced 0.93
+   that           10.52 lvl  -23.1 dB  voiced 0.85
+   never          10.78 lvl  -24.5 dB  voiced 1.00
+   see            11.14 lvl  -23.2 dB  voiced 0.71
+   their          11.42 lvl  -21.8 dB  voiced 1.00
+   keepers.       11.60 lvl  -27.8 dB  voiced 0.32
+   If             12.62 lvl  -33.5 dB  voiced 0.00
+   it's           12.78 lvl  -28.5 dB  voiced 0.00
+   true,          12.98 lvl  -29.6 dB  voiced 0.00
+   someone        14.02 lvl  -31.3 dB  voiced 0.00
+   is             14.26 lvl  -32.6 dB  voiced 0.00
+   watching       14.48 lvl  -30.2 dB  voiced 0.00
+   right          14.90 lvl  -30.3 dB  voiced 0.00
+   now            15.30 lvl  -29.6 dB  voiced 0.00
+   and            15.72 lvl  -32.4 dB  voiced 0.00
+   choosing       16.36 lvl  -27.2 dB  voiced 0.00
+   to             16.80 lvl  -32.0 dB  voiced 0.00
+   stay           17.04 lvl  -29.5 dB  voiced 0.00
+   quiet.         17.24 lvl  -31.9 dB  voiced 0.00
+   The            18.30 lvl  -19.1 dB  voiced 0.00
+   catch          18.54 lvl  -17.3 dB  voiced 0.00
+   is             18.94 lvl  -20.6 dB  voiced 0.00
+   the            19.20 lvl  -21.2 dB  voiced 0.00
+   size           19.38 lvl  -21.5 dB  voiced 0.68
+   of             19.76 lvl  -23.8 dB  voiced 0.00
+   the            19.88 lvl  -22.2 dB  voiced 0.00
+   place.         19.96 lvl  -24.0 dB  voiced 0.00
+   Light          20.88 lvl  -12.0 dB  voiced 0.00
+   takes          21.06 lvl  -22.9 dB  voiced 0.50
+   about          21.36 lvl  -18.3 dB  voiced 0.96
+   100            21.64 lvl  -18.5 dB  voiced 0.68
+   ,000           22.32 lvl  -18.1 dB  voiced 0.48
+   years          22.90 lvl  -14.9 dB  voiced 1.00
+   to             23.34 lvl  -26.3 dB  voiced 0.77
+   cross          23.56 lvl  -20.3 dB  voiced 0.43
+   our            23.86 lvl  -19.7 dB  voiced 0.88
+   galaxy.        24.02 lvl  -20.5 dB  voiced 0.07
+   A              24.96 lvl  -12.2 dB  voiced 0.00
+   message        25.12 lvl  -18.5 dB  voiced 0.00
+   across         25.44 lvl  -20.3 dB  voiced 0.00
+   it             25.72 lvl  -21.3 dB  voiced 0.00
+   and            26.02 lvl  -16.0 dB  voiced 0.62
+   a              26.18 lvl  -15.6 dB  voiced 1.00
+   replied        26.26 lvl  -17.5 dB  voiced 0.45
+   back           26.64 lvl  -16.6 dB  voiced 0.57
+   would          27.04 lvl  -24.0 dB  voiced 0.50
+   take           27.36 lvl  -23.1 dB  voiced 0.45
+   about          27.58 lvl  -15.9 dB  voiced 0.69
+   200            27.84 lvl  -20.3 dB  voiced 0.66
+   ,000           28.54 lvl  -18.2 dB  voiced 0.70
+   years.         29.18 lvl  -14.8 dB  voiced 0.79
+   Thank          30.00 lvl  -99.0 dB  voiced nan
+   you.           30.00 lvl  -99.0 dB  voiced 0.00

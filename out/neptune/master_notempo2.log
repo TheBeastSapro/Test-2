@@ -1,0 +1,20 @@
+[humanize] decoding
+[humanize]   963.0s, peak -1.70 dBFS
+[humanize] QC (source): clean
+[humanize] declipped 0 over-full-scale region(s)
+[humanize] script: 33 lines, 2767 words
+[humanize] reusing cached alignment (2767 words)
+[humanize]   2767 words aligned | 172 wpm | mean confidence 0.91 | 4% weak
+[humanize] curated clause breaks: 5
+[humanize] 6 sentence(s) held back from the speed-up (351 chunks stretched)
+[humanize]     1:35.0  250 wpm  x1.000 -> 250   Start with the weather, since the whole point of cra
+[humanize]     2:01.4  258 wpm  x1.000 -> 258   You'd at least want that storm to stay put, so you'd
+[humanize]     2:41.2  323 wpm  x1.000 -> 323   I'd have written it off right there.
+[humanize]     4:14.0  256 wpm  x1.000 -> 256   I can't think of a worse thing to navigate with.
+[humanize]     7:15.4  253 wpm  x1.000 -> 253   The clouds keep time with it anyway.
+[humanize]     16:00.0  275 wpm  x1.000 -> 275   I think it's the reason the edge looks the way it do
+[humanize] inserted 2.5s at 30 boundaries {'comma': 29, 'sentence': 1}
+[humanize] studio master (classic, air 0.0)
+[humanize] loudnorm -14 LUFS / -1.5 dBTP
+[humanize] QC (delivered file): clean
+[humanize] done -> work/master_notempo.wav  (15:32.37)

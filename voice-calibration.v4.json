@@ -12,13 +12,19 @@
     "post_stitch is applied by hand between the stitch and humanize.py, in this order.",
     "Write float WAV and check peak < -0.5 dBFS after it, or it clips (Observation 27).",
     "",
-    "NO API KEY IN THIS FILE."
+    "NO API KEY IN THIS FILE.",
+    "",
+    "2026-12-03 chunking A/B ('Terrifying Versions of Earth', chapter 1): split 3 requests vs one",
+    "781-char request. Sapro: 'Both are good but B feels better in few places', try unsplit on the",
+    "next voiceover. When he says 'unsplit', run with --max-chunk 2000: headings already break",
+    "sections, so that gives one request per chapter body (longest chapter here was 1,512 chars;",
+    "v4 accepts 100,000 per request). chunkSize stays 450 until a full unsplit video is approved."
   ],
   "calibration": {
     "voice": "dUHbvtIZto0ZEBkhYiyk",
     "model": "eleven_v4",
     "stability": 0.48,
-    "similarity_boost": 0.80,
+    "similarity_boost": 0.8,
     "style": 0.0,
     "speed": 1.07,
     "use_speaker_boost": false,

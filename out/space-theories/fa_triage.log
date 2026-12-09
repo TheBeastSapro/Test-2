@@ -1,0 +1,37 @@
+Downloading: "https://dl.fbaipublicfiles.com/mms/torchaudio/ctc_alignment_mling_uroman/model.pt" to /root/.cache/torch/hub/checkpoints/model.pt
+  0%|          | 0.00/1.18G [00:00<?, ?B/s]  1%|          | 7.38M/1.18G [00:00<00:16, 77.2MB/s]  2%|▏         | 24.6M/1.18G [00:00<00:09, 136MB/s]   3%|▎         | 38.6M/1.18G [00:00<00:08, 141MB/s]  5%|▍         | 55.5M/1.18G [00:00<00:07, 154MB/s]  6%|▌         | 73.5M/1.18G [00:00<00:07, 164MB/s]  8%|▊         | 92.6M/1.18G [00:00<00:06, 176MB/s]  9%|▉         | 112M/1.18G [00:00<00:06, 185MB/s]  11%|█         | 135M/1.18G [00:00<00:05, 202MB/s] 13%|█▎        | 157M/1.18G [00:00<00:05, 208MB/s] 15%|█▍        | 178M/1.18G [00:01<00:05, 212MB/s] 17%|█▋        | 199M/1.18G [00:01<00:04, 215MB/s] 18%|█▊        | 220M/1.18G [00:01<00:05, 195MB/s] 20%|█▉        | 240M/1.18G [00:01<00:05, 199MB/s] 22%|██▏       | 260M/1.18G [00:01<00:04, 201MB/s] 23%|██▎       | 280M/1.18G [00:01<00:04, 206MB/s] 25%|██▍       | 300M/1.18G [00:01<00:04, 193MB/s] 27%|██▋       | 323M/1.18G [00:01<00:04, 205MB/s] 28%|██▊       | 343M/1.18G [00:01<00:04, 205MB/s] 31%|███       | 369M/1.18G [00:01<00:03, 225MB/s] 33%|███▎      | 396M/1.18G [00:02<00:03, 241MB/s] 35%|███▍      | 421M/1.18G [00:02<00:03, 248MB/s] 37%|███▋      | 445M/1.18G [00:02<00:03, 243MB/s] 39%|███▉      | 471M/1.18G [00:02<00:03, 251MB/s] 41%|████      | 495M/1.18G [00:02<00:03, 245MB/s] 43%|████▎     | 518M/1.18G [00:02<00:04, 167MB/s] 45%|████▍     | 537M/1.18G [00:02<00:04, 156MB/s] 46%|████▌     | 554M/1.18G [00:03<00:04, 149MB/s] 48%|████▊     | 576M/1.18G [00:03<00:04, 163MB/s] 50%|████▉     | 598M/1.18G [00:03<00:03, 177MB/s] 51%|█████     | 616M/1.18G [00:03<00:03, 158MB/s] 53%|█████▎    | 632M/1.18G [00:03<00:04, 143MB/s] 54%|█████▎    | 647M/1.18G [00:03<00:04, 138MB/s] 55%|█████▌    | 665M/1.18G [00:03<00:03, 150MB/s] 57%|█████▋    | 684M/1.18G [00:03<00:03, 162MB/s] 59%|█████▊    | 707M/1.18G [00:03<00:02, 181MB/s] 61%|██████    | 729M/1.18G [00:04<00:02, 194MB/s] 63%|██████▎   | 753M/1.18G [00:04<00:02, 211MB/s] 65%|██████▍   | 780M/1.18G [00:04<00:01, 231MB/s] 67%|██████▋   | 802M/1.18G [00:04<00:01, 230MB/s] 69%|██████▊   | 825M/1.18G [00:04<00:01, 231MB/s] 70%|███████   | 848M/1.18G [00:04<00:01, 229MB/s] 72%|███████▏  | 870M/1.18G [00:04<00:01, 211MB/s] 74%|███████▍  | 890M/1.18G [00:04<00:01, 199MB/s] 76%|███████▋  | 919M/1.18G [00:04<00:01, 225MB/s] 78%|███████▊  | 941M/1.18G [00:05<00:01, 227MB/s] 80%|███████▉  | 963M/1.18G [00:05<00:01, 220MB/s] 82%|████████▏ | 984M/1.18G [00:05<00:01, 220MB/s] 84%|████████▎ | 0.98G/1.18G [00:05<00:00, 217MB/s] 85%|████████▌ | 1.00G/1.18G [00:05<00:00, 212MB/s] 87%|████████▋ | 1.02G/1.18G [00:05<00:00, 218MB/s] 89%|████████▉ | 1.05G/1.18G [00:05<00:00, 223MB/s] 91%|█████████ | 1.07G/1.18G [00:05<00:00, 223MB/s] 93%|█████████▎| 1.09G/1.18G [00:05<00:00, 223MB/s] 94%|█████████▍| 1.11G/1.18G [00:05<00:00, 222MB/s] 96%|█████████▌| 1.13G/1.18G [00:06<00:00, 222MB/s] 98%|█████████▊| 1.15G/1.18G [00:06<00:00, 222MB/s]100%|█████████▉| 1.17G/1.18G [00:06<00:00, 223MB/s]100%|██████████| 1.18G/1.18G [00:06<00:00, 200MB/s]
+
+== sec 1 window 0.00-2.16  heard:  Nookie  Way  and  Andromeda.
+   milky way and andromeda                                 mean/char per word: milky:0.24 way:0.91 and:0.95 andromeda:0.77  | total 2.87
+   nookie way and andromeda                                mean/char per word: nookie:0.51 way:0.91 and:0.95 andromeda:0.77  | total 3.15
+
+== sec 6 window 1.17-4.10  heard:  a  hidden  pole  is  dragging  our  whole  neighborhood  across
+   a hidden pull is dragging                               mean/char per word: a:0.74 hidden:0.97 pull:0.54 is:1.00 dragging:0.99  | total 4.23
+   a hidden pole is dragging                               mean/char per word: a:0.74 hidden:0.97 pole:0.75 is:1.00 dragging:0.99  | total 4.44
+
+== sec 7 window 5.63-7.98  heard:  Part  of  the  pole  is  a  huge  pile  of  galaxies
+   part of the pull is a huge                              mean/char per word: part:1.00 of:1.00 the:0.91 pull:0.51 is:1.00 a:1.00 huge:0.88  | total 6.30
+   part of the pole is a huge                              mean/char per word: part:1.00 of:1.00 the:0.91 pole:0.79 is:1.00 a:1.00 huge:0.88  | total 6.58
+
+== sec 3 window 14.99-17.94  heard:  Andromeda  drift  sideways  across  our  sky.
+   andromeda drifts sideways across                        mean/char per word: andromeda:0.77 drifts:0.81 sideways:0.97 across:0.99  | total 3.54
+   andromeda drift sideways across                         mean/char per word: andromeda:0.77 drift:0.95 sideways:0.97 across:0.99  | total 3.69
+
+== sec 51 window 8.31-13.00  heard:  photo  and  99  paintings  of  it.  Pick  a  page  at  random,
+   one real photo and nine hundred ninety nine paintings   mean/char per word: one:0.04 real:0.99 photo:0.80 and:0.99 nine:0.50 hundred:0.14 ninety:0.22 nine:0.24 paintings:0.22  | total 4.14
+   one real photo and ninety nine paintings                mean/char per word: one:0.04 real:0.99 photo:0.80 and:0.99 ninety:0.50 nine:0.28 paintings:0.44  | total 4.04
+      photo        8.56-  8.98 (0.42s) p=1.00
+      and          8.98-  9.36 (0.38s) p=0.99
+      99           9.36-  9.92 (0.56s) p=0.88
+      paintings    9.92- 11.04 (1.12s) p=0.00
+      of          11.04- 11.38 (0.34s) p=1.00
+      it.         11.38- 11.52 (0.14s) p=1.00
+      Pick        11.82- 12.00 (0.18s) p=1.00
+      a           12.00- 12.14 (0.14s) p=1.00
+      page        12.14- 12.36 (0.22s) p=1.00
+      at          12.36- 12.50 (0.14s) p=1.00
+      random,     12.50- 12.90 (0.40s) p=1.00
+
+== sec 35 window 17.37-20.30  heard:  and  the  atoms  were  made  of,  couldn't  exist.  Its  edge
+   the atoms we're made of                                 mean/char per word: the:0.99 atoms:0.99 we're:0.98 made:0.96 of:0.98  | total 4.89
+   the atoms were made of                                  mean/char per word: the:0.99 atoms:0.99 were:0.98 made:0.96 of:0.98  | total 4.89

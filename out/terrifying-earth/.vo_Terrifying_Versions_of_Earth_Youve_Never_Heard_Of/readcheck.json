@@ -1,0 +1,731 @@
+{
+ "results": [
+  {
+   "index": 0,
+   "duration": 26.67,
+   "wpm": 173,
+   "peak_dbfs": -0.920695,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Fifteen thousand years ago, somebody in the Pacific Northwest looked up the valley and saw a lake coming at them.\n\nA whole lake, piled up in what's now Montana, with a dam made of ice holding it back, and the dam just quit. Now the lake is pouring out, brown and way too big, and it's coming down the valley at you.\n\nIt's almost certain real people stood there and watched, going, what the hell is that.",
+   "heard": "Fifteen thousand years ago, somebody in the Pacific Northwest looked up the valley and saw a lake coming at them. A whole lake piled up in what's now Montana, with a dam made of ice holding it back. And the dam just quit. Now the lake is pouring out, brown and way too big, and it's coming down the valley at you. It's almost certain real people stood there and watched, going, what the hell is that?"
+  },
+  {
+   "index": 1,
+   "duration": 22.6,
+   "wpm": 170,
+   "peak_dbfs": -0.785033,
+   "wer": 0.0159,
+   "problems": [
+    "misread: after “…with nobody around to” expected “see” heard “sea”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "see",
+     "sea",
+     "with nobody around to"
+    ]
+   ],
+   "text": "Here's what gets me. That was one of the nicer ones. There's one with a sea that smells like rotten eggs, one where the Mediterranean drains away, and the Boring Billion. This planet has been so much worse, with nobody around to see. So let's rewind. Four and a half billion years, to the first Earth, which might not have even been a ball.",
+   "heard": "Here's what gets me. That was one of the nicer ones. There's one with a sea that smells like rotten eggs, one where the Mediterranean drains away, and the boring billion. This planet has been so much worse, with nobody around to sea. So, let's rewind. Four and a half billion years to the first Earth, which might not have even been a ball."
+  },
+  {
+   "index": 2,
+   "duration": 2.27,
+   "wpm": 158,
+   "peak_dbfs": -0.722953,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The Earth that wasn't a ball.",
+   "heard": "The earth that wasn't a ball."
+  },
+  {
+   "index": 3,
+   "duration": 8.59,
+   "wpm": 154,
+   "peak_dbfs": -0.822043,
+   "wer": 0.0455,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Something enormous slams into the baby Earth. People nickname it Theia, which I love, because nobody was there to ask its name.",
+   "heard": "Something enormous slams into the baby earth. People nickname it Thea, which I love, because nobody was there to ask its name."
+  },
+  {
+   "index": 4,
+   "duration": 22.44,
+   "wpm": 171,
+   "peak_dbfs": -0.697177,
+   "wer": 0.0159,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Maybe the hit is so violent that the Earth stops being a ball. It turns into a spinning, squashed, glowing blob of melted and vaporized rock, with part of it orbiting the rest. That shape even has a name, a synestia, which sounds like an allergy pill. Our actual Moon gets built inside that thing, in rock vapor at around six thousand degrees Fahrenheit.",
+   "heard": "Maybe the hit is so violent that the Earth stops being a ball. It turns into a spinning, squashed, glowing blob of melted and vaporized rock, with part of it orbiting the rest. That shape even has a name, a senestia, which sounds like an allergy pill. Our actual moon gets built inside that thing, in rock vapor at around 6,000 degrees Fahrenheit."
+  },
+  {
+   "index": 5,
+   "duration": 18.99,
+   "wpm": 183,
+   "peak_dbfs": -0.610254,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Drop yourself in there and try to find the ground. You can't. You're in a cloud of rock, and under your feet is more cloud. A few hundred years later the whole blob shrinks and rains back down into a planet made of lava, which, weirdly, is an upgrade.\n\nEarth, buddy. You were born in a car crash.",
+   "heard": "Drop yourself in there and try to find the ground. You can't. You're in a cloud of rock, and under your feet is more cloud. A few hundred years later, the whole blob shrinks and rains back down into a planet made of lava, which, weirdly, is an upgrade. Earth, buddy, you were born in a car crash."
+  },
+  {
+   "index": 6,
+   "duration": 0.99,
+   "wpm": 121,
+   "peak_dbfs": -1.122638,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The famine.",
+   "heard": "The Famine"
+  },
+  {
+   "index": 7,
+   "duration": 25.81,
+   "wpm": 177,
+   "peak_dbfs": -0.435499,
+   "wer": 0.0,
+   "problems": [
+    "0.71s of dead air at 10.5s inside the section"
+   ],
+   "regen": true,
+   "hard": [],
+   "text": "Oxygen. Big fan. I use it pretty much every few seconds.\n\nSo the day oxygen starts piling up in the air, about two point four billion years back, should be a party. Earth number two. You land, take a big breath, and get basically nothing. Somewhere between a thousandth and a tenth of what you're breathing right now. Nobody can pin it down, and even the top of that range won't get you one decent breath.",
+   "heard": "Oxygen. Big fan. I use it pretty much every few seconds. So the day oxygen starts piling up in the air, about 2.4 billion years back, should be a party. Earth number two, you land, take a big breath, and get basically nothing. Somewhere between a thousandth and a tenth of what you're breathing right now. Nobody can pin it down, and even the top of that range won't get you one decent breath."
+  },
+  {
+   "index": 8,
+   "duration": 19.33,
+   "wpm": 152,
+   "peak_dbfs": -0.809541,
+   "wer": 0.02,
+   "problems": [
+    "misread: after “…bit may have wrecked” expected “the” heard “a”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "the",
+     "a",
+     "bit may have wrecked"
+    ]
+   ],
+   "text": "It gets ruder. That little bit may have wrecked the place anyway, like this. A different gas was keeping the planet warm, a big gassy blanket, and the oxygen tore the blanket off. Ice moves in, three separate ice ages of it. Gasping, freezing, and it's the oxygen's fault.",
+   "heard": "It gets ruder. That little bit may have wrecked a place anyway. Like this. A different gas was keeping the planet warm. A big gassy blanket. And the oxygen tore the blanket off. Ice moves in. Three separate ice ages of it. Gasping, freezing. And it's the oxygen's fault."
+  },
+  {
+   "index": 9,
+   "duration": 16.85,
+   "wpm": 174,
+   "peak_dbfs": -0.772025,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Long after the ice lets go, the food crashes. Most of what's alive back then runs on food made from sunlight, and more than four out of every five of those meals are gone. That's going off one patch of rocks in Canada. But come on. Canada doesn't lie.",
+   "heard": "Long after the ice lets go, the food crashes. Most of what's alive back then runs on food made from sunlight, and more than four out of every five of those meals are gone. That's going off one patch of rocks in Canada. But come on, Canada doesn't lie."
+  },
+  {
+   "index": 10,
+   "duration": 14.21,
+   "wpm": 177,
+   "peak_dbfs": -0.990602,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "So the food stays thin, for so long it gets called the Boring Billion, and whoever named it was being way too nice. The whole planet is sitting in a waiting room, for a billion years, and nobody ever calls your name.",
+   "heard": "So the food stays thin. For so long, it gets called the boring billion, and whoever named it was being way too nice. The whole planet is sitting in a waiting room for a billion years, and nobody ever calls your name."
+  },
+  {
+   "index": 11,
+   "duration": 1.15,
+   "wpm": 104,
+   "peak_dbfs": -1.080336,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The snowball.",
+   "heard": "The Snowball"
+  },
+  {
+   "index": 12,
+   "duration": 28.92,
+   "wpm": 154,
+   "peak_dbfs": -0.745232,
+   "wer": 0.0278,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Picture the equator. The hottest strip on Earth. Now freeze it.\n\nWelcome to Earth three, seven hundred million years back. Snowball Earth.\n\nHow long does it stay frozen? Go on, guess. I'll give you a hint, it's longer than a winter. The first big freeze lasts fifty-seven million years, with ice all the way down to the equator. The equator!\n\nThe clue is rocks that glaciers dropped near where the equator was back then.",
+   "heard": "Picture the equator, the hottest strip on Earth. Now, freeze it! Welcome to Earth 3, 700 million years back. Snowball Earth. How long does it stay frozen? Go on, guess. I'll give you a hint. It's longer than a winter. The first big freeze lasts 57 million years, with ice all the way down to the equator. The equator! The clue is rocks that glaciers dropped near where the equator was back then."
+  },
+  {
+   "index": 13,
+   "duration": 17.95,
+   "wpm": 187,
+   "peak_dbfs": -0.903497,
+   "wer": 0.0492,
+   "problems": [
+    "misread: after “…there is seaweed growing” expected “in” heard “and”",
+    "misread: after “…fine call it a” expected “slushie” heard “slushy”",
+    "misread: after “…to death in a” expected “slushie” heard “slushy”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "in",
+     "and",
+     "there is seaweed growing"
+    ],
+    [
+     "misread",
+     "slushie",
+     "slushy",
+     "fine call it a"
+    ],
+    [
+     "misread",
+     "slushie",
+     "slushy",
+     "to death in a"
+    ]
+   ],
+   "text": "There's a second freeze, and near the end of it there's seaweed growing in open water in places. We've got the fossils. That's why people are still fighting about whether the ocean ever iced over all the way. Fine, call it a slushie. You're still freezing to death in a slushie the size of a planet.",
+   "heard": "There's a second freeze, and near the end of it, there's seaweed growing and open water in places. We've got the fossils. That's why people are still fighting about whether the ocean ever iced over all the way. Fine, call it a slushy. You're still freezing to death in a slushy the size of a planet."
+  },
+  {
+   "index": 14,
+   "duration": 19.57,
+   "wpm": 166,
+   "peak_dbfs": -0.577531,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The way out is volcanoes. They keep burping out carbon dioxide, the rocks that would normally soak it up are all under ice, and it piles up until the ice gives. Then it overshoots, and the snowball flips into a greenhouse.\n\nSo you survive the freezer, and Earth goes, cool, how about an oven.",
+   "heard": "The way out is volcanoes. They keep burping out carbon dioxide. The rocks that would normally soak it up are all under ice, and it piles up until the ice gives. Then it overshoots, and the snowball flips into a greenhouse. So you survive the freezer, and Earth goes, Cool, how about an oven?"
+  },
+  {
+   "index": 15,
+   "duration": 1.88,
+   "wpm": 96,
+   "peak_dbfs": -2.14117,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The suffocating sea.",
+   "heard": "The suffocating sea."
+  },
+  {
+   "index": 16,
+   "duration": 14.6,
+   "wpm": 181,
+   "peak_dbfs": -0.50492,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Four hundred million years ago, give or take, you're standing next to a column sticking straight up out of the ground. The biggest ones run up to twenty-six feet. That's a two-story house. I don't know what it is, and I don't like it.",
+   "heard": "400 million years ago, give or take, you're standing next to a column sticking straight up out of the ground. The biggest ones run up to 26 feet. That's a two-story house. I don't know what it is, and I don't like it."
+  },
+  {
+   "index": 17,
+   "duration": 26.2,
+   "wpm": 149,
+   "peak_dbfs": -0.745197,
+   "wer": 0.0143,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Neither does anybody else. It's called Prototaxites. For years people figured it was a giant fungus, a two-story mushroom. Then the small Scottish kind got checked against real fungus from the same rocks, and it doesn't match. It's probably a whole kind of life that's just gone.\n\nLater, the first real forests come in. Tall trees, deep roots, very wholesome. Keep an eye on them.",
+   "heard": "Neither does anybody else. It's called Prototechitis. For years, people figured it was a giant fungus, a two-story mushroom. Then, the small Scottish kind got checked against real fungus from the same rocks, and it doesn't match. It's probably a whole kind of life that's just gone. Later, the first real forests come in. Tall trees, deep roots, very wholesome. Keep an eye on them."
+  },
+  {
+   "index": 18,
+   "duration": 28.92,
+   "wpm": 141,
+   "peak_dbfs": -0.754507,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Okay, murder mystery. Three hundred seventy-something million years ago, the ocean suffocates. Twice. Whole stretches of the sea lose their oxygen, and anything that can't swim out of that dead layer dies right there. It's one of the five worst die-offs this planet has ever had. Earth four.\n\nSuspects. Volcanoes, sure, it's always volcanoes. But one of the main suspects is the wholesome new guys. Yeah. The trees.",
+   "heard": "Okay, murder mystery. 370-something million years ago, the ocean suffocates. Twice. Whole stretches of the sea lose their oxygen, and anything that can't swim out of that dead layer dies right there. It's one of the five worst die-offs this planet has ever had. Earth 4. Suspects. Volcanoes. Sure, it's always volcanoes. But one of the main suspects is the wholesome new guys. Yeah, the trees."
+  },
+  {
+   "index": 19,
+   "duration": 24.45,
+   "wpm": 167,
+   "peak_dbfs": -0.825941,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The case against them. Deep roots break up rock, and that may have washed a ton of phosphorus into the sea. Phosphorus is fertilizer. Algae go nuts, scum covers the top, it dies, it rots, and the rotting eats the oxygen underneath. You're a fish, you swim down, and you're gulping water with nothing in it. You suffocate soaking wet, which I did not know was an option.",
+   "heard": "The case against them. Deep roots break up rock, and that may have washed a ton of phosphorus into the sea. Phosphorus is fertilizer. Algae go nuts, scum covers the top, it dies, it rots, and the rotting eats the oxygen underneath. You're a fish. You swim down, and you're gulping water with nothing in it. You suffocate soaking wet, which I did not know was an option."
+  },
+  {
+   "index": 20,
+   "duration": 7.31,
+   "wpm": 172,
+   "peak_dbfs": -0.874996,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Nobody's convicted the trees. Volcanoes are still in the lineup. Hug one if you want. Just know it's got a record.",
+   "heard": "Nobody's convicted the trees. Volcanoes are still in the lineup. Hug one if you want. Just know it's got a record."
+  },
+  {
+   "index": 21,
+   "duration": 1.15,
+   "wpm": 104,
+   "peak_dbfs": -1.096357,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The giants.",
+   "heard": "The Giants."
+  },
+  {
+   "index": 22,
+   "duration": 16.93,
+   "wpm": 177,
+   "peak_dbfs": -0.91146,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "January twenty eighteen, the north of England. A block of sandstone has fallen off a cliff and cracked open, and inside it is a piece of a millipede. Two and a half feet of millipede, and that's just a piece. It took four people to carry it up the cliff.",
+   "heard": "January 2018, the north of England, a block of sandstone has fallen off a cliff and cracked open, and inside it is a piece of a millipede, two and a half feet of millipede, and that's just a piece. It took four people to carry it up the cliff."
+  },
+  {
+   "index": 23,
+   "duration": 29.39,
+   "wpm": 161,
+   "peak_dbfs": -0.540902,
+   "wer": 0.027,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "That's Arthropleura, and this is Earth five, about three hundred twenty-five million years back. The whole animal was up to eight and a half feet long and a hundred and ten pounds. A millipede longer than you are tall. Hell no.\n\nWhat did it eat? My guess is people. Wait, no, there aren't any people yet, I checked. No clue, honestly. Probably dead plants and rotting junk, maybe the odd snack. It isn't hunting you. Doesn't mean you stay.",
+   "heard": "That's arthroplura, and this is Earth 5, about 325 million years back. The whole animal was up to 8.5 feet long and 110 pounds. A millipede longer than you are tall. Hell no. What did it eat? My guess is people. Wait, no, there aren't any people yet. I checked. No clue, honestly. Probably dead plants and rotting junk. Maybe the odd snack. It isn't hunting you. Doesn't mean you stay."
+  },
+  {
+   "index": 24,
+   "duration": 21.08,
+   "wpm": 168,
+   "peak_dbfs": -0.368249,
+   "wer": 0.0167,
+   "problems": [
+    "misread: after “…head and i am” expected “lying” heard “lined”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "lying",
+     "lined",
+     "head and i am"
+    ]
+   ],
+   "text": "Hang around another twenty-five million years or so, and look up. There's a griffinfly, a giant cousin of the dragonfly, wings over two feet across, spiny legs built for grabbing prey. It was a hunter. I don't care what it hunted. That thing is over my head, and I am lying face down in the mud until it leaves.",
+   "heard": "Hang around another 25 million years or so, and look up. There's a griffinfly, a giant cousin of the dragonfly, wings over two feet across, spiny legs built for grabbing prey. It was a hunter. I don't care what it hunted. That thing is over my head and I am lined face down in the mud until it leaves."
+  },
+  {
+   "index": 25,
+   "duration": 1.72,
+   "wpm": 139,
+   "peak_dbfs": -0.98157,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The rotten egg sea.",
+   "heard": "The Rotten Egg Sea."
+  },
+  {
+   "index": 26,
+   "duration": 29.15,
+   "wpm": 173,
+   "peak_dbfs": -0.882369,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Hiding in the mud works on a bug, but it won't save you from what the planet does next. Two hundred fifty-two million years back, you hit the Great Dying, and this time my money's on the volcanoes, because it's always volcanoes. Eighty percent of the species in the sea, gone, and that's the low count. Picture a reef with ten kinds of animals on it, and afterward you're down to two. What crawls out of that is Earth number six, and it stinks.",
+   "heard": "Hiding in the mud works on a bug, but it won't save you from what the planet does next. 252 million years back, you hit the Great Dying. And this time, my money's on the volcanoes, because it's always volcanoes. 80% of the species in the sea, gone. And that's the low count. Picture a reef with 10 kinds of animals on it, and afterward, you're down to 2. What crawls out of that is Earth number 6, and it stinks."
+  },
+  {
+   "index": 27,
+   "duration": 20.27,
+   "wpm": 178,
+   "peak_dbfs": -0.821983,
+   "wer": 0.0469,
+   "problems": [
+    "misread: after “…of your uncle after” expected “chili” heard “chilly”",
+    "misread: after “…enough for sunlight want” expected “a” heard “to”",
+    "misread: after “…be doing the backstroke” expected “in” heard “and”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "chili",
+     "chilly",
+     "of your uncle after"
+    ],
+    [
+     "misread",
+     "a",
+     "to",
+     "enough for sunlight want"
+    ],
+    [
+     "misread",
+     "in",
+     "and",
+     "be doing the backstroke"
+    ]
+   ],
+   "text": "In some seas, the water fills up with hydrogen sulfide. That's the rotten egg gas, the smell of your uncle after chili night. It climbs until it's up in the water shallow enough for sunlight. Want a swim? Go ahead. Actually, don't. Anything with gills in there is breathing poison, and you'd be doing the backstroke in rotten egg soup.",
+   "heard": "In some seas, the water fills up with hydrogen sulfide. That's the rotten egg gas, the smell of your uncle after chilly night. It climbs until it's up in the water shallow enough for sunlight. Want to swim? Go ahead. Actually, don't. Anything with gills in there is breathing poison, and you'd be doing the backstroke and rotten egg soup."
+  },
+  {
+   "index": 28,
+   "duration": 12.67,
+   "wpm": 175,
+   "peak_dbfs": -0.755668,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Somehow, a million years after the Dying, at one spot in southern China, there are lots of kinds of fish again, eating each other like normal. Good for them. Then the sea turns into a hot tub.",
+   "heard": "Somehow, a million years after the dying, at one spot in southern China, there are lots of kinds of fish again, eating each other like normal. Good for them. Then the sea turns into a hot tub."
+  },
+  {
+   "index": 29,
+   "duration": 17.71,
+   "wpm": 200,
+   "peak_dbfs": -0.617983,
+   "wer": 0.0328,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "At the worst of it, the sea in the tropics hits around a hundred and four degrees Fahrenheit. That's hotter than you are inside, so the water you'd jump in to cool off is cooking you instead. A hot tub, with you in it, and there's no off switch. That's your prize for surviving the end of the world.",
+   "heard": "At the worst of it, the sea in the tropics hits around 104 degrees Fahrenheit. That's hotter than you are inside, so the water you jump in to cool off is cooking you instead. A hot tub with you in it, and there's no off switch. That's your prize for surviving the end of the world."
+  },
+  {
+   "index": 30,
+   "duration": 1.07,
+   "wpm": 168,
+   "peak_dbfs": -0.607052,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The wet one.",
+   "heard": "The Wet One"
+  },
+  {
+   "index": 31,
+   "duration": 25.23,
+   "wpm": 145,
+   "peak_dbfs": -0.868365,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "You're standing on Pangaea, a dry supercontinent, two hundred thirty-some million years ago, and you would kill for a cloud.\n\nOver parts of it, the sky opens. Lakes. Swamps. For, like, a week? Nope. Over a million years, on and off. That's Earth seven. If you were built for desert, congratulations, you live in a swamp now, and you never moved.",
+   "heard": "You're standing on Pangaea, a dry supercontinent 230 some million years ago, and you would kill for a cloud. Over parts of it, the sky opens, lakes, swamps, for like a week? Nope, over a million years, on and off. That's Earth 7. If you were built for desert, congratulations. You live in a swamp now, and you never moved."
+  },
+  {
+   "index": 32,
+   "duration": 26.51,
+   "wpm": 183,
+   "peak_dbfs": -0.693468,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Out at sea, the shallow shelves where the sea builds limestone just shut down, and about a third of the groups of animals in the sea are gone.\n\nUp in the Dolomites, in Italy, count the footprints in the rocks. At first, not one is a dinosaur's. Three or four million years later, more than nine out of ten are. The dinosaurs walk right into what's left. We're skipping them, by the way. There's a snake I have to show you.",
+   "heard": "Out at sea, the shallow shelves where the sea builds limestone just shut down, and about a third of the groups of animals in the sea are gone. Up in the Dolomites in Italy, count the footprints in the rocks. At first, not one is a dinosaurs. Three or four million years later, more than nine out of ten are. The dinosaurs walk right into what's left. We're skipping them, by the way. There's a snake I have to show you."
+  },
+  {
+   "index": 33,
+   "duration": 1.96,
+   "wpm": 153,
+   "peak_dbfs": -1.497823,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The snake and the spike.",
+   "heard": "The snake and the spike."
+  },
+  {
+   "index": 34,
+   "duration": 21.32,
+   "wpm": 163,
+   "peak_dbfs": -0.815997,
+   "wer": 0.0167,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "It's over forty feet long. That's about seven of you lying head to toe, if you're six feet tall, and more if you're me. Twenty-five hundred pounds, thick enough to come up to your hips. Titanoboa. The eighth Earth is a rainforest in what's now Colombia, fifty-eight to sixty million years ago, and that thing lives in it.",
+   "heard": "It's over 40 feet long. That's about seven of you lying head to toe, if you're six feet tall, and more if you're me. 2,500 pounds, thick enough to come up to your hips. Titanoboa. The eighth Earth is a rainforest in what's now Columbia, 58 to 60 million years ago. And that thing lives in it."
+  },
+  {
+   "index": 35,
+   "duration": 17.55,
+   "wpm": 167,
+   "peak_dbfs": -0.717539,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The first piece anybody recognized was a single bone from its spine, shipped up to a museum in Florida, in a package the dig crew had labeled croc. Croc. Who's doing the labels down there? What it does to you, I'm not saying. It's a boa. Use your imagination.",
+   "heard": "The first piece anybody recognized was a single bone from its spine, shipped up to a museum in Florida. In a package, the dig crew had labeled Croc. Croc. Who's doing the labels down there? What it does to you, I'm not saying. It's a boa. Use your imagination."
+  },
+  {
+   "index": 36,
+   "duration": 23.72,
+   "wpm": 180,
+   "peak_dbfs": -0.529681,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "A few million years after that snake, the planet does something worse. It burps out a huge load of carbon, and the whole world heats up by nine degrees Fahrenheit or more. Which, fine, you've had worse summers. That's what I thought, until I found out the last Ice Age, which we'll get to, was only something like ten degrees colder than normal. So that's an Ice Age, the hot way.",
+   "heard": "A few million years after that snake, the planet does something worse. It burps out a huge load of carbon, and the whole world heats up by 9 degrees Fahrenheit or more. Which, fine, you've had worse summers. That's what I thought. Until I found out the last ice age, which we'll get to, was only something like 10 degrees colder than normal. So that's an ice age, the hot way."
+  },
+  {
+   "index": 37,
+   "duration": 25.63,
+   "wpm": 173,
+   "peak_dbfs": -0.820403,
+   "wer": 0.0133,
+   "problems": [
+    "misread: after “…probably from the heat” expected “weather” heard “weathers”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "weather",
+     "weathers",
+     "probably from the heat"
+    ]
+   ],
+   "text": "One kind of early horse shrinks by about a third, probably from the heat. Weather so bad it shrinks horses.\n\nDown deep, there's a depth where shells just dissolve. In parts of the ocean, that line jumps up more than a mile in under ten thousand years. If you're anything with a shell, the sea is digesting you.\n\nThat one scares the crap out of me. Okay. I need somewhere nice for a minute.",
+   "heard": "One kind of early horse shrinks by about a third, probably from the heat. Weather's so bad it shrinks horses. Down deep, there's a depth where shells just dissolve. In parts of the ocean, that line jumps up more than a mile in under 10,000 years. If you're anything with a shell, the sea is digesting you. That one scares the crap out of me. Okay, I need somewhere nice for a minute."
+  },
+  {
+   "index": 38,
+   "duration": 1.15,
+   "wpm": 157,
+   "peak_dbfs": -0.947432,
+   "wer": 0.6667,
+   "problems": [
+    "misread: after “…the” expected “fern” heard “thernsey”",
+    "chapter name “The fern sea.” transcribed as “The Thernsey.” — too short to judge by measurement; listen once, and seed the lexicon if it is really wrong"
+   ],
+   "regen": false,
+   "hard": [
+    [
+     "misread",
+     "fern",
+     "thernsey",
+     "the"
+    ]
+   ],
+   "text": "The fern sea.",
+   "heard": "The Thernsey."
+  },
+  {
+   "index": 39,
+   "duration": 27.4,
+   "wpm": 155,
+   "peak_dbfs": -0.639652,
+   "wer": 0.0145,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Somewhere nice. We're getting close to those people from the start, so things should be calming down. Try the Arctic. Ice. Polar bears.\n\nFifty million years before you, the Arctic Ocean is almost walled in by land, and on top of it grows a tiny floating fern called Azolla. It keeps coming back for eight hundred thousand years. A green pond at the top of the world. Lovely. Earth nine, everybody.",
+   "heard": "Somewhere nice, we're getting close to those people from the start, so things should be calming down. Try the Arctic, ice, polar bears, 50 million years before you. The Arctic Ocean is almost walled in by land, and on top of it grows a tiny floating fern called Azola. It keeps coming back for 800,000 years, a green pond at the top of the world. Lovely. Earth 9, everybody!"
+  },
+  {
+   "index": 40,
+   "duration": 28.92,
+   "wpm": 174,
+   "peak_dbfs": -0.819049,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "That fern dies and sinks and gets buried, over and over, and it could have helped pull enough carbon out of the air to tip the planet toward ice. A pond weed.\n\nOn the shore, up in the far north of Canada, a few million years earlier, there were alligators. Plus months of darkness every winter, because the Sun still leaves. It's pitch black, and somewhere out there is an alligator. You can't see it. I don't want to know what it can see.",
+   "heard": "That fern dies and sinks and gets buried over and over, and it could have helped pull enough carbon out of the air to tip the planet toward ice. A pond weed. On the shore, up in the far north of Canada, a few million years earlier, there were alligators, plus months of darkness every winter, because the sun still leaves. It's pitch black, and somewhere out there is an alligator. You can't see it. I don't want to know what it can see."
+  },
+  {
+   "index": 41,
+   "duration": 1.41,
+   "wpm": 128,
+   "peak_dbfs": -0.796033,
+   "wer": 0.6667,
+   "problems": [
+    "misread: after “…the” expected “empty” heard “mtc”",
+    "chapter name “The empty sea.” transcribed as “The MTC” — too short to judge by measurement; listen once, and seed the lexicon if it is really wrong"
+   ],
+   "regen": false,
+   "hard": [
+    [
+     "misread",
+     "empty",
+     "mtc",
+     "the"
+    ]
+   ],
+   "text": "The empty sea.",
+   "heard": "The MTC"
+  },
+  {
+   "index": 42,
+   "duration": 14.84,
+   "wpm": 137,
+   "peak_dbfs": -0.866037,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Go to the Mediterranean. Blue water, boats, a grandma in a swimsuit. Now take the water away. Most of it. Walk out, and keep walking down. Way down. That's Earth ten, and it happened.",
+   "heard": "Go to the Mediterranean. Blue water, boats, a grandma in a swimsuit. Now take the water away. Most of it. Walk out and keep walking down. Way down. That's Earth 10, and it happened."
+  },
+  {
+   "index": 43,
+   "duration": 21.55,
+   "wpm": 184,
+   "peak_dbfs": -0.700992,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "About six million years ago, the gap to the Atlantic starts closing up, and the sea starts going salty. Then it gets cut off, and it loses most of its water, fast, until in the east the surface is more than a mile down. Take the creatures that lived only in the Mediterranean and make them a class of thirty. Three show up Monday, at most.",
+   "heard": "About six million years ago, the gap to the Atlantic starts closing up, and the sea starts going salty. Then it gets cut off, and it loses most of its water, fast, until in the east, the surface is more than a mile down. Take the creatures that lived only in the Mediterranean and make them a class of 30. Three show up Monday, at most."
+  },
+  {
+   "index": 44,
+   "duration": 27.17,
+   "wpm": 166,
+   "peak_dbfs": -0.719622,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Eventually, the Atlantic comes back. It's probably a trickle at first. At the peak, it's pouring in like almost five hundred Amazon Rivers at once, and the water may have climbed more than thirty-three feet a day.\n\nThat's a three-story building. Every day.\n\nGood news, you can walk faster than that. Bad news, out in the deep east you're more than a mile down, and the whole way up, the Atlantic is right behind you.",
+   "heard": "Eventually, the Atlantic comes back. It's probably a trickle at first. At the peak, it's pouring in like almost 500 Amazon rivers at once, and the water may have climbed more than 33 feet a day. That's a three-story building, every day. Good news, you can walk faster than that. Bad news. Out in the deep east, you're more than a mile down, and the whole way up, the Atlantic is right behind you."
+  },
+  {
+   "index": 45,
+   "duration": 1.65,
+   "wpm": 219,
+   "peak_dbfs": -0.907541,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "The one with people in it.",
+   "heard": "The one with people in it."
+  },
+  {
+   "index": 46,
+   "duration": 28.19,
+   "wpm": 175,
+   "peak_dbfs": -0.837995,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "Back to the valley from the start. This is the Ice Age, Earth eleven, and way up the valley there's a wall of ice with a whole lake piled up behind it.\n\nYou know what the dam does. It quits, and the lake comes down at those people.\n\nHere's the part I skipped. It comes back.\n\nThe ice creeps back. The lake fills up behind it. The dam breaks again. Then again. Then again. Dozens of times, likely more than a hundred.",
+   "heard": "Back to the valley from the start. This is the ice age, Earth 11. And way up the valley, there's a wall of ice with a whole lake piled up behind it. You know what the dam does. It quits, and the lake comes down at those people. Here's the part I skipped. It comes back. The ice creeps back. The lake fills up behind it. The dam breaks again. Then again. Then again. Dozens of times, likely more than a hundred."
+  },
+  {
+   "index": 47,
+   "duration": 21.97,
+   "wpm": 183,
+   "peak_dbfs": -0.832568,
+   "wer": 0.0145,
+   "problems": [
+    "misread: after “…with no flood the” expected “waits” heard “weights”"
+   ],
+   "regen": true,
+   "hard": [
+    [
+     "misread",
+     "waits",
+     "weights",
+     "with no flood the"
+    ]
+   ],
+   "text": "Early on, there are decades between floods. That's a whole generation with no flood. The waits keep shrinking, mostly, until by the end it's every year or two, and those last ones came down on a valley with people in it.\n\nSo you live in that valley. The end of the world comes down it, and before your kid learns to walk, it comes down it again.",
+   "heard": "Early on, there are decades between floods. That's a whole generation with no flood. The weights keep shrinking, mostly, until by the end, it's every year or two. And those last ones came down on a valley with people in it. So, you live in that valley. The end of the world comes down it, and before your kid learns to walk, it comes down it again."
+  },
+  {
+   "index": 48,
+   "duration": 26.36,
+   "wpm": 180,
+   "peak_dbfs": -0.732718,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "All that water left ripples in the ground, like the ripples on a beach, except up to fifty feet high. One geologist looked at the land it scraped up downstream and said, a giant flood did this, and the top geologists in the country spent decades telling him he was wrong. He wasn't.\n\nThose ripples are still sitting in Montana. For every other Earth on this list, you'd need a time machine. For this one, you need a car.",
+   "heard": "All that water left ripples in the ground, like the ripples on a beach, except up to 50 feet high. One geologist looked at the land it scraped up downstream and said, A giant flood did this, and the top geologists in the country spent decades telling him he was wrong. He wasn't. Those ripples are still sitting in Montana. For every other earth on this list, you'd need a time machine. For this one, you need a car."
+  },
+  {
+   "index": 49,
+   "duration": 4.68,
+   "wpm": 192,
+   "peak_dbfs": -1.129631,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "It's the only one that ever had an audience. Just don't park in the valley.",
+   "heard": "It's the only one that ever had an audience. Just don't park in the valley."
+  },
+  {
+   "index": 50,
+   "duration": 5.07,
+   "wpm": 201,
+   "peak_dbfs": -0.984067,
+   "wer": 0.0,
+   "problems": [],
+   "regen": false,
+   "hard": [],
+   "text": "There's another one of ours right here. Click it, and if you made it this far, subscribe.",
+   "heard": "There's another one of ours right here. Click it, and if you made it this far, subscribe."
+  }
+ ],
+ "asr_model": "distil-large-v3",
+ "round": 0
+}

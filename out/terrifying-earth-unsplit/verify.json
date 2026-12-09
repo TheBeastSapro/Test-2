@@ -1,0 +1,55 @@
+{
+ "duration": 776.184,
+ "qc": [],
+ "lufs": -15.5,
+ "true_peak": -1.4,
+ "lra": 2.3,
+ "asr_words": 2387,
+ "script_words": 2402,
+ "wer": 0.0163,
+ "overall_wpm": 185.7,
+ "articulation_wpm": 221.3,
+ "pauses_explained": 356,
+ "pauses_unexplained": [
+  {
+   "at": 108.48,
+   "gap": 0.185,
+   "after": "get",
+   "before": "basically"
+  },
+  {
+   "at": 256.34,
+   "gap": 0.232,
+   "after": "just",
+   "before": "gone."
+  },
+  {
+   "at": 325.45,
+   "gap": 0.146,
+   "after": "it",
+   "before": "is"
+  },
+  {
+   "at": 349.34,
+   "gap": 0.194,
+   "after": "is",
+   "before": "people."
+  },
+  {
+   "at": 401.67,
+   "gap": 0.172,
+   "after": "afterward",
+   "before": "you're"
+  },
+  {
+   "at": 529.66,
+   "gap": 0.164,
+   "after": "labeled",
+   "before": "croc."
+  }
+ ],
+ "chapters": {
+  "in_script": 11,
+  "found_in_audio": 11
+ }
+}

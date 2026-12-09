@@ -1,0 +1,154 @@
+[
+ {
+  "after": 1,
+  "break": 0.6,
+  "start": 3.06,
+  "len": 0.5,
+  "off": -0.05,
+  "padded": 0.1
+ },
+ {
+  "after": 2,
+  "break": 0.9,
+  "start": 63.35,
+  "len": 0.77,
+  "off": -0.32,
+  "padded": 0.13
+ },
+ {
+  "after": 3,
+  "break": 2.5,
+  "start": 85.09,
+  "len": 2.32,
+  "off": -0.4,
+  "padded": 0.18
+ },
+ {
+  "after": 4,
+  "break": 0.5,
+  "start": 115.3,
+  "len": 0.43,
+  "off": -0.1,
+  "padded": 0.07
+ },
+ {
+  "after": 5,
+  "break": 1.0,
+  "start": 154.3,
+  "len": 0.89,
+  "off": -0.34,
+  "padded": 0.11
+ },
+ {
+  "after": 6,
+  "break": 2.5,
+  "start": 181.48,
+  "len": 2.34,
+  "off": -0.16,
+  "padded": 0.16
+ },
+ {
+  "after": 7,
+  "break": 2.5,
+  "start": 275.58,
+  "len": 2.31,
+  "off": -0.41,
+  "padded": 0.19
+ },
+ {
+  "after": 8,
+  "break": 2.5,
+  "start": 391.92,
+  "len": 2.03,
+  "off": -0.66,
+  "padded": 0.47
+ },
+ {
+  "after": 9,
+  "break": 1.6,
+  "start": 429.42,
+  "len": 1.44,
+  "off": -0.75,
+  "padded": 0.16
+ },
+ {
+  "after": 10,
+  "break": 0.4,
+  "start": 443.85,
+  "len": 0.31,
+  "off": -0.83,
+  "padded": 0.09
+ },
+ {
+  "after": 11,
+  "break": 2.5,
+  "start": 446.03,
+  "len": 2.45,
+  "off": -0.69,
+  "padded": 0.05
+ },
+ {
+  "after": 12,
+  "break": 0.7,
+  "start": 490.15,
+  "len": 0.56,
+  "off": -0.8,
+  "padded": 0.14
+ },
+ {
+  "after": 13,
+  "break": 2.5,
+  "start": 508.96,
+  "len": 2.32,
+  "off": -0.83,
+  "padded": 0.18
+ },
+ {
+  "after": 14,
+  "break": 2.5,
+  "start": 596.37,
+  "len": 2.31,
+  "off": -1.07,
+  "padded": 0.19
+ },
+ {
+  "after": 15,
+  "break": 2.5,
+  "start": 684.24,
+  "len": 2.31,
+  "off": -1.05,
+  "padded": 0.19
+ },
+ {
+  "after": 16,
+  "break": 2.5,
+  "start": 789.39,
+  "len": 2.32,
+  "off": -1.4,
+  "padded": 0.18
+ },
+ {
+  "after": 17,
+  "break": 0.9,
+  "start": 838.99,
+  "len": 0.77,
+  "off": -1.22,
+  "padded": 0.13
+ },
+ {
+  "after": 18,
+  "break": 1.5,
+  "start": 867.48,
+  "len": 1.36,
+  "off": -1.36,
+  "padded": 0.14
+ },
+ {
+  "after": 19,
+  "break": 1.8,
+  "start": 884.93,
+  "len": 1.71,
+  "off": -1.16,
+  "padded": 0.09
+ }
+]
